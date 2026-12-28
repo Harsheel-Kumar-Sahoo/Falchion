@@ -1,6 +1,7 @@
 import { ExternalLink, Heart } from 'lucide-react';
 import { useEffect } from 'react';
 import { HashRouter, Link, NavLink, Route, Routes, useLocation } from 'react-router';
+import Splash from './components/Splash';
 import { ThemeToggle } from './components/ui';
 import { BranchDataProvider, useBranchData } from './lib/branchData';
 import { SavedProvider } from './lib/storage';
@@ -98,6 +99,7 @@ function Layout() {
 export default function App() {
   return (
     <HashRouter>
+      <Splash />
       <BranchDataProvider>
         <SavedProvider>
           <Layout />

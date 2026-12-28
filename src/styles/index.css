@@ -67,3 +67,11 @@
   .card { @apply rounded-sm border border-navy/20 p-4; }
   .tag { @apply inline-block rounded-sm border border-gold px-2 text-sm font-semibold text-gold-ink; }
 }
+
+/* Splash screen: a short entrance, switched off for people who prefer reduced motion */
+@media (prefers-reduced-motion: no-preference) {
+  .splash > p { animation: rise 0.6s ease-out both; }
+  .splash-rule { animation: draw 0.9s 0.2s ease-out both; transform-origin: left; }
+}
+@keyframes rise { from { opacity: 0; transform: translateY(8px); } }
+@keyframes draw { from { transform: scaleX(0); } }
