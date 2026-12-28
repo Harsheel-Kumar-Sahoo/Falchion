@@ -4,14 +4,13 @@ import type { PairCard } from '../lib/pairs';
 import { useSaved } from '../lib/storage';
 
 export function ThemeToggle() {
+  // Light unless this person has switched to dark before
   const [dark, setDark] = useState(() => {
     try {
-      const stored = localStorage.getItem('qunivo.theme');
-      if (stored) return stored === 'dark';
+      return localStorage.getItem('qunivo.theme') === 'dark';
     } catch {
-      // use the system setting
+      return false;
     }
-    return window.matchMedia('(prefers-color-scheme: dark)').matches;
   });
   useEffect(() => {
     document.documentElement.classList.toggle('dark', dark);
