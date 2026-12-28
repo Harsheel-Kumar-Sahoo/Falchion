@@ -1,0 +1,1932 @@
+[
+  {
+    "programmeId": "civil-b-tech-4y-001",
+    "officialName": "Civil Engineering (4 Years, Bachelor of Technology)",
+    "degree": "B.Tech",
+    "durationYears": 4,
+    "branchId": "civil",
+    "instituteTypes": [
+      "IIT",
+      "NIT",
+      "GFTI"
+    ],
+    "includeInPredictions": true
+  },
+  {
+    "programmeId": "cse-b-tech-4y-002",
+    "officialName": "Computer Science and Engineering (4 Years, Bachelor of Technology)",
+    "degree": "B.Tech",
+    "durationYears": 4,
+    "branchId": "cse",
+    "instituteTypes": [
+      "IIT",
+      "NIT",
+      "IIIT",
+      "GFTI"
+    ],
+    "includeInPredictions": true
+  },
+  {
+    "programmeId": "ee-b-tech-4y-003",
+    "officialName": "Electrical Engineering (4 Years, Bachelor of Technology)",
+    "degree": "B.Tech",
+    "durationYears": 4,
+    "branchId": "ee",
+    "instituteTypes": [
+      "IIT",
+      "NIT",
+      "GFTI"
+    ],
+    "includeInPredictions": true
+  },
+  {
+    "programmeId": "ece-b-tech-4y-004",
+    "officialName": "Electronics and Communication Engineering (4 Years, Bachelor of Technology)",
+    "degree": "B.Tech",
+    "durationYears": 4,
+    "branchId": "ece",
+    "instituteTypes": [
+      "IIT",
+      "NIT",
+      "IIIT",
+      "GFTI"
+    ],
+    "includeInPredictions": true
+  },
+  {
+    "programmeId": "engineering-physics-b-tech-4y-005",
+    "officialName": "Engineering Physics (4 Years, Bachelor of Technology)",
+    "degree": "B.Tech",
+    "durationYears": 4,
+    "branchId": "engineering-physics",
+    "instituteTypes": [
+      "IIT"
+    ],
+    "includeInPredictions": true
+  },
+  {
+    "programmeId": "math-computing-b-tech-4y-006",
+    "officialName": "Mathematics and Computing (4 Years, Bachelor of Technology)",
+    "degree": "B.Tech",
+    "durationYears": 4,
+    "branchId": "math-computing",
+    "instituteTypes": [
+      "IIT",
+      "IIIT"
+    ],
+    "includeInPredictions": true
+  },
+  {
+    "programmeId": "mechanical-b-tech-4y-007",
+    "officialName": "Mechanical Engineering (4 Years, Bachelor of Technology)",
+    "degree": "B.Tech",
+    "durationYears": 4,
+    "branchId": "mechanical",
+    "instituteTypes": [
+      "IIT",
+      "NIT",
+      "GFTI"
+    ],
+    "includeInPredictions": true
+  },
+  {
+    "programmeId": "metallurgy-materials-b-tech-4y-008",
+    "officialName": "Metallurgical and Materials Engineering (4 Years, Bachelor of Technology)",
+    "degree": "B.Tech",
+    "durationYears": 4,
+    "branchId": "metallurgy-materials",
+    "instituteTypes": [
+      "IIT",
+      "NIT"
+    ],
+    "includeInPredictions": true
+  },
+  {
+    "programmeId": "aerospace-b-tech-4y-009",
+    "officialName": "Aerospace Engineering (4 Years, Bachelor of Technology)",
+    "degree": "B.Tech",
+    "durationYears": 4,
+    "branchId": "aerospace",
+    "instituteTypes": [
+      "IIT"
+    ],
+    "includeInPredictions": true
+  },
+  {
+    "programmeId": "chemical-b-tech-4y-010",
+    "officialName": "Chemical Engineering (4 Years, Bachelor of Technology)",
+    "degree": "B.Tech",
+    "durationYears": 4,
+    "branchId": "chemical",
+    "instituteTypes": [
+      "IIT",
+      "NIT",
+      "GFTI"
+    ],
+    "includeInPredictions": true
+  },
+  {
+    "programmeId": "environmental-engg-b-tech-4y-011",
+    "officialName": "Environmental Science and Engineering (4 Years, Bachelor of Technology)",
+    "degree": "B.Tech",
+    "durationYears": 4,
+    "branchId": "environmental-engg",
+    "instituteTypes": [],
+    "includeInPredictions": true
+  },
+  {
+    "programmeId": "metallurgy-materials-b-tech-4y-012",
+    "officialName": "Metallurgical Engineering and Materials Science (4 Years, Bachelor of Technology)",
+    "degree": "B.Tech",
+    "durationYears": 4,
+    "branchId": "metallurgy-materials",
+    "instituteTypes": [
+      "IIT"
+    ],
+    "includeInPredictions": true
+  },
+  {
+    "programmeId": "production-industrial-b-tech-4y-013",
+    "officialName": "Industrial Engineering and Operations Research (4 Years, Bachelor of Technology)",
+    "degree": "B.Tech",
+    "durationYears": 4,
+    "branchId": "production-industrial",
+    "instituteTypes": [],
+    "includeInPredictions": true
+  },
+  {
+    "programmeId": "energy-sustainability-b-tech-4y-014",
+    "officialName": "Energy Engineering (4 Years, Bachelor of Technology)",
+    "degree": "B.Tech",
+    "durationYears": 4,
+    "branchId": "energy-sustainability",
+    "instituteTypes": [],
+    "includeInPredictions": true
+  },
+  {
+    "programmeId": "pure-sciences-non-engg-b-s-4y-015",
+    "officialName": "Chemistry (4 Years, Bachelor of Science)",
+    "degree": "B.S.",
+    "durationYears": 4,
+    "branchId": "pure-sciences-non-engg",
+    "instituteTypes": [],
+    "includeInPredictions": true
+  },
+  {
+    "programmeId": "economics-non-engg-b-s-4y-016",
+    "officialName": "Economics (4 Years, Bachelor of Science)",
+    "degree": "B.S.",
+    "durationYears": 4,
+    "branchId": "economics-non-engg",
+    "instituteTypes": [
+      "IIT"
+    ],
+    "includeInPredictions": true
+  },
+  {
+    "programmeId": "pure-sciences-non-engg-b-s-4y-017",
+    "officialName": "BS in Mathematics (4 Years, Bachelor of Science)",
+    "degree": "B.S.",
+    "durationYears": 4,
+    "branchId": "pure-sciences-non-engg",
+    "instituteTypes": [],
+    "includeInPredictions": true
+  },
+  {
+    "programmeId": "earth-sciences-non-engg-b-s-4y-018",
+    "officialName": "Applied Geophysics (4 Years, Bachelor of Science)",
+    "degree": "B.S.",
+    "durationYears": 4,
+    "branchId": "earth-sciences-non-engg",
+    "instituteTypes": [],
+    "includeInPredictions": true
+  },
+  {
+    "programmeId": "ee-b-tech-m-tech-dual-5y-019",
+    "officialName": "Electrical Engineering (5 Years, Bachelor and Master of Technology (Dual Degree))",
+    "degree": "B.Tech+M.Tech (Dual)",
+    "durationYears": 5,
+    "branchId": "ee",
+    "instituteTypes": [
+      "IIT"
+    ],
+    "includeInPredictions": true
+  },
+  {
+    "programmeId": "general-engg-science-b-tech-4y-020",
+    "officialName": "B.Tech in General Engineering (4 Years, Bachelor of Technology)",
+    "degree": "B.Tech",
+    "durationYears": 4,
+    "branchId": "general-engg-science",
+    "instituteTypes": [],
+    "includeInPredictions": true
+  },
+  {
+    "programmeId": "metallurgy-materials-b-tech-4y-021",
+    "officialName": "B.Tech in Materials Science and Engineering (4 Years, Bachelor of Technology)",
+    "degree": "B.Tech",
+    "durationYears": 4,
+    "branchId": "metallurgy-materials",
+    "instituteTypes": [
+      "IIT"
+    ],
+    "includeInPredictions": true
+  },
+  {
+    "programmeId": "vlsi-microelectronics-b-tech-4y-022",
+    "officialName": "B.Tech in Microelectronics & VLSI (4 Years, Bachelor of Technology)",
+    "degree": "B.Tech",
+    "durationYears": 4,
+    "branchId": "vlsi-microelectronics",
+    "instituteTypes": [],
+    "includeInPredictions": true
+  },
+  {
+    "programmeId": "math-computing-b-tech-4y-023",
+    "officialName": "B.Tech in Mathematics and Computing (4 Years, Bachelor of Technology)",
+    "degree": "B.Tech",
+    "durationYears": 4,
+    "branchId": "math-computing",
+    "instituteTypes": [
+      "IISc"
+    ],
+    "includeInPredictions": true
+  },
+  {
+    "programmeId": "biotech-bioengg-b-tech-4y-024",
+    "officialName": "Bio Engineering (4 Years, Bachelor of Technology)",
+    "degree": "B.Tech",
+    "durationYears": 4,
+    "branchId": "biotech-bioengg",
+    "instituteTypes": [],
+    "includeInPredictions": true
+  },
+  {
+    "programmeId": "quantum-computing-b-tech-4y-025",
+    "officialName": "Quantum Science and Engineering (4 Years, Bachelor of Technology)",
+    "degree": "B.Tech",
+    "durationYears": 4,
+    "branchId": "quantum-computing",
+    "instituteTypes": [],
+    "includeInPredictions": true
+  },
+  {
+    "programmeId": "chemical-b-tech-4y-026",
+    "officialName": "Chemical Engineering with Data Analytics (4 Years, Bachelor of Technology)",
+    "degree": "B.Tech",
+    "durationYears": 4,
+    "branchId": "chemical",
+    "instituteTypes": [
+      "IIT"
+    ],
+    "includeInPredictions": true
+  },
+  {
+    "programmeId": "agricultural-food-dairy-b-tech-4y-027",
+    "officialName": "Agricultural Engineering with Data Analytics (4 Years, Bachelor of Technology)",
+    "degree": "B.Tech",
+    "durationYears": 4,
+    "branchId": "agricultural-food-dairy",
+    "instituteTypes": [],
+    "includeInPredictions": true
+  },
+  {
+    "programmeId": "ai-ds-b-tech-4y-028",
+    "officialName": "Data Science and Artificial Intelligence (4 Years, Bachelor of Technology)",
+    "degree": "B.Tech",
+    "durationYears": 4,
+    "branchId": "ai-ds",
+    "instituteTypes": [
+      "IIT",
+      "IIIT",
+      "GFTI"
+    ],
+    "includeInPredictions": true
+  },
+  {
+    "programmeId": "pure-sciences-non-engg-b-s-4y-029",
+    "officialName": "BS in Chemical Sciences (4 Years, Bachelor of Science)",
+    "degree": "B.S.",
+    "durationYears": 4,
+    "branchId": "pure-sciences-non-engg",
+    "instituteTypes": [],
+    "includeInPredictions": true
+  },
+  {
+    "programmeId": "biotech-bioengg-b-tech-4y-030",
+    "officialName": "Biotechnology and Biochemical Engineering (4 Years, Bachelor of Technology)",
+    "degree": "B.Tech",
+    "durationYears": 4,
+    "branchId": "biotech-bioengg",
+    "instituteTypes": [],
+    "includeInPredictions": true
+  },
+  {
+    "programmeId": "ee-b-tech-4y-031",
+    "officialName": "Electrical Engineering (Power and Automation) (4 Years, Bachelor of Technology)",
+    "degree": "B.Tech",
+    "durationYears": 4,
+    "branchId": "ee",
+    "instituteTypes": [],
+    "includeInPredictions": true
+  },
+  {
+    "programmeId": "energy-sustainability-b-tech-4y-032",
+    "officialName": "Abu Dhabi Campus - Energy Engineering (4 Years, Bachelor of Technology)",
+    "degree": "B.Tech",
+    "durationYears": 4,
+    "branchId": "energy-sustainability",
+    "instituteTypes": [
+      "IIT"
+    ],
+    "includeInPredictions": true
+  },
+  {
+    "programmeId": "design-b-tech-4y-033",
+    "officialName": "Design (4 Years, Bachelor of Technology)",
+    "degree": "B.Tech",
+    "durationYears": 4,
+    "branchId": "design",
+    "instituteTypes": [],
+    "includeInPredictions": true
+  },
+  {
+    "programmeId": "cse-b-tech-4y-034",
+    "officialName": "Abu Dhabi Campus - Computer Science and Engineering (4 Years, Bachelor of Technology)",
+    "degree": "B.Tech",
+    "durationYears": 4,
+    "branchId": "cse",
+    "instituteTypes": [
+      "IIT"
+    ],
+    "includeInPredictions": true
+  },
+  {
+    "programmeId": "production-industrial-b-tech-4y-035",
+    "officialName": "Production and Industrial Engineering (4 Years, Bachelor of Technology)",
+    "degree": "B.Tech",
+    "durationYears": 4,
+    "branchId": "production-industrial",
+    "instituteTypes": [],
+    "includeInPredictions": true
+  },
+  {
+    "programmeId": "textile-fashion-printing-b-tech-4y-036",
+    "officialName": "Textile Technology (4 Years, Bachelor of Technology)",
+    "degree": "B.Tech",
+    "durationYears": 4,
+    "branchId": "textile-fashion-printing",
+    "instituteTypes": [],
+    "includeInPredictions": true
+  },
+  {
+    "programmeId": "chemical-b-tech-4y-037",
+    "officialName": "Abu Dhabi Campus - Chemical Engineering (4 Years, Bachelor of Technology)",
+    "degree": "B.Tech",
+    "durationYears": 4,
+    "branchId": "chemical",
+    "instituteTypes": [
+      "IIT"
+    ],
+    "includeInPredictions": true
+  },
+  {
+    "programmeId": "ee-b-tech-4y-038",
+    "officialName": "Abu Dhabi Campus - Electrical Engineering (4 Years, Bachelor of Technology)",
+    "degree": "B.Tech",
+    "durationYears": 4,
+    "branchId": "ee",
+    "instituteTypes": [
+      "IIT"
+    ],
+    "includeInPredictions": true
+  },
+  {
+    "programmeId": "computational-engg-b-tech-4y-039",
+    "officialName": "Engineering and Computational Mechanics (4 Years, Bachelor of Technology)",
+    "degree": "B.Tech",
+    "durationYears": 4,
+    "branchId": "computational-engg",
+    "instituteTypes": [],
+    "includeInPredictions": true
+  },
+  {
+    "programmeId": "metallurgy-materials-b-tech-4y-040",
+    "officialName": "Materials Engineering (4 Years, Bachelor of Technology)",
+    "degree": "B.Tech",
+    "durationYears": 4,
+    "branchId": "metallurgy-materials",
+    "instituteTypes": [
+      "IIT",
+      "NIT"
+    ],
+    "includeInPredictions": true
+  },
+  {
+    "programmeId": "chemical-b-tech-m-tech-dual-5y-041",
+    "officialName": "Chemical Engineering (5 Years, Bachelor and Master of Technology (Dual Degree))",
+    "degree": "B.Tech+M.Tech (Dual)",
+    "durationYears": 5,
+    "branchId": "chemical",
+    "instituteTypes": [],
+    "includeInPredictions": true
+  },
+  {
+    "programmeId": "cse-b-tech-m-tech-dual-5y-042",
+    "officialName": "Computer Science and Engineering (5 Years, Bachelor and Master of Technology (Dual Degree))",
+    "degree": "B.Tech+M.Tech (Dual)",
+    "durationYears": 5,
+    "branchId": "cse",
+    "instituteTypes": [
+      "IIT"
+    ],
+    "includeInPredictions": true
+  },
+  {
+    "programmeId": "math-computing-b-tech-m-tech-dual-5y-043",
+    "officialName": "Mathematics and Computing (5 Years, Bachelor and Master of Technology (Dual Degree))",
+    "degree": "B.Tech+M.Tech (Dual)",
+    "durationYears": 5,
+    "branchId": "math-computing",
+    "instituteTypes": [],
+    "includeInPredictions": true
+  },
+  {
+    "programmeId": "biomedical-b-tech-4y-044",
+    "officialName": "Biomedical Engineering and Data Science (4 Years, Bachelor of Technology)",
+    "degree": "B.Tech",
+    "durationYears": 4,
+    "branchId": "biomedical",
+    "instituteTypes": [],
+    "includeInPredictions": true
+  },
+  {
+    "programmeId": "aerospace-b-tech-4y-045",
+    "officialName": "Space Science and Engineering (4 Years, Bachelor of Technology)",
+    "degree": "B.Tech",
+    "durationYears": 4,
+    "branchId": "aerospace",
+    "instituteTypes": [],
+    "includeInPredictions": true
+  },
+  {
+    "programmeId": "environmental-engg-b-tech-4y-046",
+    "officialName": "Environmental Economics and Sustainable Engineering (4 Years, Bachelor of Technology)",
+    "degree": "B.Tech",
+    "durationYears": 4,
+    "branchId": "environmental-engg",
+    "instituteTypes": [
+      "IIT"
+    ],
+    "includeInPredictions": true
+  },
+  {
+    "programmeId": "pure-sciences-non-engg-b-s-4y-047",
+    "officialName": "Applied and Industrial Chemistry (4 Years, Bachelor of Science)",
+    "degree": "B.S.",
+    "durationYears": 4,
+    "branchId": "pure-sciences-non-engg",
+    "instituteTypes": [],
+    "includeInPredictions": true
+  },
+  {
+    "programmeId": "agricultural-food-dairy-b-tech-4y-048",
+    "officialName": "Agricultural and Food Engineering (4 Years, Bachelor of Technology)",
+    "degree": "B.Tech",
+    "durationYears": 4,
+    "branchId": "agricultural-food-dairy",
+    "instituteTypes": [],
+    "includeInPredictions": true
+  },
+  {
+    "programmeId": "ece-b-tech-4y-049",
+    "officialName": "Electronics and Electrical Communication Engineering (4 Years, Bachelor of Technology)",
+    "degree": "B.Tech",
+    "durationYears": 4,
+    "branchId": "ece",
+    "instituteTypes": [],
+    "includeInPredictions": true
+  },
+  {
+    "programmeId": "instrumentation-b-tech-4y-050",
+    "officialName": "Instrumentation Engineering (4 Years, Bachelor of Technology)",
+    "degree": "B.Tech",
+    "durationYears": 4,
+    "branchId": "instrumentation",
+    "instituteTypes": [],
+    "includeInPredictions": true
+  },
+  {
+    "programmeId": "production-industrial-b-tech-4y-051",
+    "officialName": "Manufacturing Science and Engineering (4 Years, Bachelor of Technology)",
+    "degree": "B.Tech",
+    "durationYears": 4,
+    "branchId": "production-industrial",
+    "instituteTypes": [],
+    "includeInPredictions": true
+  },
+  {
+    "programmeId": "mining-b-tech-4y-052",
+    "officialName": "Mining Engineering (4 Years, Bachelor of Technology)",
+    "degree": "B.Tech",
+    "durationYears": 4,
+    "branchId": "mining",
+    "instituteTypes": [
+      "IIT"
+    ],
+    "includeInPredictions": true
+  },
+  {
+    "programmeId": "ocean-maritime-b-tech-4y-053",
+    "officialName": "Ocean Engineering and Naval Architecture (4 Years, Bachelor of Technology)",
+    "degree": "B.Tech",
+    "durationYears": 4,
+    "branchId": "ocean-maritime",
+    "instituteTypes": [],
+    "includeInPredictions": true
+  },
+  {
+    "programmeId": "production-industrial-b-tech-4y-054",
+    "officialName": "Industrial and Systems Engineering (4 Years, Bachelor of Technology)",
+    "degree": "B.Tech",
+    "durationYears": 4,
+    "branchId": "production-industrial",
+    "instituteTypes": [],
+    "includeInPredictions": true
+  },
+  {
+    "programmeId": "ai-b-tech-4y-055",
+    "officialName": "Artificial Intelligence (4 Years, Bachelor of Technology)",
+    "degree": "B.Tech",
+    "durationYears": 4,
+    "branchId": "ai",
+    "instituteTypes": [
+      "IIIT",
+      "GFTI"
+    ],
+    "includeInPredictions": true
+  },
+  {
+    "programmeId": "biomedical-b-tech-4y-056",
+    "officialName": "Biomedical Engineering (4 Years, Bachelor of Technology)",
+    "degree": "B.Tech",
+    "durationYears": 4,
+    "branchId": "biomedical",
+    "instituteTypes": [],
+    "includeInPredictions": true
+  },
+  {
+    "programmeId": "pure-sciences-non-engg-b-s-4y-057",
+    "officialName": "Physics (4 Years, Bachelor of Science)",
+    "degree": "B.S.",
+    "durationYears": 4,
+    "branchId": "pure-sciences-non-engg",
+    "instituteTypes": [],
+    "includeInPredictions": true
+  },
+  {
+    "programmeId": "math-computing-b-s-4y-058",
+    "officialName": "Mathematics and Computing (4 Years, Bachelor of Science)",
+    "degree": "B.S.",
+    "durationYears": 4,
+    "branchId": "math-computing",
+    "instituteTypes": [],
+    "includeInPredictions": true
+  },
+  {
+    "programmeId": "earth-sciences-non-engg-b-s-4y-059",
+    "officialName": "Applied Geology (4 Years, Bachelor of Science)",
+    "degree": "B.S.",
+    "durationYears": 4,
+    "branchId": "earth-sciences-non-engg",
+    "instituteTypes": [],
+    "includeInPredictions": true
+  },
+  {
+    "programmeId": "earth-sciences-non-engg-b-s-4y-060",
+    "officialName": "Exploration Geophysics (4 Years, Bachelor of Science)",
+    "degree": "B.S.",
+    "durationYears": 4,
+    "branchId": "earth-sciences-non-engg",
+    "instituteTypes": [],
+    "includeInPredictions": true
+  },
+  {
+    "programmeId": "arch-non-engg-b-arch-5y-061",
+    "officialName": "Architecture (5 Years, Bachelor of Architecture)",
+    "degree": "B.Arch",
+    "durationYears": 5,
+    "branchId": "arch-non-engg",
+    "instituteTypes": [
+      "IIT",
+      "NIT",
+      "GFTI"
+    ],
+    "includeInPredictions": false
+  },
+  {
+    "programmeId": "computational-engg-b-tech-4y-062",
+    "officialName": "Computational Engineering (4 Years, Bachelor of Technology)",
+    "degree": "B.Tech",
+    "durationYears": 4,
+    "branchId": "computational-engg",
+    "instituteTypes": [
+      "IIT"
+    ],
+    "includeInPredictions": true
+  },
+  {
+    "programmeId": "chemical-science-tech-b-tech-4y-063",
+    "officialName": "Industrial Chemistry (4 Years, Bachelor of Technology)",
+    "degree": "B.Tech",
+    "durationYears": 4,
+    "branchId": "chemical-science-tech",
+    "instituteTypes": [],
+    "includeInPredictions": true
+  },
+  {
+    "programmeId": "vlsi-microelectronics-b-tech-4y-064",
+    "officialName": "Electrical Engineering (IC Design and Technology) (4 Years, Bachelor of Technology)",
+    "degree": "B.Tech",
+    "durationYears": 4,
+    "branchId": "vlsi-microelectronics",
+    "instituteTypes": [
+      "IIT"
+    ],
+    "includeInPredictions": true
+  },
+  {
+    "programmeId": "general-engg-science-b-tech-4y-065",
+    "officialName": "Engineering Science (4 Years, Bachelor of Technology)",
+    "degree": "B.Tech",
+    "durationYears": 4,
+    "branchId": "general-engg-science",
+    "instituteTypes": [],
+    "includeInPredictions": true
+  },
+  {
+    "programmeId": "metallurgy-materials-b-tech-4y-066",
+    "officialName": "Materials Science and Metallurgical Engineering (4 Years, Bachelor of Technology)",
+    "degree": "B.Tech",
+    "durationYears": 4,
+    "branchId": "metallurgy-materials",
+    "instituteTypes": [],
+    "includeInPredictions": true
+  },
+  {
+    "programmeId": "biotech-bioengg-b-tech-4y-067",
+    "officialName": "Biotechnology and Bioinformatics (4 Years, Bachelor of Technology)",
+    "degree": "B.Tech",
+    "durationYears": 4,
+    "branchId": "biotech-bioengg",
+    "instituteTypes": [
+      "IIT"
+    ],
+    "includeInPredictions": true
+  },
+  {
+    "programmeId": "ece-b-tech-4y-068",
+    "officialName": "Electronics Engineering (4 Years, Bachelor of Technology)",
+    "degree": "B.Tech",
+    "durationYears": 4,
+    "branchId": "ece",
+    "instituteTypes": [],
+    "includeInPredictions": true
+  },
+  {
+    "programmeId": "civil-b-tech-4y-069",
+    "officialName": "Civil and Infrastructure Engineering (4 Years, Bachelor of Technology)",
+    "degree": "B.Tech",
+    "durationYears": 4,
+    "branchId": "civil",
+    "instituteTypes": [
+      "IIT"
+    ],
+    "includeInPredictions": true
+  },
+  {
+    "programmeId": "ai-ds-b-tech-4y-070",
+    "officialName": "Artificial Intelligence and Data Science (4 Years, Bachelor of Technology)",
+    "degree": "B.Tech",
+    "durationYears": 4,
+    "branchId": "ai-ds",
+    "instituteTypes": [
+      "IIT",
+      "IIIT"
+    ],
+    "includeInPredictions": true
+  },
+  {
+    "programmeId": "engineering-physics-b-s-4y-071",
+    "officialName": "Engineering Physics (4 Years, Bachelor of Science)",
+    "degree": "B.S.",
+    "durationYears": 4,
+    "branchId": "engineering-physics",
+    "instituteTypes": [],
+    "includeInPredictions": true
+  },
+  {
+    "programmeId": "chemical-science-tech-b-s-4y-072",
+    "officialName": "Engineering Chemistry (4 Years, Bachelor of Science)",
+    "degree": "B.S.",
+    "durationYears": 4,
+    "branchId": "chemical-science-tech",
+    "instituteTypes": [
+      "IIT"
+    ],
+    "includeInPredictions": true
+  },
+  {
+    "programmeId": "biotech-bioengg-b-tech-4y-073",
+    "officialName": "Biological Sciences and Bioengineering (4 Years, Bachelor of Technology)",
+    "degree": "B.Tech",
+    "durationYears": 4,
+    "branchId": "biotech-bioengg",
+    "instituteTypes": [],
+    "includeInPredictions": true
+  },
+  {
+    "programmeId": "metallurgy-materials-b-tech-4y-074",
+    "officialName": "Materials Science and Engineering (4 Years, Bachelor of Technology)",
+    "degree": "B.Tech",
+    "durationYears": 4,
+    "branchId": "metallurgy-materials",
+    "instituteTypes": [],
+    "includeInPredictions": true
+  },
+  {
+    "programmeId": "ai-b-tech-4y-075",
+    "officialName": "Intelligent Systems (4 Years, Bachelor of Technology)",
+    "degree": "B.Tech",
+    "durationYears": 4,
+    "branchId": "ai",
+    "instituteTypes": [],
+    "includeInPredictions": true
+  },
+  {
+    "programmeId": "math-computing-b-s-4y-076",
+    "officialName": "Mathematics and Scientific Computing (4 Years, Bachelor of Science)",
+    "degree": "B.S.",
+    "durationYears": 4,
+    "branchId": "math-computing",
+    "instituteTypes": [],
+    "includeInPredictions": true
+  },
+  {
+    "programmeId": "earth-sciences-non-engg-b-s-4y-077",
+    "officialName": "Earth Sciences (4 Years, Bachelor of Science)",
+    "degree": "B.S.",
+    "durationYears": 4,
+    "branchId": "earth-sciences-non-engg",
+    "instituteTypes": [],
+    "includeInPredictions": true
+  },
+  {
+    "programmeId": "data-science-b-s-4y-078",
+    "officialName": "Statistics and Data Science (4 Years, Bachelor of Science)",
+    "degree": "B.S.",
+    "durationYears": 4,
+    "branchId": "data-science",
+    "instituteTypes": [],
+    "includeInPredictions": true
+  },
+  {
+    "programmeId": "biotech-bioengg-b-tech-4y-079",
+    "officialName": "Biological Engineering (4 Years, Bachelor of Technology)",
+    "degree": "B.Tech",
+    "durationYears": 4,
+    "branchId": "biotech-bioengg",
+    "instituteTypes": [],
+    "includeInPredictions": true
+  },
+  {
+    "programmeId": "ai-ds-b-tech-4y-080",
+    "officialName": "Artificial Intelligence and Data Analytics (4 Years, Bachelor of Technology)",
+    "degree": "B.Tech",
+    "durationYears": 4,
+    "branchId": "ai-ds",
+    "instituteTypes": [
+      "IIT"
+    ],
+    "includeInPredictions": true
+  },
+  {
+    "programmeId": "computational-engg-b-tech-4y-081",
+    "officialName": "Computational Engineering and Mechanics (4 Years, Bachelor of Technology)",
+    "degree": "B.Tech",
+    "durationYears": 4,
+    "branchId": "computational-engg",
+    "instituteTypes": [],
+    "includeInPredictions": true
+  },
+  {
+    "programmeId": "biomedical-b-tech-4y-082",
+    "officialName": "Instrumentation and Biomedical Engineering (4 Years, Bachelor of Technology)",
+    "degree": "B.Tech",
+    "durationYears": 4,
+    "branchId": "biomedical",
+    "instituteTypes": [],
+    "includeInPredictions": true
+  },
+  {
+    "programmeId": "ocean-maritime-b-tech-4y-083",
+    "officialName": "Naval Architecture and Ocean Engineering (4 Years, Bachelor of Technology)",
+    "degree": "B.Tech",
+    "durationYears": 4,
+    "branchId": "ocean-maritime",
+    "instituteTypes": [],
+    "includeInPredictions": true
+  },
+  {
+    "programmeId": "pure-sciences-non-engg-b-s-4y-084",
+    "officialName": "Biological Science (4 Years, Bachelor of Science)",
+    "degree": "B.S.",
+    "durationYears": 4,
+    "branchId": "pure-sciences-non-engg",
+    "instituteTypes": [],
+    "includeInPredictions": true
+  },
+  {
+    "programmeId": "aerospace-b-tech-m-tech-dual-5y-085",
+    "officialName": "Aerospace Engineering (5 Years, Bachelor and Master of Technology (Dual Degree))",
+    "degree": "B.Tech+M.Tech (Dual)",
+    "durationYears": 5,
+    "branchId": "aerospace",
+    "instituteTypes": [],
+    "includeInPredictions": true
+  },
+  {
+    "programmeId": "design-b-tech-m-tech-dual-5y-086",
+    "officialName": "Engineering Design (5 Years, Bachelor and Master of Technology (Dual Degree))",
+    "degree": "B.Tech+M.Tech (Dual)",
+    "durationYears": 5,
+    "branchId": "design",
+    "instituteTypes": [
+      "IIT"
+    ],
+    "includeInPredictions": true
+  },
+  {
+    "programmeId": "vlsi-microelectronics-b-tech-4y-087",
+    "officialName": "Integrated Circuit Design & Technology (4 Years, Bachelor of Technology)",
+    "degree": "B.Tech",
+    "durationYears": 4,
+    "branchId": "vlsi-microelectronics",
+    "instituteTypes": [],
+    "includeInPredictions": true
+  },
+  {
+    "programmeId": "chemical-science-tech-b-tech-4y-088",
+    "officialName": "Chemical Science and Technology (4 Years, Bachelor of Technology)",
+    "degree": "B.Tech",
+    "durationYears": 4,
+    "branchId": "chemical-science-tech",
+    "instituteTypes": [
+      "IIT"
+    ],
+    "includeInPredictions": true
+  },
+  {
+    "programmeId": "eee-b-tech-4y-089",
+    "officialName": "Electrical and Electronics Engineering (4 Years, Bachelor of Technology)",
+    "degree": "B.Tech",
+    "durationYears": 4,
+    "branchId": "eee",
+    "instituteTypes": [
+      "IIT",
+      "NIT",
+      "GFTI"
+    ],
+    "includeInPredictions": true
+  },
+  {
+    "programmeId": "ece-b-tech-m-tech-dual-5y-090",
+    "officialName": "B.Tech. in Electronics and Communication Engineering and M.Tech. in Communication Systems...",
+    "degree": "B.Tech+M.Tech (Dual)",
+    "durationYears": 5,
+    "branchId": "ece",
+    "instituteTypes": [
+      "IIT"
+    ],
+    "includeInPredictions": true
+  },
+  {
+    "programmeId": "design-b-tech-4y-091",
+    "officialName": "Design and Technology) (4 Years, Bachelor of Technology)",
+    "degree": "B.Tech",
+    "durationYears": 4,
+    "branchId": "design",
+    "instituteTypes": [],
+    "includeInPredictions": true
+  },
+  {
+    "programmeId": "data-science-b-tech-m-tech-dual-5y-092",
+    "officialName": "Computer Science and Engineering with Specialization in Data Science (5 Years, Bachelor and Master of Technology (Dual Degree))",
+    "degree": "B.Tech+M.Tech (Dual)",
+    "durationYears": 5,
+    "branchId": "data-science",
+    "instituteTypes": [],
+    "includeInPredictions": true
+  },
+  {
+    "programmeId": "cyber-security-b-tech-m-tech-dual-5y-093",
+    "officialName": "Computer Science and Engineering with Specialization in Cyber Security (5 Years, Bachelor and Master of Technology (Dual Degree))",
+    "degree": "B.Tech+M.Tech (Dual)",
+    "durationYears": 5,
+    "branchId": "cyber-security",
+    "instituteTypes": [],
+    "includeInPredictions": true
+  },
+  {
+    "programmeId": "vlsi-microelectronics-b-tech-m-tech-dual-5y-094",
+    "officialName": "Electronics and Communication Engineering with Specialization in Microelectronics and VLSI System Design (5 Years, Bachelor and Master of Technology (Dual Degree))",
+    "degree": "B.Tech+M.Tech (Dual)",
+    "durationYears": 5,
+    "branchId": "vlsi-microelectronics",
+    "instituteTypes": [],
+    "includeInPredictions": true
+  },
+  {
+    "programmeId": "ee-b-tech-m-tech-dual-5y-095",
+    "officialName": "Electrical Engineering with Specialization In Power System Engineering (5 Years, Bachelor and Master of Technology (Dual Degree))",
+    "degree": "B.Tech+M.Tech (Dual)",
+    "durationYears": 5,
+    "branchId": "ee",
+    "instituteTypes": [],
+    "includeInPredictions": true
+  },
+  {
+    "programmeId": "production-industrial-b-tech-m-tech-dual-5y-096",
+    "officialName": "Mechanical Engineering with Specialization in Manufacturing and Industrial Engineering (5 Years, Bachelor and Master of Technology (Dual Degree))",
+    "degree": "B.Tech+M.Tech (Dual)",
+    "durationYears": 5,
+    "branchId": "production-industrial",
+    "instituteTypes": [],
+    "includeInPredictions": true
+  },
+  {
+    "programmeId": "civil-b-tech-m-tech-dual-5y-097",
+    "officialName": "Civil Engineering with Specialization in Construction Technology and Management (5 Years, Bachelor and Master of Technology (Dual Degree))",
+    "degree": "B.Tech+M.Tech (Dual)",
+    "durationYears": 5,
+    "branchId": "civil",
+    "instituteTypes": [],
+    "includeInPredictions": true
+  },
+  {
+    "programmeId": "metallurgy-materials-b-tech-m-tech-dual-5y-098",
+    "officialName": "Material Science and Engineering (5 Years, Bachelor and Master of Technology (Dual Degree))",
+    "degree": "B.Tech+M.Tech (Dual)",
+    "durationYears": 5,
+    "branchId": "metallurgy-materials",
+    "instituteTypes": [],
+    "includeInPredictions": true
+  },
+  {
+    "programmeId": "math-computing-b-tech-m-tech-dual-5y-099",
+    "officialName": "Mathematics and Computing Technology (5 Years, Bachelor and Master of Technology (Dual Degree))",
+    "degree": "B.Tech+M.Tech (Dual)",
+    "durationYears": 5,
+    "branchId": "math-computing",
+    "instituteTypes": [],
+    "includeInPredictions": true
+  },
+  {
+    "programmeId": "chemical-b-tech-m-tech-dual-5y-100",
+    "officialName": "Chemical Technology (5 Years, Bachelor and Master of Technology (Dual Degree))",
+    "degree": "B.Tech+M.Tech (Dual)",
+    "durationYears": 5,
+    "branchId": "chemical",
+    "instituteTypes": [],
+    "includeInPredictions": true
+  },
+  {
+    "programmeId": "biomedical-b-tech-4y-101",
+    "officialName": "Bio Medical Engineering (4 Years, Bachelor of Technology)",
+    "degree": "B.Tech",
+    "durationYears": 4,
+    "branchId": "biomedical",
+    "instituteTypes": [],
+    "includeInPredictions": true
+  },
+  {
+    "programmeId": "ai-ml-b-tech-4y-102",
+    "officialName": "Artificial Intelligence and Machine Learning (4 Years, Bachelor of Technology)",
+    "degree": "B.Tech",
+    "durationYears": 4,
+    "branchId": "ai-ml",
+    "instituteTypes": [
+      "GFTI"
+    ],
+    "includeInPredictions": true
+  },
+  {
+    "programmeId": "iot-cps-b-tech-4y-103",
+    "officialName": "Industrial Internet of Things (4 Years, Bachelor of Technology)",
+    "degree": "B.Tech",
+    "durationYears": 4,
+    "branchId": "iot-cps",
+    "instituteTypes": [],
+    "includeInPredictions": true
+  },
+  {
+    "programmeId": "robotics-automation-b-tech-4y-104",
+    "officialName": "ROBOTICS & AUTOMATION (4 Years, Bachelor of Technology)",
+    "degree": "B.Tech",
+    "durationYears": 4,
+    "branchId": "robotics-automation",
+    "instituteTypes": [],
+    "includeInPredictions": true
+  },
+  {
+    "programmeId": "vlsi-microelectronics-b-tech-4y-105",
+    "officialName": "Microelectronics & VLSI Engineering (4 Years, Bachelor of Technology)",
+    "degree": "B.Tech",
+    "durationYears": 4,
+    "branchId": "vlsi-microelectronics",
+    "instituteTypes": [],
+    "includeInPredictions": true
+  },
+  {
+    "programmeId": "energy-sustainability-b-tech-4y-106",
+    "officialName": "SUSTAINABLE ENERGY TECHNOLOGIES (4 Years, Bachelor of Technology)",
+    "degree": "B.Tech",
+    "durationYears": 4,
+    "branchId": "energy-sustainability",
+    "instituteTypes": [],
+    "includeInPredictions": true
+  },
+  {
+    "programmeId": "civil-b-tech-m-tech-dual-5y-107",
+    "officialName": "Civil Engineering (5 Years, Bachelor and Master of Technology (Dual Degree))",
+    "degree": "B.Tech+M.Tech (Dual)",
+    "durationYears": 5,
+    "branchId": "civil",
+    "instituteTypes": [],
+    "includeInPredictions": true
+  },
+  {
+    "programmeId": "mechanical-b-tech-m-tech-dual-5y-108",
+    "officialName": "Mechanical Engineering (5 Years, Bachelor and Master of Technology (Dual Degree))",
+    "degree": "B.Tech+M.Tech (Dual)",
+    "durationYears": 5,
+    "branchId": "mechanical",
+    "instituteTypes": [],
+    "includeInPredictions": true
+  },
+  {
+    "programmeId": "design-b-tech-4y-109",
+    "officialName": "Industrial Design (4 Years, Bachelor of Technology)",
+    "degree": "B.Tech",
+    "durationYears": 4,
+    "branchId": "design",
+    "instituteTypes": [],
+    "includeInPredictions": true
+  },
+  {
+    "programmeId": "agricultural-food-dairy-b-tech-4y-110",
+    "officialName": "Food Process Engineering (4 Years, Bachelor of Technology)",
+    "degree": "B.Tech",
+    "durationYears": 4,
+    "branchId": "agricultural-food-dairy",
+    "instituteTypes": [],
+    "includeInPredictions": true
+  },
+  {
+    "programmeId": "metallurgy-materials-b-tech-m-tech-dual-5y-111",
+    "officialName": "Metallurgical and Materials Engineering (5 Years, Bachelor and Master of Technology (Dual Degree))",
+    "degree": "B.Tech+M.Tech (Dual)",
+    "durationYears": 5,
+    "branchId": "metallurgy-materials",
+    "instituteTypes": [],
+    "includeInPredictions": true
+  },
+  {
+    "programmeId": "mining-b-tech-m-tech-dual-5y-112",
+    "officialName": "Mining Engineering (5 Years, Bachelor and Master of Technology (Dual Degree))",
+    "degree": "B.Tech+M.Tech (Dual)",
+    "durationYears": 5,
+    "branchId": "mining",
+    "instituteTypes": [],
+    "includeInPredictions": true
+  },
+  {
+    "programmeId": "metallurgy-materials-b-tech-m-tech-dual-5y-113",
+    "officialName": "Ceramic Engineering and M.Tech Industrial Ceramic (5 Years, Bachelor and Master of Technology (Dual Degree))",
+    "degree": "B.Tech+M.Tech (Dual)",
+    "durationYears": 5,
+    "branchId": "metallurgy-materials",
+    "instituteTypes": [],
+    "includeInPredictions": true
+  },
+  {
+    "programmeId": "pure-sciences-non-engg-integrated-m-sc-5y-114",
+    "officialName": "Life Science (5 Years, Integrated Master of Science)",
+    "degree": "Integrated M.Sc.",
+    "durationYears": 5,
+    "branchId": "pure-sciences-non-engg",
+    "instituteTypes": [],
+    "includeInPredictions": true
+  },
+  {
+    "programmeId": "vlsi-microelectronics-b-tech-4y-115",
+    "officialName": "Electronics and Communication Engineering (VLSI Design and Technology) (4 Years, Bachelor of Technology)",
+    "degree": "B.Tech",
+    "durationYears": 4,
+    "branchId": "vlsi-microelectronics",
+    "instituteTypes": [],
+    "includeInPredictions": true
+  },
+  {
+    "programmeId": "ai-ds-b-tech-4y-116",
+    "officialName": "Computer Science and Engineering ( Artificial Intelligence & Data Science) (4 Years, Bachelor of Technology)",
+    "degree": "B.Tech",
+    "durationYears": 4,
+    "branchId": "ai-ds",
+    "instituteTypes": [
+      "NIT"
+    ],
+    "includeInPredictions": true
+  },
+  {
+    "programmeId": "eee-b-tech-4y-117",
+    "officialName": "Electrical and Electronics Engineering (Electric Mobility) (4 Years, Bachelor of Technology)",
+    "degree": "B.Tech",
+    "durationYears": 4,
+    "branchId": "eee",
+    "instituteTypes": [],
+    "includeInPredictions": true
+  },
+  {
+    "programmeId": "pure-sciences-non-engg-integrated-m-sc-5y-118",
+    "officialName": "Physics (5 Years, Integrated Master of Science)",
+    "degree": "Integrated M.Sc.",
+    "durationYears": 5,
+    "branchId": "pure-sciences-non-engg",
+    "instituteTypes": [],
+    "includeInPredictions": true
+  },
+  {
+    "programmeId": "pure-sciences-non-engg-integrated-m-sc-5y-119",
+    "officialName": "Mathematics (5 Years, Integrated Master of Science)",
+    "degree": "Integrated M.Sc.",
+    "durationYears": 5,
+    "branchId": "pure-sciences-non-engg",
+    "instituteTypes": [],
+    "includeInPredictions": true
+  },
+  {
+    "programmeId": "ai-integrated-b-tech-m-tech-5y-120",
+    "officialName": "Artificial Intelligence (5 Years, Integrated B. Tech. and M. Tech.)",
+    "degree": "Integrated B.Tech+M.Tech",
+    "durationYears": 5,
+    "branchId": "ai",
+    "instituteTypes": [],
+    "includeInPredictions": true
+  },
+  {
+    "programmeId": "pure-sciences-non-engg-integrated-bs-ms-5y-121",
+    "officialName": "Chemistry (5 Years, Integrated Bachelor of Science-Master of Science)",
+    "degree": "Integrated BS-MS",
+    "durationYears": 5,
+    "branchId": "pure-sciences-non-engg",
+    "instituteTypes": [],
+    "includeInPredictions": true
+  },
+  {
+    "programmeId": "pure-sciences-non-engg-integrated-bs-ms-5y-122",
+    "officialName": "Physics (5 Years, Integrated Bachelor of Science-Master of Science)",
+    "degree": "Integrated BS-MS",
+    "durationYears": 5,
+    "branchId": "pure-sciences-non-engg",
+    "instituteTypes": [],
+    "includeInPredictions": true
+  },
+  {
+    "programmeId": "pure-sciences-non-engg-integrated-bs-ms-5y-123",
+    "officialName": "Mathematics (5 Years, Integrated Bachelor of Science-Master of Science)",
+    "degree": "Integrated BS-MS",
+    "durationYears": 5,
+    "branchId": "pure-sciences-non-engg",
+    "instituteTypes": [],
+    "includeInPredictions": true
+  },
+  {
+    "programmeId": "chemical-b-tech-4y-124",
+    "officialName": "Chemical Technology (Bioprocess Technology) (4 Years, Bachelor of Technology)",
+    "degree": "B.Tech",
+    "durationYears": 4,
+    "branchId": "chemical",
+    "instituteTypes": [],
+    "includeInPredictions": true
+  },
+  {
+    "programmeId": "ai-ds-b-tech-4y-125",
+    "officialName": "Computer Science and Engineering (Artificial Intelligence and Data Science) (4 Years, Bachelor of Technology)",
+    "degree": "B.Tech",
+    "durationYears": 4,
+    "branchId": "ai-ds",
+    "instituteTypes": [
+      "NIT"
+    ],
+    "includeInPredictions": true
+  },
+  {
+    "programmeId": "ece-b-tech-4y-126",
+    "officialName": "Electronics and Telecommunication Engineering (4 Years, Bachelor of Technology)",
+    "degree": "B.Tech",
+    "durationYears": 4,
+    "branchId": "ece",
+    "instituteTypes": [],
+    "includeInPredictions": true
+  },
+  {
+    "programmeId": "metallurgy-materials-b-tech-4y-127",
+    "officialName": "Metallurgy and Materials Engineering (4 Years, Bachelor of Technology)",
+    "degree": "B.Tech",
+    "durationYears": 4,
+    "branchId": "metallurgy-materials",
+    "instituteTypes": [],
+    "includeInPredictions": true
+  },
+  {
+    "programmeId": "earth-sciences-non-engg-integrated-m-sc-5y-128",
+    "officialName": "Applied Geology (5 Years, Integrated Master of Science)",
+    "degree": "Integrated M.Sc.",
+    "durationYears": 5,
+    "branchId": "earth-sciences-non-engg",
+    "instituteTypes": [],
+    "includeInPredictions": true
+  },
+  {
+    "programmeId": "math-computing-b-tech-4y-129",
+    "officialName": "Mathematics and Scientific Computing (4 Years, Bachelor of Technology)",
+    "degree": "B.Tech",
+    "durationYears": 4,
+    "branchId": "math-computing",
+    "instituteTypes": [],
+    "includeInPredictions": true
+  },
+  {
+    "programmeId": "it-business-info-integrated-b-tech-m-tech-5y-130",
+    "officialName": "Integrated B. Tech.(IT) and M. Tech (IT) (5 Years, Integrated B. Tech. and M. Tech.)",
+    "degree": "Integrated B.Tech+M.Tech",
+    "durationYears": 5,
+    "branchId": "it-business-info",
+    "instituteTypes": [
+      "IIIT"
+    ],
+    "includeInPredictions": true
+  },
+  {
+    "programmeId": "dual-engg-mba-integrated-b-tech-mba-5y-131",
+    "officialName": "Integrated B. Tech.(IT) and MBA (5 Years, Integrated B. Tech. and MBA)",
+    "degree": "Integrated B.Tech+MBA",
+    "durationYears": 5,
+    "branchId": "dual-engg-mba",
+    "instituteTypes": [
+      "IIIT"
+    ],
+    "includeInPredictions": true
+  },
+  {
+    "programmeId": "ece-b-tech-4y-132",
+    "officialName": "Electronics Communication and Artificial Intelligence (4 Years, Bachelor of Technology)",
+    "degree": "B.Tech",
+    "durationYears": 4,
+    "branchId": "ece",
+    "instituteTypes": [],
+    "includeInPredictions": true
+  },
+  {
+    "programmeId": "cyber-security-b-tech-4y-133",
+    "officialName": "Computer Science and Engineering (Cyber Security) (4 Years, Bachelor of Technology)",
+    "degree": "B.Tech",
+    "durationYears": 4,
+    "branchId": "cyber-security",
+    "instituteTypes": [
+      "IIIT"
+    ],
+    "includeInPredictions": true
+  },
+  {
+    "programmeId": "data-science-b-tech-4y-134",
+    "officialName": "Computer Science & Engineering (Data Science and Analytics) (4 Years, Bachelor of Technology)",
+    "degree": "B.Tech",
+    "durationYears": 4,
+    "branchId": "data-science",
+    "instituteTypes": [],
+    "includeInPredictions": true
+  },
+  {
+    "programmeId": "ai-b-tech-4y-135",
+    "officialName": "Computer Science and Engineering (Artificial Intelligence) (4 Years, Bachelor of Technology)",
+    "degree": "B.Tech",
+    "durationYears": 4,
+    "branchId": "ai",
+    "instituteTypes": [],
+    "includeInPredictions": true
+  },
+  {
+    "programmeId": "data-science-b-tech-4y-136",
+    "officialName": "Computer Science and Engineering (Data Science) (4 Years, Bachelor of Technology)",
+    "degree": "B.Tech",
+    "durationYears": 4,
+    "branchId": "data-science",
+    "instituteTypes": [
+      "IIIT"
+    ],
+    "includeInPredictions": true
+  },
+  {
+    "programmeId": "engineering-physics-b-tech-4y-137",
+    "officialName": "Applied and Computational Physics (4 Years, Bachelor of Technology)",
+    "degree": "B.Tech",
+    "durationYears": 4,
+    "branchId": "engineering-physics",
+    "instituteTypes": [],
+    "includeInPredictions": true
+  },
+  {
+    "programmeId": "it-business-info-b-tech-4y-138",
+    "officialName": "Information Technology-Business Informatics (4 Years, Bachelor of Technology)",
+    "degree": "B.Tech",
+    "durationYears": 4,
+    "branchId": "it-business-info",
+    "instituteTypes": [],
+    "includeInPredictions": true
+  },
+  {
+    "programmeId": "it-business-info-b-tech-m-tech-dual-5y-139",
+    "officialName": "Information Technology (5 Years, Bachelor and Master of Technology (Dual Degree))",
+    "degree": "B.Tech+M.Tech (Dual)",
+    "durationYears": 5,
+    "branchId": "it-business-info",
+    "instituteTypes": [],
+    "includeInPredictions": true
+  },
+  {
+    "programmeId": "dual-engg-mba-b-tech-mba-dual-5y-140",
+    "officialName": "B. Tech. Information Technology-Business Informatics (IT- BIn) - Master of Business Administration (MBA) (5 Years, Bachelor of Technology and MBA (Dual Degree))",
+    "degree": "B.Tech+MBA (Dual)",
+    "durationYears": 5,
+    "branchId": "dual-engg-mba",
+    "instituteTypes": [],
+    "includeInPredictions": true
+  },
+  {
+    "programmeId": "design-b-tech-4y-141",
+    "officialName": "Design Engineering (4 Years, Bachelor of Technology)",
+    "degree": "B.Tech",
+    "durationYears": 4,
+    "branchId": "design",
+    "instituteTypes": [],
+    "includeInPredictions": true
+  },
+  {
+    "programmeId": "production-industrial-b-tech-4y-142",
+    "officialName": "Smart Manufacturing (4 Years, Bachelor of Technology)",
+    "degree": "B.Tech",
+    "durationYears": 4,
+    "branchId": "production-industrial",
+    "instituteTypes": [],
+    "includeInPredictions": true
+  },
+  {
+    "programmeId": "ai-b-tech-4y-143",
+    "officialName": "Computer Science and Engineering with Major in Artificial Intelligence (4 Years, Bachelor of Technology)",
+    "degree": "B.Tech",
+    "durationYears": 4,
+    "branchId": "ai",
+    "instituteTypes": [],
+    "includeInPredictions": true
+  },
+  {
+    "programmeId": "vlsi-microelectronics-b-tech-m-tech-dual-5y-144",
+    "officialName": "B.Tech. in Electronics and Communication Engineering and M.Tech. in Microelectronics and VLSI Systems (5 Years, Bachelor and Master of Technology (Dual Degree))",
+    "degree": "B.Tech+M.Tech (Dual)",
+    "durationYears": 5,
+    "branchId": "vlsi-microelectronics",
+    "instituteTypes": [],
+    "includeInPredictions": true
+  },
+  {
+    "programmeId": "robotics-automation-b-tech-m-tech-ms-dual-5y-145",
+    "officialName": "B.Tech in Mechanical Engineering and M.Tech in AI and Robotics (5 Years, B.Tech. + M.Tech./MS (Dual Degree))",
+    "degree": "B.Tech+M.Tech/MS (Dual)",
+    "durationYears": 5,
+    "branchId": "robotics-automation",
+    "instituteTypes": [],
+    "includeInPredictions": true
+  },
+  {
+    "programmeId": "vlsi-microelectronics-b-tech-4y-146",
+    "officialName": "Electronics and Communication Engineering with specialization in VLSI and Embedded Systems (4 Years, Bachelor of Technology)",
+    "degree": "B.Tech",
+    "durationYears": 4,
+    "branchId": "vlsi-microelectronics",
+    "instituteTypes": [],
+    "includeInPredictions": true
+  },
+  {
+    "programmeId": "ai-ds-b-tech-4y-147",
+    "officialName": "Computer Science and Engineering with specialization in Artificial Intelligence and Data Science (4 Years, Bachelor of Technology)",
+    "degree": "B.Tech",
+    "durationYears": 4,
+    "branchId": "ai-ds",
+    "instituteTypes": [],
+    "includeInPredictions": true
+  },
+  {
+    "programmeId": "quantum-computing-b-tech-4y-148",
+    "officialName": "Computer Science and Engineering with specialization in Quantum Technologies (4 Years, Bachelor of Technology)",
+    "degree": "B.Tech",
+    "durationYears": 4,
+    "branchId": "quantum-computing",
+    "instituteTypes": [],
+    "includeInPredictions": true
+  },
+  {
+    "programmeId": "cyber-security-b-tech-4y-149",
+    "officialName": "Computer Science and Engineering with specialization in Cyber Security (4 Years, Bachelor of Technology)",
+    "degree": "B.Tech",
+    "durationYears": 4,
+    "branchId": "cyber-security",
+    "instituteTypes": [],
+    "includeInPredictions": true
+  },
+  {
+    "programmeId": "vlsi-microelectronics-b-tech-4y-150",
+    "officialName": "Electronics and Communication Engineering (VLSI Design) (4 Years, Bachelor of Technology)",
+    "degree": "B.Tech",
+    "durationYears": 4,
+    "branchId": "vlsi-microelectronics",
+    "instituteTypes": [],
+    "includeInPredictions": true
+  },
+  {
+    "programmeId": "cs-business-b-tech-4y-151",
+    "officialName": "Computer Science and Business (4 Years, Bachelor of Technology)",
+    "degree": "B.Tech",
+    "durationYears": 4,
+    "branchId": "cs-business",
+    "instituteTypes": [],
+    "includeInPredictions": true
+  },
+  {
+    "programmeId": "cse-b-tech-4y-152",
+    "officialName": "Computer Science (4 Years, Bachelor of Technology)",
+    "degree": "B.Tech",
+    "durationYears": 4,
+    "branchId": "cse",
+    "instituteTypes": [],
+    "includeInPredictions": true
+  },
+  {
+    "programmeId": "ai-b-tech-4y-153",
+    "officialName": "Computer Science and Artificial Intelligence (4 Years, Bachelor of Technology)",
+    "degree": "B.Tech",
+    "durationYears": 4,
+    "branchId": "ai",
+    "instituteTypes": [],
+    "includeInPredictions": true
+  },
+  {
+    "programmeId": "ai-b-tech-4y-154",
+    "officialName": "Artificial Intelligence and Computing (4 Years, Bachelor of Technology)",
+    "degree": "B.Tech",
+    "durationYears": 4,
+    "branchId": "ai",
+    "instituteTypes": [],
+    "includeInPredictions": true
+  },
+  {
+    "programmeId": "ece-b-tech-4y-155",
+    "officialName": "Electronics and Communication Engineering with specialization in Design and Manufacturing (4 Years, Bachelor of Technology)",
+    "degree": "B.Tech",
+    "durationYears": 4,
+    "branchId": "ece",
+    "instituteTypes": [],
+    "includeInPredictions": true
+  },
+  {
+    "programmeId": "mechanical-b-tech-4y-156",
+    "officialName": "Mechanical Engineering with specialization in Design and Manufacturing (4 Years, Bachelor of Technology)",
+    "degree": "B.Tech",
+    "durationYears": 4,
+    "branchId": "mechanical",
+    "instituteTypes": [],
+    "includeInPredictions": true
+  },
+  {
+    "programmeId": "ai-ds-b-tech-m-tech-dual-5y-157",
+    "officialName": "Artificial Intelligence and Data Science (5 Years, Bachelor and Master of Technology (Dual Degree))",
+    "degree": "B.Tech+M.Tech (Dual)",
+    "durationYears": 5,
+    "branchId": "ai-ds",
+    "instituteTypes": [],
+    "includeInPredictions": true
+  },
+  {
+    "programmeId": "iot-cps-b-tech-b-tech-hons-4y-158",
+    "officialName": "Electronics and Communication Engineering (with Specialization of Embedded Systems and Internet of Things) (4 Years, B. Tech / B. Tech (Hons.))",
+    "degree": "B.Tech/B.Tech (Hons.)",
+    "durationYears": 4,
+    "branchId": "iot-cps",
+    "instituteTypes": [],
+    "includeInPredictions": true
+  },
+  {
+    "programmeId": "ai-ds-b-tech-b-tech-hons-4y-159",
+    "officialName": "Computer Science and Engineering (with Specialization of Data Science and Artificial Intelligence) (4 Years, B. Tech / B. Tech (Hons.))",
+    "degree": "B.Tech/B.Tech (Hons.)",
+    "durationYears": 4,
+    "branchId": "ai-ds",
+    "instituteTypes": [],
+    "includeInPredictions": true
+  },
+  {
+    "programmeId": "ai-ml-b-tech-4y-160",
+    "officialName": "Computer Science Engineering (Artificial lntelligence and Machine Learning) (4 Years, Bachelor of Technology)",
+    "degree": "B.Tech",
+    "durationYears": 4,
+    "branchId": "ai-ml",
+    "instituteTypes": [],
+    "includeInPredictions": true
+  },
+  {
+    "programmeId": "data-science-b-tech-4y-161",
+    "officialName": "Computer Science Engineering (Data Science and Analytics) (4 Years, Bachelor of Technology)",
+    "degree": "B.Tech",
+    "durationYears": 4,
+    "branchId": "data-science",
+    "instituteTypes": [],
+    "includeInPredictions": true
+  },
+  {
+    "programmeId": "hci-gaming-b-tech-4y-162",
+    "officialName": "Computer Science Engineering (Human Computer lnteraction and Gaming Technology) (4 Years, Bachelor of Technology)",
+    "degree": "B.Tech",
+    "durationYears": 4,
+    "branchId": "hci-gaming",
+    "instituteTypes": [],
+    "includeInPredictions": true
+  },
+  {
+    "programmeId": "iot-cps-b-tech-4y-163",
+    "officialName": "Electronics and Communication Engineering (Internet of Things) (4 Years, Bachelor of Technology)",
+    "degree": "B.Tech",
+    "durationYears": 4,
+    "branchId": "iot-cps",
+    "instituteTypes": [],
+    "includeInPredictions": true
+  },
+  {
+    "programmeId": "cyber-security-b-tech-4y-164",
+    "officialName": "Cyber Security (4 Years, Bachelor of Technology)",
+    "degree": "B.Tech",
+    "durationYears": 4,
+    "branchId": "cyber-security",
+    "instituteTypes": [
+      "IIIT"
+    ],
+    "includeInPredictions": true
+  },
+  {
+    "programmeId": "vlsi-microelectronics-b-tech-4y-165",
+    "officialName": "Microelectronics and VLSI Design (4 Years, Bachelor of Technology)",
+    "degree": "B.Tech",
+    "durationYears": 4,
+    "branchId": "vlsi-microelectronics",
+    "instituteTypes": [],
+    "includeInPredictions": true
+  },
+  {
+    "programmeId": "iot-cps-b-tech-4y-166",
+    "officialName": "Computer Science and Engineering (Cyber Physical System) (4 Years, Bachelor of Technology)",
+    "degree": "B.Tech",
+    "durationYears": 4,
+    "branchId": "iot-cps",
+    "instituteTypes": [],
+    "includeInPredictions": true
+  },
+  {
+    "programmeId": "engineering-physics-b-tech-4y-167",
+    "officialName": "Physics and Computational Engineering (4 Years, Bachelor of Technology)",
+    "degree": "B.Tech",
+    "durationYears": 4,
+    "branchId": "engineering-physics",
+    "instituteTypes": [],
+    "includeInPredictions": true
+  },
+  {
+    "programmeId": "robotics-automation-b-tech-4y-168",
+    "officialName": "Computer Science and Robotics and AI (4 Years, Bachelor of Technology)",
+    "degree": "B.Tech",
+    "durationYears": 4,
+    "branchId": "robotics-automation",
+    "instituteTypes": [],
+    "includeInPredictions": true
+  },
+  {
+    "programmeId": "metallurgy-materials-integrated-m-tech-5y-169",
+    "officialName": "Materials Engineering (5 Years, Integrated Master of Technology)",
+    "degree": "Integrated M.Tech",
+    "durationYears": 5,
+    "branchId": "metallurgy-materials",
+    "instituteTypes": [],
+    "includeInPredictions": true
+  },
+  {
+    "programmeId": "cse-integrated-m-tech-5y-170",
+    "officialName": "Computer Science and Engineering (5 Years, Integrated Master of Technology)",
+    "degree": "Integrated M.Tech",
+    "durationYears": 5,
+    "branchId": "cse",
+    "instituteTypes": [
+      "GFTI"
+    ],
+    "includeInPredictions": true
+  },
+  {
+    "programmeId": "ai-b-tech-b-tech-hons-4y-171",
+    "officialName": "Computer Science Engineering (Artificial Intelligence) (4 Years, B. Tech / B. Tech (Hons.))",
+    "degree": "B.Tech/B.Tech (Hons.)",
+    "durationYears": 4,
+    "branchId": "ai",
+    "instituteTypes": [],
+    "includeInPredictions": true
+  },
+  {
+    "programmeId": "data-science-b-tech-b-tech-hons-4y-172",
+    "officialName": "Computer Science Engineering (Data Science) (4 Years, B. Tech / B. Tech (Hons.))",
+    "degree": "B.Tech/B.Tech (Hons.)",
+    "durationYears": 4,
+    "branchId": "data-science",
+    "instituteTypes": [],
+    "includeInPredictions": true
+  },
+  {
+    "programmeId": "civil-b-tech-4y-173",
+    "officialName": "Civil and Environmental Engineering (4 Years, Bachelor of Technology)",
+    "degree": "B.Tech",
+    "durationYears": 4,
+    "branchId": "civil",
+    "instituteTypes": [],
+    "includeInPredictions": true
+  },
+  {
+    "programmeId": "agricultural-food-dairy-b-tech-4y-174",
+    "officialName": "Food Technology and Management (4 Years, Bachelor of Technology)",
+    "degree": "B.Tech",
+    "durationYears": 4,
+    "branchId": "agricultural-food-dairy",
+    "instituteTypes": [],
+    "includeInPredictions": true
+  },
+  {
+    "programmeId": "textile-fashion-printing-b-tech-4y-175",
+    "officialName": "Handloom and Textile Technology (4 Years, Bachelor of Technology)",
+    "degree": "B.Tech",
+    "durationYears": 4,
+    "branchId": "textile-fashion-printing",
+    "instituteTypes": [],
+    "includeInPredictions": true
+  },
+  {
+    "programmeId": "chemical-integrated-m-tech-5y-176",
+    "officialName": "Chemical Engineering (5 Years, Integrated Masters in Technology)",
+    "degree": "Integrated M.Tech",
+    "durationYears": 5,
+    "branchId": "chemical",
+    "instituteTypes": [],
+    "includeInPredictions": true
+  },
+  {
+    "programmeId": "aerospace-b-tech-4y-177",
+    "officialName": "Electronics and Communication Engineering (Avionics) (4 Years, Bachelor of Technology)",
+    "degree": "B.Tech",
+    "durationYears": 4,
+    "branchId": "aerospace",
+    "instituteTypes": [],
+    "includeInPredictions": true
+  },
+  {
+    "programmeId": "aerospace-b-tech-4y-178",
+    "officialName": "Aeronautical Engineering (4 Years, Bachelor of Technology)",
+    "degree": "B.Tech",
+    "durationYears": 4,
+    "branchId": "aerospace",
+    "instituteTypes": [],
+    "includeInPredictions": true
+  },
+  {
+    "programmeId": "agricultural-food-dairy-b-tech-4y-179",
+    "officialName": "Dairy Engineering (4 Years, Bachelor of Technology)",
+    "degree": "B.Tech",
+    "durationYears": 4,
+    "branchId": "agricultural-food-dairy",
+    "instituteTypes": [],
+    "includeInPredictions": true
+  },
+  {
+    "programmeId": "textile-fashion-printing-b-tech-4y-180",
+    "officialName": "Fashion and Apparel Engineering (4 Years, Bachelor of Technology)",
+    "degree": "B.Tech",
+    "durationYears": 4,
+    "branchId": "textile-fashion-printing",
+    "instituteTypes": [],
+    "includeInPredictions": true
+  },
+  {
+    "programmeId": "textile-fashion-printing-b-tech-4y-181",
+    "officialName": "Printing and Packaging Technology (4 Years, Bachelor of Technology)",
+    "degree": "B.Tech",
+    "durationYears": 4,
+    "branchId": "textile-fashion-printing",
+    "instituteTypes": [],
+    "includeInPredictions": true
+  },
+  {
+    "programmeId": "ece-b-tech-4y-182",
+    "officialName": "B.Tech in Electronics & Communication Engineering (Rail Engineering) (4 Years, Bachelor of Technology)",
+    "degree": "B.Tech",
+    "durationYears": 4,
+    "branchId": "ece",
+    "instituteTypes": [],
+    "includeInPredictions": true
+  },
+  {
+    "programmeId": "ee-b-tech-4y-183",
+    "officialName": "B.Tech in Electrical Engineering ( Rail Engineering) (4 Years, Bachelor of Technology)",
+    "degree": "B.Tech",
+    "durationYears": 4,
+    "branchId": "ee",
+    "instituteTypes": [],
+    "includeInPredictions": true
+  },
+  {
+    "programmeId": "mechanical-b-tech-4y-184",
+    "officialName": "B.Tech in Mechanical Engineering ( Rail Engineering) (4 Years, Bachelor of Technology)",
+    "degree": "B.Tech",
+    "durationYears": 4,
+    "branchId": "mechanical",
+    "instituteTypes": [],
+    "includeInPredictions": true
+  },
+  {
+    "programmeId": "civil-b-tech-4y-185",
+    "officialName": "B.Tech in Civil Engineering (Rail Engineering) (4 Years, Bachelor of Technology)",
+    "degree": "B.Tech",
+    "durationYears": 4,
+    "branchId": "civil",
+    "instituteTypes": [],
+    "includeInPredictions": true
+  },
+  {
+    "programmeId": "ai-ds-b-tech-4y-186",
+    "officialName": "B.Tech in Artificial Intelligenece and Data Science (Transportation and Logistics) (4 Years, Bachelor of Technology)",
+    "degree": "B.Tech",
+    "durationYears": 4,
+    "branchId": "ai-ds",
+    "instituteTypes": [],
+    "includeInPredictions": true
+  },
+  {
+    "programmeId": "aerospace-b-tech-4y-187",
+    "officialName": "B.Tech in Aviation Engineering (4 Years, Bachelor of Technology)",
+    "degree": "B.Tech",
+    "durationYears": 4,
+    "branchId": "aerospace",
+    "instituteTypes": [],
+    "includeInPredictions": true
+  },
+  {
+    "programmeId": "ocean-maritime-b-tech-4y-188",
+    "officialName": "Maritime Engineering (4 Years, Bachelor of Technology)",
+    "degree": "B.Tech",
+    "durationYears": 4,
+    "branchId": "ocean-maritime",
+    "instituteTypes": [],
+    "includeInPredictions": true
+  },
+  {
+    "programmeId": "ai-ml-b-tech-4y-189",
+    "officialName": "B.Tech in CSE (AI and ML) (4 Years, Bachelor of Technology)",
+    "degree": "B.Tech",
+    "durationYears": 4,
+    "branchId": "ai-ml",
+    "instituteTypes": [
+      "GFTI"
+    ],
+    "includeInPredictions": true
+  },
+  {
+    "programmeId": "cyber-security-b-tech-4y-190",
+    "officialName": "Computer Science and Engineering (Internet of Things, Cyber Security including Block Chain Technology ) (4 Years, Bachelor of Technology)",
+    "degree": "B.Tech",
+    "durationYears": 4,
+    "branchId": "cyber-security",
+    "instituteTypes": [],
+    "includeInPredictions": true
+  },
+  {
+    "programmeId": "ai-ml-b-tech-4y-191",
+    "officialName": "Computer Science and Engineering with minor in AI and ML (4 Years, Bachelor of Technology)",
+    "degree": "B.Tech",
+    "durationYears": 4,
+    "branchId": "ai-ml",
+    "instituteTypes": [],
+    "includeInPredictions": true
+  },
+  {
+    "programmeId": "ece-b-tech-4y-192",
+    "officialName": "B. Tech in Electronics and Communication Engineering with minor in Wearable Electronics (4 Years, Bachelor of Technology)",
+    "degree": "B.Tech",
+    "durationYears": 4,
+    "branchId": "ece",
+    "instituteTypes": [],
+    "includeInPredictions": true
+  },
+  {
+    "programmeId": "ai-ds-b-tech-4y-193",
+    "officialName": "Artificial Intelligence & Data Science - Aviation Systems (4 Years, Bachelor of Technology)",
+    "degree": "B.Tech",
+    "durationYears": 4,
+    "branchId": "ai-ds",
+    "instituteTypes": [],
+    "includeInPredictions": true
+  },
+  {
+    "programmeId": "production-industrial-b-tech-4y-194",
+    "officialName": "Digital Manufacturing and IoT (4 Years, Bachelor of Technology)",
+    "degree": "B.Tech",
+    "durationYears": 4,
+    "branchId": "production-industrial",
+    "instituteTypes": [],
+    "includeInPredictions": true
+  },
+  {
+    "programmeId": "iot-cps-b-tech-4y-195",
+    "officialName": "Internet of Things (IoT) (4 Years, Bachelor of Technology)",
+    "degree": "B.Tech",
+    "durationYears": 4,
+    "branchId": "iot-cps",
+    "instituteTypes": [],
+    "includeInPredictions": true
+  },
+  {
+    "programmeId": "ai-ml-b-tech-m-tech-dual-5y-196",
+    "officialName": "Artificial Intelligence and Machine Learning (5 Years, Bachelor and Master of Technology (Dual Degree))",
+    "degree": "B.Tech+M.Tech (Dual)",
+    "durationYears": 5,
+    "branchId": "ai-ml",
+    "instituteTypes": [],
+    "includeInPredictions": true
+  },
+  {
+    "programmeId": "planning-non-engg-b-plan-4y-197",
+    "officialName": "Planning (4 Years, Bachelor of Planning)",
+    "degree": "B.Plan",
+    "durationYears": 4,
+    "branchId": "planning-non-engg",
+    "instituteTypes": [
+      "GFTI",
+      "SPA"
+    ],
+    "includeInPredictions": false
+  },
+  {
+    "programmeId": "cse-b-tech-4y-198",
+    "officialName": "Computer Engineering (4 Years, Bachelor of Technology)",
+    "degree": "B.Tech",
+    "durationYears": 4,
+    "branchId": "cse",
+    "instituteTypes": [
+      "GFTI"
+    ],
+    "includeInPredictions": true
+  },
+  {
+    "programmeId": "earth-sciences-non-engg-b-tech-4y-199",
+    "officialName": "Geological Engineering (4 Years, Bachelor of Technology)",
+    "degree": "B.Tech",
+    "durationYears": 4,
+    "branchId": "earth-sciences-non-engg",
+    "instituteTypes": [
+      "IIT"
+    ],
+    "includeInPredictions": true
+  },
+  {
+    "programmeId": "dual-engg-mba-b-tech-mba-dual-5y-200",
+    "officialName": "B.Tech (Metallurgical and Materials Engineering) - MBA (IIM Bodh Gaya) (5 Years, Bachelor of Technology and MBA (Dual Degree))",
+    "degree": "B.Tech+MBA (Dual)",
+    "durationYears": 5,
+    "branchId": "dual-engg-mba",
+    "instituteTypes": [
+      "IIT"
+    ],
+    "includeInPredictions": true
+  }
+]

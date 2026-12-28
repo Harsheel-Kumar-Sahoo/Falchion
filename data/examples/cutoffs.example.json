@@ -1,0 +1,22 @@
+{
+  "sample": true,
+  "sources": [
+    { "id": "sample", "name": "SAMPLE, not real data", "url": null, "year": 2026, "retrievedOn": "2026-12-27" }
+  ],
+  "items": [
+    {
+      "instituteId": "sample-institute",
+      "programId": "sample-program",
+      "quota": "HS",
+      "category": "OPEN",
+      "pwd": false,
+      "gender": "gender-neutral",
+      "counselling": "JoSAA",
+      "year": 2026,
+      "round": 6,
+      "isLastRound": true,
+      "opening": { "value": 1000, "preparatory": false },
+      "closing": { "value": 2000, "preparatory": false }
+    }
+  ]
+}

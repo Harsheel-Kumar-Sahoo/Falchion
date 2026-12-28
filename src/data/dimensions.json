@@ -1,0 +1,74 @@
+[
+  {
+    "dimensionId": "abstract-math-and-proofs",
+    "label": "Abstract Math & Proofs",
+    "definition": "Enjoys formal proofs, probability, linear algebra, and solving symbolic problems on paper for their own sake.",
+    "evidenceNote": "Anchored in Investigative / Prediger Ideas axis; separates MATH_COMPUTING, AI, DATA_SCIENCE, QUANTUM_COMPUTING, and ECONOMICS_NON_ENGG from DESIGN, CIVIL, and TEXTILE_FASHION_PRINTING."
+  },
+  {
+    "dimensionId": "physical-laws-and-modeling",
+    "label": "Physical Laws & Modeling",
+    "definition": "Enjoys explaining forces, waves, heat, electricity, or quantum behavior from first principles.",
+    "evidenceNote": "Anchored in Investigative / SETPOINT Technology; separates ENGINEERING_PHYSICS, QUANTUM_COMPUTING, AEROSPACE, EE, ECE, and CHEMICAL from IT_BUSINESS_INFO, CS_BUSINESS, and PLANNING_NON_ENGG."
+  },
+  {
+    "dimensionId": "molecules-chemistry-and-materials",
+    "label": "Molecules, Chemistry & Materials",
+    "definition": "Enjoys chemical reactions, phase behavior, alloys, polymers, or microscopy at the material level.",
+    "evidenceNote": "Anchored in Investigative / SETPOINT Things & Nature; separates CHEMICAL, CHEMICAL_SCIENCE_TECH, METALLURGY_MATERIALS, and TEXTILE_FASHION_PRINTING from CSE, ECE, and CIVIL."
+  },
+  {
+    "dimensionId": "living-systems-and-healthcare",
+    "label": "Living Systems & Healthcare",
+    "definition": "Enjoys biology, genetics, physiology, food science, or building tools that help patients.",
+    "evidenceNote": "Anchored in SETPOINT Health Science & Nature; separates BIOTECH_BIOENGG, BIOMEDICAL, and AGRICULTURAL_FOOD_DAIRY from pure physical/computing branches."
+  },
+  {
+    "dimensionId": "software-logic-and-algorithms",
+    "label": "Software, Logic & Algorithms",
+    "definition": "Enjoys breaking problems into step-by-step instructions, coding, debugging, and automating digital systems.",
+    "evidenceNote": "Anchored in SETPOINT Technology / Investigative; separates CSE, IT_BUSINESS_INFO, CYBER_SECURITY, HCI_GAMING, and AI from CIVIL, MINING, and ARCH_NON_ENGG."
+  },
+  {
+    "dimensionId": "data-evidence-and-prediction",
+    "label": "Data, Evidence & Prediction",
+    "definition": "Enjoys inspecting messy tables, spotting hidden patterns, running statistical tests, and forecasting outcomes.",
+    "evidenceNote": "Anchored in Prediger Data / Conventional-Investigative; separates DATA_SCIENCE, AI_DS, AI_ML, ECONOMICS_NON_ENGG, and PRODUCTION_INDUSTRIAL from MECHANICAL, DESIGN, and ARCH_NON_ENGG."
+  },
+  {
+    "dimensionId": "circuits-chips-and-signals",
+    "label": "Circuits, Chips & Signals",
+    "definition": "Enjoys how electronics, sensors, microcontrollers, wireless waves, and power converters behave physically.",
+    "evidenceNote": "Anchored in Realistic + SETPOINT Technology; separates ECE, VLSI_MICROELECTRONICS, EE, EEE, INSTRUMENTATION, and IOT_CPS from CSE, CHEMICAL, and CIVIL."
+  },
+  {
+    "dimensionId": "machines-structures-and-moving-things",
+    "label": "Machines, Structures & Moving Things",
+    "definition": "Enjoys mechanical assemblies, vehicles, turbines, robots, ships, bridges, or heavy industrial hardware.",
+    "evidenceNote": "Anchored in Realistic / SETPOINT Things; separates MECHANICAL, ROBOTICS_AUTOMATION, AEROSPACE, OCEAN_MARITIME, CIVIL, and MINING from CSE, MATH_COMPUTING, and ECONOMICS_NON_ENGG."
+  },
+  {
+    "dimensionId": "visual-design-form-and-spatial-creativity",
+    "label": "Visual Design, Form & Spatial Creativity",
+    "definition": "Enjoys sketching, aesthetics, 3D prototyping, human ergonomics, building form, or interactive interfaces.",
+    "evidenceNote": "Anchored in Artistic / SETPOINT Creative Expression; separates ARCH_NON_ENGG, DESIGN, HCI_GAMING, and PLANNING_NON_ENGG from EE, METALLURGY_MATERIALS, and MATH_COMPUTING."
+  },
+  {
+    "dimensionId": "systems-business-and-organizing",
+    "label": "Systems, Business & Organizing",
+    "definition": "Enjoys coordinating resources, eliminating bottlenecks, pricing, strategy, and running organizations efficiently.",
+    "evidenceNote": "Anchored in Enterprising + Conventional / SETPOINT Organization & Influence; separates DUAL_ENGG_MBA, CS_BUSINESS, IT_BUSINESS_INFO, PRODUCTION_INDUSTRIAL, and ECONOMICS_NON_ENGG from PURE_SCIENCES_NON_ENGG and ENGINEERING_PHYSICS."
+  },
+  {
+    "dimensionId": "civic-climate-and-societal-impact",
+    "label": "Civic, Climate & Societal Impact",
+    "definition": "Strongly motivated by clean energy, cities, water, food security, safety, or public policy outcomes.",
+    "evidenceNote": "Anchored in Social / SETPOINT People & Nature; separates ENVIRONMENTAL_ENGG, ENERGY_SUSTAINABILITY, PLANNING_NON_ENGG, CIVIL, AGRICULTURAL_FOOD_DAIRY, and BIOMEDICAL from abstract software/finance tracks."
+  },
+  {
+    "dimensionId": "hands-on-lab-workshop-and-making",
+    "label": "Hands-On Lab, Workshop & Making",
+    "definition": "Prefers learning by assembling, measuring, pipetting, soldering, or machining rather than only reading equations.",
+    "evidenceNote": "Anchored in Realistic / SETPOINT Things; separates lab/workshop-heavy branches from screen-only branches (CSE, MATH_COMPUTING, ECONOMICS_NON_ENGG)."
+  }
+]

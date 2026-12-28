@@ -1,0 +1,12 @@
+branchId,field,issue,priority
+all-branches,branch_scores,All 602 rubric scores are marked basis='judgement' because syllabi from >=2 institutes per branch were unavailable.,HIGH
+all-programmes,instituteTypes,145+ rows in programmes.csv had institute_type='not found'; converted to empty array []. Needs JoSAA/CSAB seat-matrix scrape.,HIGH
+ece,officialName (row 90),Truncated JoSAA dropdown string: 'B.Tech. in Electronics and Communication Engineering and M.Tech. in Communication Systems...',HIGH
+design,officialName (row 91),"Truncated JoSAA dropdown fragment: 'Design and Technology) (4 Years, Bachelor of Technology)'",HIGH
+ai-ds,officialName (row 186),Source typo preserved verbatim: 'Intelligenece' in B.Tech in Artificial Intelligenece and Data Science (Transportation and Logistics).,LOW
+ai-ml,officialName (row 160),Source character substitution preserved verbatim: lowercase 'l' in 'lntelligence'.,LOW
+hci-gaming,officialName (row 162),Source character substitution preserved verbatim: lowercase 'l' in 'lnteraction'.,LOW
+earth-sciences-non-engg,category,"'Geological Engineering (4 Years, Bachelor of Technology)' is mapped here (is_engineering=false) despite being a B.Tech degree.",MEDIUM
+pharmacy-missing,programmes.json,CSAB-NEUT 2026 B.Pharm exact official name was 'not found' and omitted rather than invented.,MEDIUM
+all-branches,sources,Individual institute curriculum URLs (>=2 per branch) missing; only JoSAA portal + AICTE overview refs present.,HIGH
+dimensions,alignment,branches.json uses 14 trait scores while dimensions.md recommends 12 quiz dimensions (D1-D12). Kept separate to avoid inventing scores.,MEDIUM

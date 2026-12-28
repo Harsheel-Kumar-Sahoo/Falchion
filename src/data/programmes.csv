@@ -1,0 +1,201 @@
+official_name,degree,duration,branch_family,institute_type
+"Civil Engineering (4 Years, Bachelor of Technology)",B.Tech,4 Years,CIVIL,IIT/NIT/GFTI
+"Computer Science and Engineering (4 Years, Bachelor of Technology)",B.Tech,4 Years,CSE,IIT/NIT/IIIT/GFTI
+"Electrical Engineering (4 Years, Bachelor of Technology)",B.Tech,4 Years,EE,IIT/NIT/GFTI
+"Electronics and Communication Engineering (4 Years, Bachelor of Technology)",B.Tech,4 Years,ECE,IIT/NIT/IIIT/GFTI
+"Engineering Physics (4 Years, Bachelor of Technology)",B.Tech,4 Years,ENGINEERING_PHYSICS,IIT
+"Mathematics and Computing (4 Years, Bachelor of Technology)",B.Tech,4 Years,MATH_COMPUTING,IIT/IIIT
+"Mechanical Engineering (4 Years, Bachelor of Technology)",B.Tech,4 Years,MECHANICAL,IIT/NIT/GFTI
+"Metallurgical and Materials Engineering (4 Years, Bachelor of Technology)",B.Tech,4 Years,METALLURGY_MATERIALS,IIT/NIT
+"Aerospace Engineering (4 Years, Bachelor of Technology)",B.Tech,4 Years,AEROSPACE,IIT
+"Chemical Engineering (4 Years, Bachelor of Technology)",B.Tech,4 Years,CHEMICAL,IIT/NIT/GFTI
+"Environmental Science and Engineering (4 Years, Bachelor of Technology)",B.Tech,4 Years,ENVIRONMENTAL_ENGG,not found
+"Metallurgical Engineering and Materials Science (4 Years, Bachelor of Technology)",B.Tech,4 Years,METALLURGY_MATERIALS,IIT
+"Industrial Engineering and Operations Research (4 Years, Bachelor of Technology)",B.Tech,4 Years,PRODUCTION_INDUSTRIAL,not found
+"Energy Engineering (4 Years, Bachelor of Technology)",B.Tech,4 Years,ENERGY_SUSTAINABILITY,not found
+"Chemistry (4 Years, Bachelor of Science)",B.S.,4 Years,PURE_SCIENCES_NON_ENGG,not found
+"Economics (4 Years, Bachelor of Science)",B.S.,4 Years,ECONOMICS_NON_ENGG,IIT
+"BS in Mathematics (4 Years, Bachelor of Science)",B.S.,4 Years,PURE_SCIENCES_NON_ENGG,not found
+"Applied Geophysics (4 Years, Bachelor of Science)",B.S.,4 Years,EARTH_SCIENCES_NON_ENGG,not found
+"Electrical Engineering (5 Years, Bachelor and Master of Technology (Dual Degree))",B.Tech+M.Tech (Dual),5 Years,EE,IIT
+"B.Tech in General Engineering (4 Years, Bachelor of Technology)",B.Tech,4 Years,GENERAL_ENGG_SCIENCE,not found
+"B.Tech in Materials Science and Engineering (4 Years, Bachelor of Technology)",B.Tech,4 Years,METALLURGY_MATERIALS,IIT
+"B.Tech in Microelectronics & VLSI (4 Years, Bachelor of Technology)",B.Tech,4 Years,VLSI_MICROELECTRONICS,not found
+"B.Tech in Mathematics and Computing (4 Years, Bachelor of Technology)",B.Tech,4 Years,MATH_COMPUTING,IISc
+"Bio Engineering (4 Years, Bachelor of Technology)",B.Tech,4 Years,BIOTECH_BIOENGG,not found
+"Quantum Science and Engineering (4 Years, Bachelor of Technology)",B.Tech,4 Years,QUANTUM_COMPUTING,not found
+"Chemical Engineering with Data Analytics (4 Years, Bachelor of Technology)",B.Tech,4 Years,CHEMICAL,IIT
+"Agricultural Engineering with Data Analytics (4 Years, Bachelor of Technology)",B.Tech,4 Years,AGRICULTURAL_FOOD_DAIRY,not found
+"Data Science and Artificial Intelligence (4 Years, Bachelor of Technology)",B.Tech,4 Years,AI_DS,IIT/IIIT/GFTI
+"BS in Chemical Sciences (4 Years, Bachelor of Science)",B.S.,4 Years,PURE_SCIENCES_NON_ENGG,not found
+"Biotechnology and Biochemical Engineering (4 Years, Bachelor of Technology)",B.Tech,4 Years,BIOTECH_BIOENGG,not found
+"Electrical Engineering (Power and Automation) (4 Years, Bachelor of Technology)",B.Tech,4 Years,EE,not found
+"Abu Dhabi Campus - Energy Engineering (4 Years, Bachelor of Technology)",B.Tech,4 Years,ENERGY_SUSTAINABILITY,IIT
+"Design (4 Years, Bachelor of Technology)",B.Tech,4 Years,DESIGN,not found
+"Abu Dhabi Campus - Computer Science and Engineering (4 Years, Bachelor of Technology)",B.Tech,4 Years,CSE,IIT
+"Production and Industrial Engineering (4 Years, Bachelor of Technology)",B.Tech,4 Years,PRODUCTION_INDUSTRIAL,not found
+"Textile Technology (4 Years, Bachelor of Technology)",B.Tech,4 Years,TEXTILE_FASHION_PRINTING,not found
+"Abu Dhabi Campus - Chemical Engineering (4 Years, Bachelor of Technology)",B.Tech,4 Years,CHEMICAL,IIT
+"Abu Dhabi Campus - Electrical Engineering (4 Years, Bachelor of Technology)",B.Tech,4 Years,EE,IIT
+"Engineering and Computational Mechanics (4 Years, Bachelor of Technology)",B.Tech,4 Years,COMPUTATIONAL_ENGG,not found
+"Materials Engineering (4 Years, Bachelor of Technology)",B.Tech,4 Years,METALLURGY_MATERIALS,IIT/NIT
+"Chemical Engineering (5 Years, Bachelor and Master of Technology (Dual Degree))",B.Tech+M.Tech (Dual),5 Years,CHEMICAL,not found
+"Computer Science and Engineering (5 Years, Bachelor and Master of Technology (Dual Degree))",B.Tech+M.Tech (Dual),5 Years,CSE,IIT
+"Mathematics and Computing (5 Years, Bachelor and Master of Technology (Dual Degree))",B.Tech+M.Tech (Dual),5 Years,MATH_COMPUTING,not found
+"Biomedical Engineering and Data Science (4 Years, Bachelor of Technology)",B.Tech,4 Years,BIOMEDICAL,not found
+"Space Science and Engineering (4 Years, Bachelor of Technology)",B.Tech,4 Years,AEROSPACE,not found
+"Environmental Economics and Sustainable Engineering (4 Years, Bachelor of Technology)",B.Tech,4 Years,ENVIRONMENTAL_ENGG,IIT
+"Applied and Industrial Chemistry (4 Years, Bachelor of Science)",B.S.,4 Years,PURE_SCIENCES_NON_ENGG,not found
+"Agricultural and Food Engineering (4 Years, Bachelor of Technology)",B.Tech,4 Years,AGRICULTURAL_FOOD_DAIRY,not found
+"Electronics and Electrical Communication Engineering (4 Years, Bachelor of Technology)",B.Tech,4 Years,ECE,not found
+"Instrumentation Engineering (4 Years, Bachelor of Technology)",B.Tech,4 Years,INSTRUMENTATION,not found
+"Manufacturing Science and Engineering (4 Years, Bachelor of Technology)",B.Tech,4 Years,PRODUCTION_INDUSTRIAL,not found
+"Mining Engineering (4 Years, Bachelor of Technology)",B.Tech,4 Years,MINING,IIT
+"Ocean Engineering and Naval Architecture (4 Years, Bachelor of Technology)",B.Tech,4 Years,OCEAN_MARITIME,not found
+"Industrial and Systems Engineering (4 Years, Bachelor of Technology)",B.Tech,4 Years,PRODUCTION_INDUSTRIAL,not found
+"Artificial Intelligence (4 Years, Bachelor of Technology)",B.Tech,4 Years,AI,IIIT/GFTI
+"Biomedical Engineering (4 Years, Bachelor of Technology)",B.Tech,4 Years,BIOMEDICAL,not found
+"Physics (4 Years, Bachelor of Science)",B.S.,4 Years,PURE_SCIENCES_NON_ENGG,not found
+"Mathematics and Computing (4 Years, Bachelor of Science)",B.S.,4 Years,MATH_COMPUTING,not found
+"Applied Geology (4 Years, Bachelor of Science)",B.S.,4 Years,EARTH_SCIENCES_NON_ENGG,not found
+"Exploration Geophysics (4 Years, Bachelor of Science)",B.S.,4 Years,EARTH_SCIENCES_NON_ENGG,not found
+"Architecture (5 Years, Bachelor of Architecture)",B.Arch,5 Years,ARCH_NON_ENGG,IIT/NIT/GFTI
+"Computational Engineering (4 Years, Bachelor of Technology)",B.Tech,4 Years,COMPUTATIONAL_ENGG,IIT
+"Industrial Chemistry (4 Years, Bachelor of Technology)",B.Tech,4 Years,CHEMICAL_SCIENCE_TECH,not found
+"Electrical Engineering (IC Design and Technology) (4 Years, Bachelor of Technology)",B.Tech,4 Years,VLSI_MICROELECTRONICS,IIT
+"Engineering Science (4 Years, Bachelor of Technology)",B.Tech,4 Years,GENERAL_ENGG_SCIENCE,not found
+"Materials Science and Metallurgical Engineering (4 Years, Bachelor of Technology)",B.Tech,4 Years,METALLURGY_MATERIALS,not found
+"Biotechnology and Bioinformatics (4 Years, Bachelor of Technology)",B.Tech,4 Years,BIOTECH_BIOENGG,IIT
+"Electronics Engineering (4 Years, Bachelor of Technology)",B.Tech,4 Years,ECE,not found
+"Civil and Infrastructure Engineering (4 Years, Bachelor of Technology)",B.Tech,4 Years,CIVIL,IIT
+"Artificial Intelligence and Data Science (4 Years, Bachelor of Technology)",B.Tech,4 Years,AI_DS,IIT/IIIT
+"Engineering Physics (4 Years, Bachelor of Science)",B.S.,4 Years,ENGINEERING_PHYSICS,not found
+"Engineering Chemistry (4 Years, Bachelor of Science)",B.S.,4 Years,CHEMICAL_SCIENCE_TECH,IIT
+"Biological Sciences and Bioengineering (4 Years, Bachelor of Technology)",B.Tech,4 Years,BIOTECH_BIOENGG,not found
+"Materials Science and Engineering (4 Years, Bachelor of Technology)",B.Tech,4 Years,METALLURGY_MATERIALS,not found
+"Intelligent Systems (4 Years, Bachelor of Technology)",B.Tech,4 Years,AI,not found
+"Mathematics and Scientific Computing (4 Years, Bachelor of Science)",B.S.,4 Years,MATH_COMPUTING,not found
+"Earth Sciences (4 Years, Bachelor of Science)",B.S.,4 Years,EARTH_SCIENCES_NON_ENGG,not found
+"Statistics and Data Science (4 Years, Bachelor of Science)",B.S.,4 Years,DATA_SCIENCE,not found
+"Biological Engineering (4 Years, Bachelor of Technology)",B.Tech,4 Years,BIOTECH_BIOENGG,not found
+"Artificial Intelligence and Data Analytics (4 Years, Bachelor of Technology)",B.Tech,4 Years,AI_DS,IIT
+"Computational Engineering and Mechanics (4 Years, Bachelor of Technology)",B.Tech,4 Years,COMPUTATIONAL_ENGG,not found
+"Instrumentation and Biomedical Engineering (4 Years, Bachelor of Technology)",B.Tech,4 Years,BIOMEDICAL,not found
+"Naval Architecture and Ocean Engineering (4 Years, Bachelor of Technology)",B.Tech,4 Years,OCEAN_MARITIME,not found
+"Biological Science (4 Years, Bachelor of Science)",B.S.,4 Years,PURE_SCIENCES_NON_ENGG,not found
+"Aerospace Engineering (5 Years, Bachelor and Master of Technology (Dual Degree))",B.Tech+M.Tech (Dual),5 Years,AEROSPACE,not found
+"Engineering Design (5 Years, Bachelor and Master of Technology (Dual Degree))",B.Tech+M.Tech (Dual),5 Years,DESIGN,IIT
+"Integrated Circuit Design & Technology (4 Years, Bachelor of Technology)",B.Tech,4 Years,VLSI_MICROELECTRONICS,not found
+"Chemical Science and Technology (4 Years, Bachelor of Technology)",B.Tech,4 Years,CHEMICAL_SCIENCE_TECH,IIT
+"Electrical and Electronics Engineering (4 Years, Bachelor of Technology)",B.Tech,4 Years,EEE,IIT/NIT/GFTI
+"B.Tech. in Electronics and Communication Engineering and M.Tech. in Communication Systems...",B.Tech+M.Tech (Dual),5 Years,ECE,IIT
+"Design and Technology) (4 Years, Bachelor of Technology)",B.Tech,4 Years,DESIGN,not found
+"Computer Science and Engineering with Specialization in Data Science (5 Years, Bachelor and Master of Technology (Dual Degree))",B.Tech+M.Tech (Dual),5 Years,DATA_SCIENCE,not found
+"Computer Science and Engineering with Specialization in Cyber Security (5 Years, Bachelor and Master of Technology (Dual Degree))",B.Tech+M.Tech (Dual),5 Years,CYBER_SECURITY,not found
+"Electronics and Communication Engineering with Specialization in Microelectronics and VLSI System Design (5 Years, Bachelor and Master of Technology (Dual Degree))",B.Tech+M.Tech (Dual),5 Years,VLSI_MICROELECTRONICS,not found
+"Electrical Engineering with Specialization In Power System Engineering (5 Years, Bachelor and Master of Technology (Dual Degree))",B.Tech+M.Tech (Dual),5 Years,EE,not found
+"Mechanical Engineering with Specialization in Manufacturing and Industrial Engineering (5 Years, Bachelor and Master of Technology (Dual Degree))",B.Tech+M.Tech (Dual),5 Years,PRODUCTION_INDUSTRIAL,not found
+"Civil Engineering with Specialization in Construction Technology and Management (5 Years, Bachelor and Master of Technology (Dual Degree))",B.Tech+M.Tech (Dual),5 Years,CIVIL,not found
+"Material Science and Engineering (5 Years, Bachelor and Master of Technology (Dual Degree))",B.Tech+M.Tech (Dual),5 Years,METALLURGY_MATERIALS,not found
+"Mathematics and Computing Technology (5 Years, Bachelor and Master of Technology (Dual Degree))",B.Tech+M.Tech (Dual),5 Years,MATH_COMPUTING,not found
+"Chemical Technology (5 Years, Bachelor and Master of Technology (Dual Degree))",B.Tech+M.Tech (Dual),5 Years,CHEMICAL,not found
+"Bio Medical Engineering (4 Years, Bachelor of Technology)",B.Tech,4 Years,BIOMEDICAL,not found
+"Artificial Intelligence and Machine Learning (4 Years, Bachelor of Technology)",B.Tech,4 Years,AI_ML,GFTI
+"Industrial Internet of Things (4 Years, Bachelor of Technology)",B.Tech,4 Years,IOT_CPS,not found
+"ROBOTICS & AUTOMATION (4 Years, Bachelor of Technology)",B.Tech,4 Years,ROBOTICS_AUTOMATION,not found
+"Microelectronics & VLSI Engineering (4 Years, Bachelor of Technology)",B.Tech,4 Years,VLSI_MICROELECTRONICS,not found
+"SUSTAINABLE ENERGY TECHNOLOGIES (4 Years, Bachelor of Technology)",B.Tech,4 Years,ENERGY_SUSTAINABILITY,not found
+"Civil Engineering (5 Years, Bachelor and Master of Technology (Dual Degree))",B.Tech+M.Tech (Dual),5 Years,CIVIL,not found
+"Mechanical Engineering (5 Years, Bachelor and Master of Technology (Dual Degree))",B.Tech+M.Tech (Dual),5 Years,MECHANICAL,not found
+"Industrial Design (4 Years, Bachelor of Technology)",B.Tech,4 Years,DESIGN,not found
+"Food Process Engineering (4 Years, Bachelor of Technology)",B.Tech,4 Years,AGRICULTURAL_FOOD_DAIRY,not found
+"Metallurgical and Materials Engineering (5 Years, Bachelor and Master of Technology (Dual Degree))",B.Tech+M.Tech (Dual),5 Years,METALLURGY_MATERIALS,not found
+"Mining Engineering (5 Years, Bachelor and Master of Technology (Dual Degree))",B.Tech+M.Tech (Dual),5 Years,MINING,not found
+"Ceramic Engineering and M.Tech Industrial Ceramic (5 Years, Bachelor and Master of Technology (Dual Degree))",B.Tech+M.Tech (Dual),5 Years,METALLURGY_MATERIALS,not found
+"Life Science (5 Years, Integrated Master of Science)",Integrated M.Sc.,5 Years,PURE_SCIENCES_NON_ENGG,not found
+"Electronics and Communication Engineering (VLSI Design and Technology) (4 Years, Bachelor of Technology)",B.Tech,4 Years,VLSI_MICROELECTRONICS,not found
+"Computer Science and Engineering ( Artificial Intelligence & Data Science) (4 Years, Bachelor of Technology)",B.Tech,4 Years,AI_DS,NIT
+"Electrical and Electronics Engineering (Electric Mobility) (4 Years, Bachelor of Technology)",B.Tech,4 Years,EEE,not found
+"Physics (5 Years, Integrated Master of Science)",Integrated M.Sc.,5 Years,PURE_SCIENCES_NON_ENGG,not found
+"Mathematics (5 Years, Integrated Master of Science)",Integrated M.Sc.,5 Years,PURE_SCIENCES_NON_ENGG,not found
+"Artificial Intelligence (5 Years, Integrated B. Tech. and M. Tech.)",Integrated B.Tech+M.Tech,5 Years,AI,not found
+"Chemistry (5 Years, Integrated Bachelor of Science-Master of Science)",Integrated BS-MS,5 Years,PURE_SCIENCES_NON_ENGG,not found
+"Physics (5 Years, Integrated Bachelor of Science-Master of Science)",Integrated BS-MS,5 Years,PURE_SCIENCES_NON_ENGG,not found
+"Mathematics (5 Years, Integrated Bachelor of Science-Master of Science)",Integrated BS-MS,5 Years,PURE_SCIENCES_NON_ENGG,not found
+"Chemical Technology (Bioprocess Technology) (4 Years, Bachelor of Technology)",B.Tech,4 Years,CHEMICAL,not found
+"Computer Science and Engineering (Artificial Intelligence and Data Science) (4 Years, Bachelor of Technology)",B.Tech,4 Years,AI_DS,NIT
+"Electronics and Telecommunication Engineering (4 Years, Bachelor of Technology)",B.Tech,4 Years,ECE,not found
+"Metallurgy and Materials Engineering (4 Years, Bachelor of Technology)",B.Tech,4 Years,METALLURGY_MATERIALS,not found
+"Applied Geology (5 Years, Integrated Master of Science)",Integrated M.Sc.,5 Years,EARTH_SCIENCES_NON_ENGG,not found
+"Mathematics and Scientific Computing (4 Years, Bachelor of Technology)",B.Tech,4 Years,MATH_COMPUTING,not found
+"Integrated B. Tech.(IT) and M. Tech (IT) (5 Years, Integrated B. Tech. and M. Tech.)",Integrated B.Tech+M.Tech,5 Years,IT_BUSINESS_INFO,IIIT
+"Integrated B. Tech.(IT) and MBA (5 Years, Integrated B. Tech. and MBA)",Integrated B.Tech+MBA,5 Years,DUAL_ENGG_MBA,IIIT
+"Electronics Communication and Artificial Intelligence (4 Years, Bachelor of Technology)",B.Tech,4 Years,ECE,not found
+"Computer Science and Engineering (Cyber Security) (4 Years, Bachelor of Technology)",B.Tech,4 Years,CYBER_SECURITY,IIIT
+"Computer Science & Engineering (Data Science and Analytics) (4 Years, Bachelor of Technology)",B.Tech,4 Years,DATA_SCIENCE,not found
+"Computer Science and Engineering (Artificial Intelligence) (4 Years, Bachelor of Technology)",B.Tech,4 Years,AI,not found
+"Computer Science and Engineering (Data Science) (4 Years, Bachelor of Technology)",B.Tech,4 Years,DATA_SCIENCE,IIIT
+"Applied and Computational Physics (4 Years, Bachelor of Technology)",B.Tech,4 Years,ENGINEERING_PHYSICS,not found
+"Information Technology-Business Informatics (4 Years, Bachelor of Technology)",B.Tech,4 Years,IT_BUSINESS_INFO,not found
+"Information Technology (5 Years, Bachelor and Master of Technology (Dual Degree))",B.Tech+M.Tech (Dual),5 Years,IT_BUSINESS_INFO,not found
+"B. Tech. Information Technology-Business Informatics (IT- BIn) - Master of Business Administration (MBA) (5 Years, Bachelor of Technology and MBA (Dual Degree))",B.Tech+MBA (Dual),5 Years,DUAL_ENGG_MBA,not found
+"Design Engineering (4 Years, Bachelor of Technology)",B.Tech,4 Years,DESIGN,not found
+"Smart Manufacturing (4 Years, Bachelor of Technology)",B.Tech,4 Years,PRODUCTION_INDUSTRIAL,not found
+"Computer Science and Engineering with Major in Artificial Intelligence (4 Years, Bachelor of Technology)",B.Tech,4 Years,AI,not found
+"B.Tech. in Electronics and Communication Engineering and M.Tech. in Microelectronics and VLSI Systems (5 Years, Bachelor and Master of Technology (Dual Degree))",B.Tech+M.Tech (Dual),5 Years,VLSI_MICROELECTRONICS,not found
+"B.Tech in Mechanical Engineering and M.Tech in AI and Robotics (5 Years, B.Tech. + M.Tech./MS (Dual Degree))",B.Tech+M.Tech/MS (Dual),5 Years,ROBOTICS_AUTOMATION,not found
+"Electronics and Communication Engineering with specialization in VLSI and Embedded Systems (4 Years, Bachelor of Technology)",B.Tech,4 Years,VLSI_MICROELECTRONICS,not found
+"Computer Science and Engineering with specialization in Artificial Intelligence and Data Science (4 Years, Bachelor of Technology)",B.Tech,4 Years,AI_DS,not found
+"Computer Science and Engineering with specialization in Quantum Technologies (4 Years, Bachelor of Technology)",B.Tech,4 Years,QUANTUM_COMPUTING,not found
+"Computer Science and Engineering with specialization in Cyber Security (4 Years, Bachelor of Technology)",B.Tech,4 Years,CYBER_SECURITY,not found
+"Electronics and Communication Engineering (VLSI Design) (4 Years, Bachelor of Technology)",B.Tech,4 Years,VLSI_MICROELECTRONICS,not found
+"Computer Science and Business (4 Years, Bachelor of Technology)",B.Tech,4 Years,CS_BUSINESS,not found
+"Computer Science (4 Years, Bachelor of Technology)",B.Tech,4 Years,CSE,not found
+"Computer Science and Artificial Intelligence (4 Years, Bachelor of Technology)",B.Tech,4 Years,AI,not found
+"Artificial Intelligence and Computing (4 Years, Bachelor of Technology)",B.Tech,4 Years,AI,not found
+"Electronics and Communication Engineering with specialization in Design and Manufacturing (4 Years, Bachelor of Technology)",B.Tech,4 Years,ECE,not found
+"Mechanical Engineering with specialization in Design and Manufacturing (4 Years, Bachelor of Technology)",B.Tech,4 Years,MECHANICAL,not found
+"Artificial Intelligence and Data Science (5 Years, Bachelor and Master of Technology (Dual Degree))",B.Tech+M.Tech (Dual),5 Years,AI_DS,not found
+"Electronics and Communication Engineering (with Specialization of Embedded Systems and Internet of Things) (4 Years, B. Tech / B. Tech (Hons.))",B.Tech/B.Tech (Hons.),4 Years,IOT_CPS,not found
+"Computer Science and Engineering (with Specialization of Data Science and Artificial Intelligence) (4 Years, B. Tech / B. Tech (Hons.))",B.Tech/B.Tech (Hons.),4 Years,AI_DS,not found
+"Computer Science Engineering (Artificial lntelligence and Machine Learning) (4 Years, Bachelor of Technology)",B.Tech,4 Years,AI_ML,not found
+"Computer Science Engineering (Data Science and Analytics) (4 Years, Bachelor of Technology)",B.Tech,4 Years,DATA_SCIENCE,not found
+"Computer Science Engineering (Human Computer lnteraction and Gaming Technology) (4 Years, Bachelor of Technology)",B.Tech,4 Years,HCI_GAMING,not found
+"Electronics and Communication Engineering (Internet of Things) (4 Years, Bachelor of Technology)",B.Tech,4 Years,IOT_CPS,not found
+"Cyber Security (4 Years, Bachelor of Technology)",B.Tech,4 Years,CYBER_SECURITY,IIIT
+"Microelectronics and VLSI Design (4 Years, Bachelor of Technology)",B.Tech,4 Years,VLSI_MICROELECTRONICS,not found
+"Computer Science and Engineering (Cyber Physical System) (4 Years, Bachelor of Technology)",B.Tech,4 Years,IOT_CPS,not found
+"Physics and Computational Engineering (4 Years, Bachelor of Technology)",B.Tech,4 Years,ENGINEERING_PHYSICS,not found
+"Computer Science and Robotics and AI (4 Years, Bachelor of Technology)",B.Tech,4 Years,ROBOTICS_AUTOMATION,not found
+"Materials Engineering (5 Years, Integrated Master of Technology)",Integrated M.Tech,5 Years,METALLURGY_MATERIALS,not found
+"Computer Science and Engineering (5 Years, Integrated Master of Technology)",Integrated M.Tech,5 Years,CSE,GFTI
+"Computer Science Engineering (Artificial Intelligence) (4 Years, B. Tech / B. Tech (Hons.))",B.Tech/B.Tech (Hons.),4 Years,AI,not found
+"Computer Science Engineering (Data Science) (4 Years, B. Tech / B. Tech (Hons.))",B.Tech/B.Tech (Hons.),4 Years,DATA_SCIENCE,not found
+"Civil and Environmental Engineering (4 Years, Bachelor of Technology)",B.Tech,4 Years,CIVIL,not found
+"Food Technology and Management (4 Years, Bachelor of Technology)",B.Tech,4 Years,AGRICULTURAL_FOOD_DAIRY,not found
+"Handloom and Textile Technology (4 Years, Bachelor of Technology)",B.Tech,4 Years,TEXTILE_FASHION_PRINTING,not found
+"Chemical Engineering (5 Years, Integrated Masters in Technology)",Integrated M.Tech,5 Years,CHEMICAL,not found
+"Electronics and Communication Engineering (Avionics) (4 Years, Bachelor of Technology)",B.Tech,4 Years,AEROSPACE,not found
+"Aeronautical Engineering (4 Years, Bachelor of Technology)",B.Tech,4 Years,AEROSPACE,not found
+"Dairy Engineering (4 Years, Bachelor of Technology)",B.Tech,4 Years,AGRICULTURAL_FOOD_DAIRY,not found
+"Fashion and Apparel Engineering (4 Years, Bachelor of Technology)",B.Tech,4 Years,TEXTILE_FASHION_PRINTING,not found
+"Printing and Packaging Technology (4 Years, Bachelor of Technology)",B.Tech,4 Years,TEXTILE_FASHION_PRINTING,not found
+"B.Tech in Electronics & Communication Engineering (Rail Engineering) (4 Years, Bachelor of Technology)",B.Tech,4 Years,ECE,not found
+"B.Tech in Electrical Engineering ( Rail Engineering) (4 Years, Bachelor of Technology)",B.Tech,4 Years,EE,not found
+"B.Tech in Mechanical Engineering ( Rail Engineering) (4 Years, Bachelor of Technology)",B.Tech,4 Years,MECHANICAL,not found
+"B.Tech in Civil Engineering (Rail Engineering) (4 Years, Bachelor of Technology)",B.Tech,4 Years,CIVIL,not found
+"B.Tech in Artificial Intelligenece and Data Science (Transportation and Logistics) (4 Years, Bachelor of Technology)",B.Tech,4 Years,AI_DS,not found
+"B.Tech in Aviation Engineering (4 Years, Bachelor of Technology)",B.Tech,4 Years,AEROSPACE,not found
+"Maritime Engineering (4 Years, Bachelor of Technology)",B.Tech,4 Years,OCEAN_MARITIME,not found
+"B.Tech in CSE (AI and ML) (4 Years, Bachelor of Technology)",B.Tech,4 Years,AI_ML,GFTI
+"Computer Science and Engineering (Internet of Things, Cyber Security including Block Chain Technology ) (4 Years, Bachelor of Technology)",B.Tech,4 Years,CYBER_SECURITY,not found
+"Computer Science and Engineering with minor in AI and ML (4 Years, Bachelor of Technology)",B.Tech,4 Years,AI_ML,not found
+"B. Tech in Electronics and Communication Engineering with minor in Wearable Electronics (4 Years, Bachelor of Technology)",B.Tech,4 Years,ECE,not found
+"Artificial Intelligence & Data Science - Aviation Systems (4 Years, Bachelor of Technology)",B.Tech,4 Years,AI_DS,not found
+"Digital Manufacturing and IoT (4 Years, Bachelor of Technology)",B.Tech,4 Years,PRODUCTION_INDUSTRIAL,not found
+"Internet of Things (IoT) (4 Years, Bachelor of Technology)",B.Tech,4 Years,IOT_CPS,not found
+"Artificial Intelligence and Machine Learning (5 Years, Bachelor and Master of Technology (Dual Degree))",B.Tech+M.Tech (Dual),5 Years,AI_ML,not found
+"Planning (4 Years, Bachelor of Planning)",B.Plan,4 Years,PLANNING_NON_ENGG,GFTI/SPA
+"Computer Engineering (4 Years, Bachelor of Technology)",B.Tech,4 Years,CSE,GFTI
+"Geological Engineering (4 Years, Bachelor of Technology)",B.Tech,4 Years,EARTH_SCIENCES_NON_ENGG,IIT
+"B.Tech (Metallurgical and Materials Engineering) - MBA (IIM Bodh Gaya) (5 Years, Bachelor of Technology and MBA (Dual Degree))",B.Tech+MBA (Dual),5 Years,DUAL_ENGG_MBA,IIT

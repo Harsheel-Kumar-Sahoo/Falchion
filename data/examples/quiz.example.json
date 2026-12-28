@@ -1,0 +1,21 @@
+{
+  "sample": true,
+  "topics": [
+    { "id": "coding", "label": { "en": "SAMPLE topic: coding" } },
+    { "id": "machines", "label": { "en": "SAMPLE topic: machines" } }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "text": { "en": "SAMPLE question: which would you rather do?" },
+      "options": [
+        { "id": "a", "label": { "en": "Write a small program" }, "scores": { "coding": 2 } },
+        { "id": "b", "label": { "en": "Take apart a motor" }, "scores": { "machines": 2 } }
+      ]
+    }
+  ],
+  "branchScores": {
+    "sample-branch-a": { "coding": 5, "machines": 1 },
+    "sample-branch-b": { "coding": 1, "machines": 5 }
+  }
+}
