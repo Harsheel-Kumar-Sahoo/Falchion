@@ -9,6 +9,8 @@ import BranchPage from './pages/BranchPage';
 import Compare from './pages/Compare';
 import Explore from './pages/Explore';
 import Home from './pages/Home';
+import Predict from './pages/Predict';
+import Preferences from './pages/Preferences';
 import Quiz from './pages/Quiz';
 import Results from './pages/Results';
 import Shortlist from './pages/Shortlist';
@@ -18,6 +20,7 @@ const NAV = [
   ['/quiz', 'Quiz'],
   ['/compare', 'Compare'],
   ['/shortlist', 'Shortlist'],
+  ['/preferences', 'My list'],
 ];
 
 function Layout() {
@@ -33,7 +36,7 @@ function Layout() {
         <Link to="/" className="font-serif text-2xl font-semibold no-underline">
           Qunivo
         </Link>
-        <nav aria-label="Main" className="order-3 flex w-full gap-5 sm:order-none sm:w-auto">
+        <nav aria-label="Main" className="order-3 flex w-full flex-wrap gap-x-5 sm:order-none sm:w-auto">
           {NAV.map(([to, label]) => (
             <NavLink key={to} to={to} className="py-2 no-underline aria-[current=page]:font-semibold aria-[current=page]:underline">
               {label}
@@ -58,6 +61,8 @@ function Layout() {
           <Route path="/compare" element={<Compare />} />
           <Route path="/quiz" element={<Quiz />} />
           <Route path="/results" element={<Results />} />
+          <Route path="/predict" element={<Predict />} />
+          <Route path="/preferences" element={<Preferences />} />
           <Route path="/shortlist" element={<Shortlist />} />
           <Route path="*" element={<Home />} />
         </Routes>
@@ -83,7 +88,7 @@ function Layout() {
           ))}
         </p>
         <p>
-          No login and no tracking. Your answers and shortlist stay in this browser.
+          No login and no tracking. Your answers, rank details and shortlist stay in this browser.
         </p>
         <p>
           Made with <Heart size={14} fill="currentColor" className="inline text-error" role="img" aria-label="love" /> by{' '}

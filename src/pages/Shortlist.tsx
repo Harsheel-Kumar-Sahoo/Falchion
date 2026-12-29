@@ -46,7 +46,7 @@ export default function Shortlist() {
       <button
         type="button"
         className="btn btn-secondary"
-        onClick={() => window.confirm('Delete your quiz answers and shortlist from this browser?') && clear()}
+        onClick={() => window.confirm('Delete your quiz answers, rank details, preference list and shortlist from this browser?') && clear()}
       >
         Delete my data
       </button>
