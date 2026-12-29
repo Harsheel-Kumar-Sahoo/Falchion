@@ -86,7 +86,10 @@ export default function Predict() {
                 <h3>{o.institute}</h3>
                 <p>{o.programme}</p>
                 <p className="text-sm text-muted">
-                  {typeOf(o.institute)} · {LOCATIONS[o.institute] ?? 'State not available'}
+                  {typeOf(o.institute)} · {LOCATIONS[o.institute] ?? 'State not available'} ·{' '}
+                  {INFO[o.institute]?.ranking
+                    ? `NIRF ${INFO[o.institute].ranking!.year} engineering rank ${INFO[o.institute].ranking!.nirfRank}`
+                    : 'Not in NIRF 2025 top 100'}
                 </p>
                 <p className="text-sm">
                   {branch && mine.includes(branch)

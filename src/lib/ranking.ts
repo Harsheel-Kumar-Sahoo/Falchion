@@ -108,6 +108,10 @@ export function rankOptions<T extends Rankable>(
     if (c === 'type') return typeOf(o.institute) === about.instituteType ? 1 : 0;
 
     const { read, higher } = FIGURES[c];
+    if (c === 'ranking') {
+      const nirf = read(info[o.institute]);
+      return nirf === undefined ? 0 : 1 / nirf;
+    }
     const all = Object.values(info).flatMap((i) => read(i) ?? []);
     const low = Math.min(...all);
     const high = Math.max(...all);
