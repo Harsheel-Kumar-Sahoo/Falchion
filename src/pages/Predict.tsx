@@ -10,7 +10,7 @@ import { choiceId } from '../lib/preferences';
 import { useBranchData } from '../lib/branchData';
 import { dimensionIds, programmes, questions } from '../lib/catalog';
 import { predict, type Cutoffs, type Option, type Profile } from '../lib/predict';
-import { CRITERIA, hasData, rankOptions, type InstituteInfo } from '../lib/ranking';
+import { CRITERIA, hasData, LOCATIONS, rankOptions, typeOf, type InstituteInfo } from '../lib/ranking';
 import { questionsFor, scoreQuiz } from '../lib/scoring';
 import { useSaved } from '../lib/storage';
 
@@ -51,9 +51,9 @@ export default function Predict() {
   const result = submitted && data ? predict(data, profile, STATES_BY_INSTITUTE) : null;
   const branch = (o: Option) => branchOf.get(o.programme) ?? '';
   const eligible = result?.options.filter((o) => !onlyMine || !mine.length || mine.includes(branch(o)));
-  const shown = eligible && rankOptions(eligible.map((o) => ({ ...o, branchId: branch(o) })), saved.ranking, mine, INFO);
-  const used = saved.ranking.filter((c) => hasData(c, INFO, mine));
-  const unused = saved.ranking.filter((c) => !hasData(c, INFO, mine));
+  const shown = eligible && rankOptions(eligible.map((o) => ({ ...o, branchId: branch(o) })), saved.ranking, mine, INFO, saved);
+  const used = saved.ranking.filter((c) => hasData(c, INFO, mine, saved));
+  const unused = saved.ranking.filter((c) => !hasData(c, INFO, mine, saved));
 
   // Latest year and round in the data, to warn if later rounds are missing
   const latestYear = Math.max(...(data?.rows.map((r) => r[6]) ?? [0]));
@@ -85,6 +85,9 @@ export default function Predict() {
                 <span className="tag">{o.band}</span>
                 <h3>{o.institute}</h3>
                 <p>{o.programme}</p>
+                <p className="text-sm text-muted">
+                  {typeOf(o.institute)} · {LOCATIONS[o.institute] ?? 'State not available'}
+                </p>
                 <p className="text-sm">
                   {branch && mine.includes(branch)
                     ? `${name(branch)} is number ${mine.indexOf(branch) + 1} in your quiz results. `
@@ -164,7 +167,7 @@ export default function Predict() {
             </p>
             {unused.length > 0 && (
               <p className="text-sm text-muted">
-                Not counted yet, no data: {unused.map((c) => CRITERIA[c].title).join(', ')}.
+                Not counted yet: {unused.map((c) => CRITERIA[c].title).join(', ')}.
               </p>
             )}
             <div className="flex flex-wrap gap-3">

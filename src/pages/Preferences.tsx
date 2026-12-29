@@ -31,7 +31,7 @@ export default function Preferences() {
     if (!window.confirm('Replace your current order with a suggested one?')) return;
     setChoices(
       (['JoSAA', 'CSAB'] as const).flatMap((c) =>
-        rankOptions(listOf(c), ranking, quizBranches, infoData as Record<string, InstituteInfo>),
+                rankOptions(listOf(c), ranking, quizBranches, infoData as Record<string, InstituteInfo>, saved),
       ),
     );
     setMessage('Ordered by your priorities. You can still move anything.');

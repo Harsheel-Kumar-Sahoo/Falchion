@@ -4,12 +4,12 @@ import SortableList from '../components/SortableList';
 import infoData from '../data/institute_info.json';
 import { useBranchData } from '../lib/branchData';
 import { dimensionIds, questions } from '../lib/catalog';
-import { CRITERIA, hasData, type InstituteInfo } from '../lib/ranking';
+import { CRITERIA, hasData, INSTITUTE_TYPES, type InstituteInfo, type InstituteType } from '../lib/ranking';
 import { questionsFor, scoreQuiz } from '../lib/scoring';
 import { useSaved } from '../lib/storage';
 
 export default function Priorities() {
-  const { saved, setRanking, setOnboarded } = useSaved();
+  const { saved, setRanking, setOnboarded, setInstituteType } = useSaved();
   const { scores } = useBranchData();
   const navigate = useNavigate();
   const quiz = scoreQuiz(questionsFor(questions, saved.quiz.mode), saved.quiz.answers, dimensionIds, scores);
@@ -37,9 +37,26 @@ export default function Priorities() {
               {i + 1}. {CRITERIA[c].title}
             </h3>
             <p className="text-sm text-muted">{CRITERIA[c].detail}</p>
-            {c !== 'interest' && !hasData(c, infoData as Record<string, InstituteInfo>, quizBranches) && (
-              <span className="tag">No data yet, so it will not change the order</span>
+            {c === 'type' && (
+              <label className="mt-2 block text-sm font-semibold">
+                Which type first?
+                <select
+                  className="font-normal"
+                  value={saved.instituteType}
+                  onChange={(e) => setInstituteType(e.target.value as InstituteType | '')}
+                >
+                  <option value="">No preference</option>
+                  {INSTITUTE_TYPES.map((t) => <option key={t}>{t}</option>)}
+                </select>
+              </label>
             )}
+            {c === 'home' && !saved.profile.homeState && (
+              <span className="tag">Add your home state in your JEE details to use this</span>
+            )}
+            {!['interest', 'type', 'home'].includes(c) &&
+              !hasData(c, infoData as Record<string, InstituteInfo>, quizBranches) && (
+                <span className="tag">No data yet, so it will not change the order</span>
+              )}
           </>
         )}
       />
