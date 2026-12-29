@@ -1,7 +1,8 @@
 /** Everything personal stays in this browser's localStorage. */
 import { createContext, useContext, useEffect, useState, type ReactNode } from 'react';
 import { EMPTY_PROFILE, type Profile } from './predict';
-import type { Choice, Priorities } from './preferences';
+import type { Choice } from './preferences';
+import { DEFAULT_ORDER, type Criterion } from './ranking';
 import type { Answers, Mode } from './scoring';
 
 export interface Saved {
@@ -10,11 +11,12 @@ export interface Saved {
   programmes: string[]; // shortlisted programmeIds
   profile: Profile;     // rank details for the college list
   choices: Choice[];    // preference list, in the student's order
-  priorities: Priorities;
+  ranking: Criterion[];  // what matters most, first to last
+  onboarded: boolean;    // first-visit steps finished or skipped
 }
 
 const KEY = 'qunivo.mvp.v1';
-const EMPTY: Saved = { quiz: { mode: 'quick', index: 0, answers: {} }, branches: [], programmes: [], profile: EMPTY_PROFILE, choices: [], priorities: { first: 'quiz', second: 'rank', kind: 'NIT' } };
+const EMPTY: Saved = { quiz: { mode: 'quick', index: 0, answers: {} }, branches: [], programmes: [], profile: EMPTY_PROFILE, choices: [], ranking: DEFAULT_ORDER, onboarded: false };
 
 function read(): Saved {
   try {
@@ -39,7 +41,8 @@ function useSavedState() {
     setQuiz: (quiz: Partial<Saved['quiz']>) => setSaved((s) => ({ ...s, quiz: { ...s.quiz, ...quiz } })),
     setProfile: (profile: Profile) => setSaved((s) => ({ ...s, profile })),
     setChoices: (choices: Choice[]) => setSaved((s) => ({ ...s, choices })),
-    setPriorities: (priorities: Priorities) => setSaved((s) => ({ ...s, priorities })),
+    setRanking: (ranking: Criterion[]) => setSaved((s) => ({ ...s, ranking })),
+    setOnboarded: (onboarded: boolean) => setSaved((s) => ({ ...s, onboarded })),
     toggle: (list: 'branches' | 'programmes', id: string) =>
       setSaved((s) => ({
         ...s,

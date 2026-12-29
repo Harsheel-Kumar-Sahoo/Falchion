@@ -89,3 +89,17 @@
   main { border: 0; }
   .print-item { break-inside: avoid; }
 }
+
+/* Printing and "Save as PDF": black on white, list only */
+@media print {
+  :root, :root.dark {
+    --color-paper: #ffffff;
+    --color-beige: #ffffff;
+    --color-navy: #111111;
+    --color-muted: #333333;
+    --color-gold-ink: #5c4218;
+  }
+  header, footer, .no-print { display: none !important; }
+  main { border: 0; }
+  .print-item { break-inside: avoid; }
+}

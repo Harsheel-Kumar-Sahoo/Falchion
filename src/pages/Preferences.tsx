@@ -1,81 +1,20 @@
-import { closestCenter, DndContext, KeyboardSensor, PointerSensor, useSensor, useSensors, type DragEndEvent } from '@dnd-kit/core';
-import { SortableContext, sortableKeyboardCoordinates, useSortable, verticalListSortingStrategy } from '@dnd-kit/sortable';
-import { CSS } from '@dnd-kit/utilities';
-import { ArrowDown, ArrowUp, FileDown, GripVertical, Trash2 } from 'lucide-react';
+import { FileDown, Trash2 } from 'lucide-react';
 import { useState } from 'react';
 import { Link } from 'react-router';
+import SortableList from '../components/SortableList';
+import infoData from '../data/institute_info.json';
 import { useBranchData } from '../lib/branchData';
 import { dimensionIds, questions } from '../lib/catalog';
-import { CRITERIA, KINDS, move, suggestOrder, type Choice, type Criterion, type InstituteKind, type Priorities } from '../lib/preferences';
+import type { Choice } from '../lib/preferences';
+import { rankOptions, type InstituteInfo } from '../lib/ranking';
 import { questionsFor, scoreQuiz } from '../lib/scoring';
 import { useSaved } from '../lib/storage';
 
-const iconButton =
-  'inline-flex size-11 cursor-pointer items-center justify-center rounded-sm border border-navy/30 disabled:cursor-not-allowed disabled:opacity-30';
-
-interface ItemProps {
-  choice: Choice;
-  position: number;
-  total: number;
-  onMove: (to: number) => void;
-  onRemove: () => void;
-}
-
-function Item({ choice, position, total, onMove, onRemove }: ItemProps) {
-  const { attributes, listeners, setNodeRef, setActivatorNodeRef, transform, transition, isDragging } = useSortable({ id: choice.id });
-  const label = `${choice.institute}, ${choice.programme}`;
-
-  return (
-    <li
-      ref={setNodeRef}
-      style={{ transform: CSS.Translate.toString(transform), transition }}
-      className={`print-item rule flex gap-3 bg-paper py-4 ${isDragging ? 'relative z-10 border border-gold' : ''}`}
-    >
-      {/* touch-none lets a finger drag the handle without scrolling the page */}
-      <button
-        type="button"
-        ref={setActivatorNodeRef}
-        {...attributes}
-        {...listeners}
-        aria-label={`Drag to reorder: ${label}`}
-        className="no-print flex w-8 shrink-0 cursor-grab touch-none items-center justify-center self-stretch text-muted"
-      >
-        <GripVertical size={20} aria-hidden />
-      </button>
-      <div className="min-w-0 grow">
-        <p className="eyebrow">
-          Choice {position + 1} · {choice.band}
-        </p>
-        <h3>{choice.institute}</h3>
-        <p>{choice.programme}</p>
-        <p className="text-sm text-muted">
-          Median closing rank {choice.median} ({choice.seat}, {choice.quota} quota)
-        </p>
-        <div className="no-print mt-2 flex gap-2">
-          <button type="button" className={iconButton} disabled={position === 0} aria-label={`Move up: ${label}`} onClick={() => onMove(position - 1)}>
-            <ArrowUp size={18} aria-hidden />
-          </button>
-          <button type="button" className={iconButton} disabled={position === total - 1} aria-label={`Move down: ${label}`} onClick={() => onMove(position + 1)}>
-            <ArrowDown size={18} aria-hidden />
-          </button>
-          <button type="button" className={`${iconButton} ml-auto`} aria-label={`Remove: ${label}`} onClick={onRemove}>
-            <Trash2 size={18} aria-hidden />
-          </button>
-        </div>
-      </div>
-    </li>
-  );
-}
-
 export default function Preferences() {
-  const { saved, setChoices, setPriorities } = useSaved();
+  const { saved, setChoices } = useSaved();
   const { scores } = useBranchData();
   const [message, setMessage] = useState('');
-  const { choices, priorities } = saved;
-  const sensors = useSensors(
-    useSensor(PointerSensor, { activationConstraint: { distance: 4 } }),
-    useSensor(KeyboardSensor, { coordinateGetter: sortableKeyboardCoordinates }),
-  );
+  const { choices, ranking } = saved;
 
   const quiz = scoreQuiz(questionsFor(questions, saved.quiz.mode), saved.quiz.answers, dimensionIds, scores);
   const quizBranches = quiz.top.map((r) => r.branchId);
@@ -90,26 +29,13 @@ export default function Preferences() {
 
   const suggest = () => {
     if (!window.confirm('Replace your current order with a suggested one?')) return;
-    setChoices((['JoSAA', 'CSAB'] as const).flatMap((c) => suggestOrder(listOf(c), priorities, quizBranches)));
-    setMessage(`Ordered by: ${CRITERIA[priorities.first]}, then ${CRITERIA[priorities.second]}. You can still move anything.`);
+    setChoices(
+      (['JoSAA', 'CSAB'] as const).flatMap((c) =>
+        rankOptions(listOf(c), ranking, quizBranches, infoData as Record<string, InstituteInfo>),
+      ),
+    );
+    setMessage('Ordered by your priorities. You can still move anything.');
   };
-
-  const select = (label: string, key: keyof Priorities, options: [string, string][]) => (
-    <label className="block text-sm font-semibold">
-      {label}
-      <select
-        className="font-normal"
-        value={priorities[key]}
-        onChange={(e) => setPriorities({ ...priorities, [key]: e.target.value as Criterion & InstituteKind })}
-      >
-        {options.map(([value, text]) => (
-          <option key={value} value={value}>
-            {text}
-          </option>
-        ))}
-      </select>
-    </label>
-  );
 
   if (choices.length === 0) {
     return (
@@ -134,18 +60,13 @@ export default function Preferences() {
       </p>
 
       <div className="no-print card space-y-3">
-        <div className="grid gap-3 sm:grid-cols-3">
-          {select('Matters most', 'first', Object.entries(CRITERIA))}
-          {select('Then', 'second', Object.entries(CRITERIA))}
-          {select('Preferred type', 'kind', KINDS.map((k) => [k, k]))}
+        <div className="flex flex-wrap gap-3">
+          <button type="button" className="btn btn-secondary" onClick={suggest}>
+            Order by my priorities
+          </button>
+          <Link to="/priorities" className="btn btn-secondary">Change priorities</Link>
         </div>
-        <button type="button" className="btn btn-secondary" onClick={suggest}>
-          Suggest an order
-        </button>
-        <p className="text-sm text-muted">
-          Closing ranks from different seat types or exams are not directly comparable.
-          {quizBranches.length === 0 && ' Take the quiz to order by branch match.'}
-        </p>
+        <p className="text-sm text-muted">Closing ranks from different seat types or exams are not directly comparable.</p>
       </div>
       <p role="status" className="no-print text-sm">
         {message}
@@ -163,32 +84,35 @@ export default function Preferences() {
       {(['JoSAA', 'CSAB'] as const).map((counselling) => {
         const list = listOf(counselling);
         if (!list.length) return null;
-        const onDragEnd = ({ active, over }: DragEndEvent) => {
-          if (!over) return;
-          const at = (id: unknown) => list.findIndex((c) => c.id === id);
-          replace(counselling, move(list, at(active.id), at(over.id)));
-        };
         return (
           <div key={counselling}>
             <h2>
               {counselling} choices ({list.length})
             </h2>
-            <DndContext sensors={sensors} collisionDetection={closestCenter} onDragEnd={onDragEnd}>
-              <SortableContext items={list.map((c) => c.id)} strategy={verticalListSortingStrategy}>
-                <ol>
-                  {list.map((choice, i) => (
-                    <Item
-                      key={choice.id}
-                      choice={choice}
-                      position={i}
-                      total={list.length}
-                      onMove={(to) => replace(counselling, move(list, i, to))}
-                      onRemove={() => replace(counselling, list.filter((c) => c.id !== choice.id))}
-                    />
-                  ))}
-                </ol>
-              </SortableContext>
-            </DndContext>
+            <SortableList
+              items={list}
+              idOf={(c) => c.id}
+              labelOf={(c) => `${c.institute}, ${c.programme}`}
+              onChange={(next) => replace(counselling, next)}
+              render={(c, i) => (
+                <>
+                  <p className="eyebrow">Choice {i + 1} · {c.band}</p>
+                  <h3>{c.institute}</h3>
+                  <p>{c.programme}</p>
+                  <p className="text-sm text-muted">Median closing rank {c.median} ({c.seat}, {c.quota} quota)</p>
+                </>
+              )}
+              extra={(c) => (
+                <button
+                  type="button"
+                  className="ml-auto inline-flex size-11 cursor-pointer items-center justify-center rounded-sm border border-navy/30"
+                  aria-label={`Remove: ${c.institute}, ${c.programme}`}
+                  onClick={() => replace(counselling, list.filter((x) => x.id !== c.id))}
+                >
+                  <Trash2 size={18} aria-hidden />
+                </button>
+              )}
+            />
           </div>
         );
       })}

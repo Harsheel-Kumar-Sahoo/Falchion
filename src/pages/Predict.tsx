@@ -1,13 +1,16 @@
 import { Check, Plus } from 'lucide-react';
 import { useEffect, useState } from 'react';
 import { Link } from 'react-router';
-import { BANDS, FINAL_ROUND, STATES } from '../config/prediction';
+import RankFields from '../components/RankFields';
+import { FINAL_ROUND } from '../config/prediction';
 import extraBranches from '../data/programme_branches_extra.json';
+import infoData from '../data/institute_info.json';
 import stateData from '../data/institute_states.json';
 import { choiceId } from '../lib/preferences';
 import { useBranchData } from '../lib/branchData';
 import { dimensionIds, programmes, questions } from '../lib/catalog';
-import { predict, type Cutoffs, type ExamRanks, type Option, type Profile } from '../lib/predict';
+import { predict, type Cutoffs, type Option, type Profile } from '../lib/predict';
+import { CRITERIA, hasData, rankOptions, type InstituteInfo } from '../lib/ranking';
 import { questionsFor, scoreQuiz } from '../lib/scoring';
 import { useSaved } from '../lib/storage';
 
@@ -18,13 +21,14 @@ const branchOf = new Map<string, string>([
   ...programmes.map((p): [string, string] => [p.officialName.replace(/\s+/g, ' '), p.branchId]),
 ]);
 const PAGE = 30;
+const INFO = infoData as Record<string, InstituteInfo>;
 
 export default function Predict() {
   const { saved, setProfile, setChoices } = useSaved();
   const { loading, scores, name } = useBranchData();
   const [data, setData] = useState<Cutoffs | null>();
-  const [submitted, setSubmitted] = useState(false);
-  const [onlyMine, setOnlyMine] = useState(true);
+  const [submitted, setSubmitted] = useState(() => Boolean(saved.profile.homeState && saved.profile.main.common));
+  const [onlyMine, setOnlyMine] = useState(saved.ranking[0] === 'interest');
   const [limit, setLimit] = useState(PAGE);
   const profile = saved.profile;
 
@@ -37,54 +41,19 @@ export default function Predict() {
   if (loading || data === undefined) return <p role="status">Loading…</p>;
 
   const quiz = scoreQuiz(questionsFor(questions, saved.quiz.mode), saved.quiz.answers, dimensionIds, scores);
-  if (quiz.status === 'incomplete' || quiz.status === 'uniform') {
-    return (
-      <section className="space-y-4">
-        <h1>Take the quiz first</h1>
-        <p>Your college list is ordered by the branches that match your answers.</p>
-        <Link to="/quiz" className="btn btn-primary">Go to the quiz</Link>
-      </section>
-    );
-  }
   const mine = quiz.top.map((r) => r.branchId);
 
-  const update = (change: Partial<Profile>) => {
-    setProfile({ ...profile, ...change });
+  const update = (next: Profile) => {
+    setProfile(next);
     setSubmitted(false);
   };
 
-  const rankInput = (exam: 'main' | 'advanced', key: keyof ExamRanks, label: string, required = false) => (
-    <label className="block text-sm font-semibold">
-      {label}
-      <input
-        type="number" min={1} step={1} inputMode="numeric" required={required} className="font-normal"
-        value={profile[exam][key] ?? ''}
-        onChange={(e) => update({ [exam]: { ...profile[exam], [key]: e.target.value ? Number(e.target.value) : undefined } })}
-      />
-    </label>
-  );
-
-  const examFields = (exam: 'main' | 'advanced', title: string) => (
-    <fieldset className="rule space-y-3 pt-3">
-      <legend className="pr-3 font-semibold">{title}</legend>
-      <div className="grid gap-3 sm:grid-cols-2">
-        {rankInput(exam, 'common', 'Common rank (CRL)', exam === 'main')}
-        {profile.category !== 'OPEN' && rankInput(exam, 'category', `${profile.category} category rank`)}
-        {profile.pwd && rankInput(exam, 'commonPwd', 'CRL-PwD rank')}
-        {profile.pwd && profile.category !== 'OPEN' && rankInput(exam, 'categoryPwd', `${profile.category}-PwD rank`)}
-      </div>
-    </fieldset>
-  );
-
   const result = submitted && data ? predict(data, profile, STATES_BY_INSTITUTE) : null;
-  const fit = (o: Option) => {
-    const at = mine.indexOf(branchOf.get(o.programme) ?? '');
-    return at < 0 ? mine.length : at;
-  };
-  const bandOrder = (o: Option) => BANDS.findIndex((b) => b.id === o.band);
-  const shown = result?.options
-    .filter((o) => !onlyMine || !mine.length || fit(o) < mine.length)
-    .sort((a, b) => fit(a) - fit(b) || bandOrder(a) - bandOrder(b) || a.median - b.median);
+  const branch = (o: Option) => branchOf.get(o.programme) ?? '';
+  const eligible = result?.options.filter((o) => !onlyMine || !mine.length || mine.includes(branch(o)));
+  const shown = eligible && rankOptions(eligible.map((o) => ({ ...o, branchId: branch(o) })), saved.ranking, mine, INFO);
+  const used = saved.ranking.filter((c) => hasData(c, INFO, mine));
+  const unused = saved.ranking.filter((c) => !hasData(c, INFO, mine));
 
   // Latest year and round in the data, to warn if later rounds are missing
   const latestYear = Math.max(...(data?.rows.map((r) => r[6]) ?? [0]));
@@ -122,6 +91,12 @@ export default function Predict() {
                     : 'Not one of your quiz branches. '}
                   Your rank {o.rank} against a median closing rank of {o.median} ({o.seat}, {o.quota} quota, {o.gender}).
                 </p>
+                <p className="text-sm">
+                  Placement, median salary:{' '}
+                  {INFO[o.institute]?.placement
+                    ? `₹${INFO[o.institute].placement!.medianSalaryInr.toLocaleString('en-IN')} (${INFO[o.institute].placement!.source}, ${INFO[o.institute].placement!.year})`
+                    : 'Not available'}
+                </p>
                 <p className="text-sm text-muted">
                   Closing rank by year: {o.years.map((y) => `${y.year} (round ${y.round}): ${y.closing}`).join(' · ')}
                 </p>
@@ -148,7 +123,7 @@ export default function Predict() {
 
   return (
     <section className="max-w-3xl space-y-6">
-      <h1>Colleges for your rank</h1>
+      <h1>Your institutes and branches</h1>
       {!data ? (
         <p className="card border-dashed">
           Cutoff data has not been added yet, so no colleges can be listed. See README.md for how to add it.
@@ -158,45 +133,20 @@ export default function Predict() {
           {data.sample && (
             <p role="alert" className="card font-semibold">SAMPLE data. These colleges and ranks are made up.</p>
           )}
-          <form
-            className="space-y-4"
-            onSubmit={(e) => {
-              e.preventDefault();
-              setSubmitted(true);
-              setLimit(PAGE);
-            }}
-          >
-            <div className="grid gap-3 sm:grid-cols-3">
-              <label className="block text-sm font-semibold">
-                Category
-                <select className="font-normal" value={profile.category} onChange={(e) => update({ category: e.target.value as Profile['category'] })}>
-                  {['OPEN', 'EWS', 'OBC-NCL', 'SC', 'ST'].map((c) => <option key={c}>{c}</option>)}
-                </select>
-              </label>
-              <label className="block text-sm font-semibold">
-                Seat pool
-                <select className="font-normal" value={profile.female ? 'f' : 'n'} onChange={(e) => update({ female: e.target.value === 'f' })}>
-                  <option value="n">Gender-neutral only</option>
-                  <option value="f">Female candidate (both pools)</option>
-                </select>
-              </label>
-              <label className="block text-sm font-semibold">
-                Home state (Class 12)
-                <select required className="font-normal" value={profile.homeState} onChange={(e) => update({ homeState: e.target.value })}>
-                  <option value="">Choose</option>
-                  {STATES.map((s) => <option key={s}>{s}</option>)}
-                </select>
-              </label>
-            </div>
-            <label className="flex min-h-11 items-center gap-3">
-              <input type="checkbox" className="size-4" checked={profile.pwd} onChange={(e) => update({ pwd: e.target.checked })} />
-              I am eligible for PwD seats
-            </label>
-            {examFields('main', 'JEE Main')}
-            {examFields('advanced', 'JEE Advanced (leave empty if not qualified)')}
-            <p className="text-sm text-muted">These details stay in this browser.</p>
-            <button type="submit" className="btn btn-primary">Show colleges</button>
-          </form>
+          <details className="card" open={!submitted}>
+            <summary className="min-h-11 cursor-pointer font-semibold">My JEE details</summary>
+            <form
+              className="mt-3 space-y-4"
+              onSubmit={(e) => {
+                e.preventDefault();
+                setSubmitted(true);
+                setLimit(PAGE);
+              }}
+            >
+              <RankFields profile={profile} onChange={update} />
+              <button type="submit" className="btn btn-primary">Show colleges</button>
+            </form>
+          </details>
         </>
       )}
 
@@ -208,6 +158,20 @@ export default function Predict() {
 
       {result && (
         <>
+          <div className="space-y-2">
+            <p>
+              <strong>Ordered by:</strong> {used.map((c) => CRITERIA[c].title).join(', then ')}.
+            </p>
+            {unused.length > 0 && (
+              <p className="text-sm text-muted">
+                Not counted yet, no data: {unused.map((c) => CRITERIA[c].title).join(', ')}.
+              </p>
+            )}
+            <div className="flex flex-wrap gap-3">
+              <Link to="/priorities" className="btn btn-secondary">Change priorities</Link>
+              {!mine.length && <Link to="/quiz" className="btn btn-secondary">Take the quiz</Link>}
+            </div>
+          </div>
           <p className="border-l-2 border-gold pl-4">
             Based on closing ranks up to {latestYear} round {latestRound}. Past cutoffs do not guarantee admission.
           </p>

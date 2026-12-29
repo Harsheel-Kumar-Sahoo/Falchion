@@ -16,6 +16,8 @@ const CHOICES: [Answer, string][] = [
 
 export default function Quiz() {
   const { saved, setQuiz } = useSaved();
+  // First-time visitors go on to the priorities step
+  const after = saved.onboarded ? '/results' : '/priorities';
   const { mode, index, answers } = saved.quiz;
   const [params] = useSearchParams();
   const [started, setStarted] = useState(params.has('review'));
@@ -33,7 +35,7 @@ export default function Quiz() {
   function start(next: Mode) {
     const first = questionsFor(questions, next).findIndex((q) => answers[q.id] === undefined);
     setQuiz({ mode: next, index: Math.max(first, 0) });
-    if (first === -1) navigate('/results');
+    if (first === -1) navigate(after);
     else setStarted(true);
   }
 
@@ -41,6 +43,7 @@ export default function Quiz() {
     const count = Object.keys(answers).length;
     return (
       <section className="max-w-2xl space-y-5">
+        {!saved.onboarded && <p className="eyebrow">Step 2 of 3</p>}
         <h1>Interest quiz</h1>
         <p>
           Rate how much you would enjoy each activity. It takes no special knowledge. This is an exploration guide, not a
@@ -73,7 +76,7 @@ export default function Quiz() {
       onSubmit={(e) => {
         e.preventDefault();
         if (answer === undefined) return;
-        if (last) navigate('/results');
+        if (last) navigate(after);
         else setQuiz({ index: index + 1 });
       }}
     >

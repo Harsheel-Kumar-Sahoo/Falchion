@@ -1,19 +1,21 @@
 import { ExternalLink, Heart } from 'lucide-react';
 import { useEffect } from 'react';
-import { HashRouter, Link, NavLink, Route, Routes, useLocation } from 'react-router';
+import { HashRouter, Link, Navigate, NavLink, Route, Routes, useLocation } from 'react-router';
 import Splash from './components/Splash';
 import { ThemeToggle } from './components/ui';
 import { BranchDataProvider, useBranchData } from './lib/branchData';
-import { SavedProvider } from './lib/storage';
+import { SavedProvider, useSaved } from './lib/storage';
 import BranchPage from './pages/BranchPage';
 import Compare from './pages/Compare';
 import Explore from './pages/Explore';
 import Home from './pages/Home';
 import Predict from './pages/Predict';
 import Preferences from './pages/Preferences';
+import Priorities from './pages/Priorities';
 import Quiz from './pages/Quiz';
 import Results from './pages/Results';
 import Shortlist from './pages/Shortlist';
+import Start from './pages/Start';
 
 const NAV = [
   ['/explore', 'Explore'],
@@ -26,6 +28,9 @@ const NAV = [
 function Layout() {
   const { pathname } = useLocation();
   const { problems } = useBranchData();
+  const { saved } = useSaved();
+  // A first-time visitor begins with their details, then the quiz, then priorities
+  const firstVisit = !saved.onboarded && !['/start', '/quiz', '/priorities'].includes(pathname);
   useEffect(() => {
     window.scrollTo(0, 0);
   }, [pathname]);
@@ -54,7 +59,10 @@ function Layout() {
             {p}
           </p>
         ))}
+        {firstVisit && <Navigate to="/start" replace />}
         <Routes>
+          <Route path="/start" element={<Start />} />
+          <Route path="/priorities" element={<Priorities />} />
           <Route path="/" element={<Home />} />
           <Route path="/explore" element={<Explore />} />
           <Route path="/branches/:id" element={<BranchPage />} />
