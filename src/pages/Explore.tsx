@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import { Link, useSearchParams } from 'react-router';
+import InstitutionList from '../components/InstitutionList';
 import { SaveButton } from '../components/ui';
 import { useBranchData } from '../lib/branchData';
 import { branchIds, NAME_FLAGS, programmes } from '../lib/catalog';
@@ -12,7 +13,7 @@ const NONE = 'Not listed';
 export default function Explore() {
   const { name } = useBranchData();
   const [params, setParams] = useSearchParams();
-  const view = params.get('view') === 'branches' ? 'branches' : 'programmes';
+  const view = (['branches', 'institutions'] as const).find((v) => v === params.get('view')) ?? 'programmes';
   const [filters, setFilters] = useState({ text: '', degree: '', years: '', branch: params.get('branch') ?? '', type: '' });
   const set = (key: keyof typeof filters) => (e: { target: { value: string } }) =>
     setFilters({ ...filters, [key]: e.target.value });
@@ -44,8 +45,8 @@ export default function Explore() {
   return (
     <section className="space-y-6">
       <h1>Explore</h1>
-      <div className="flex gap-2">
-        {(['programmes', 'branches'] as const).map((v) => (
+      <div className="flex flex-wrap gap-3">
+        {(['programmes', 'branches', 'institutions'] as const).map((v) => (
           <button
             key={v}
             type="button"
@@ -58,7 +59,9 @@ export default function Explore() {
         ))}
       </div>
 
-      {view === 'branches' ? (
+      {view === 'institutions' ? (
+        <InstitutionList />
+      ) : view === 'branches' ? (
         <ul className="grid gap-x-8 sm:grid-cols-2">
           {branchIds.map((id) => (
             <li key={id} className="rule flex items-center justify-between gap-3 py-3">

@@ -1,4 +1,4 @@
-import { Bookmark, Compass, ExternalLink, Heart, ListOrdered, Scale, Zap } from 'lucide-react';
+import { Bookmark, Compass, ExternalLink, Heart, House, ListOrdered, Scale, Zap } from 'lucide-react';
 import { useEffect } from 'react';
 import { HashRouter, Link, Navigate, NavLink, Route, Routes, useLocation } from 'react-router';
 import Splash from './components/Splash';
@@ -20,6 +20,7 @@ import Shortlist from './pages/Shortlist';
 import Start from './pages/Start';
 
 const NAV = [
+  { to: '/', label: 'Home', icon: House },
   { to: '/quiz', label: 'Quiz', icon: Zap },
   { to: '/preferences', label: 'My list', icon: ListOrdered },
   { to: '/shortlist', label: 'Shortlist', icon: Bookmark },
@@ -35,12 +36,12 @@ function Sidebar() {
         Qunivo
       </Link>
       <nav aria-label="Main">
-        <ul className="grid grid-cols-5 md:block md:space-y-2">
+        <ul className="grid grid-cols-6 md:block md:space-y-2">
           {NAV.map(({ to, label, icon: Icon }) => (
             <li key={to}>
               <NavLink
                 to={to}
-                className="flex min-h-14 flex-col items-center justify-center gap-1 text-sm font-semibold no-underline aria-[current=page]:bg-lime aria-[current=page]:text-ink md:min-h-11 md:flex-row md:justify-start md:gap-3 md:rounded-full md:px-4"
+                className="flex min-h-14 flex-col items-center justify-center gap-1 text-xs font-semibold md:text-sm no-underline aria-[current=page]:bg-lime aria-[current=page]:text-ink md:min-h-11 md:flex-row md:justify-start md:gap-3 md:rounded-full md:px-4"
               >
                 <Icon size={20} aria-hidden />
                 {label}
