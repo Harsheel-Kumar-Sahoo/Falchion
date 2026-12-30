@@ -103,3 +103,22 @@ export function scoreQuiz(
   const spread = ranked.length > 1 ? ranked[0].similarity - ranked[ranked.length - 1].similarity : Infinity;
   return { status: spread < RULES.closeSpread ? 'close' : 'ok', profile, top };
 }
+
+/** True once every question of the quick quiz (or the longer one) has an answer. */
+export const hasFinishedQuiz = (all: Question[], answers: Answers) =>
+  questionsFor(all, 'quick').every((q) => answers[q.id] !== undefined);
+
+/** How closely each branch's pattern matches yours, from 0 to 100. A similarity score, not a probability. */
+export function matchScores(result: Result, branches: BranchScore[] | null): Record<string, number> {
+  if (result.status !== 'ok' && result.status !== 'close') return {};
+  const covered = Object.keys(result.profile);
+  const you = centre(covered.map((d) => result.profile[d]));
+  return Object.fromEntries(
+    (branches ?? [])
+      .filter((b) => covered.every((d) => typeof b.scores[d]?.score === 'number'))
+      .map((b) => {
+        const similarity = cosine(you, centre(covered.map((d) => b.scores[d].score / 5)));
+        return [b.branchId, Math.round(Math.max(0, similarity) * 100)];
+      }),
+  );
+}

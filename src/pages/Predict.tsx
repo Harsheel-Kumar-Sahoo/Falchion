@@ -1,6 +1,6 @@
-import { Check, Plus } from 'lucide-react';
 import { useEffect, useState } from 'react';
 import { Link } from 'react-router';
+import OptionCard from '../components/OptionCard';
 import RankFields from '../components/RankFields';
 import { FINAL_ROUND } from '../config/prediction';
 import extraBranches from '../data/programme_branches_extra.json';
@@ -10,8 +10,8 @@ import { choiceId } from '../lib/preferences';
 import { useBranchData } from '../lib/branchData';
 import { dimensionIds, programmes, questions } from '../lib/catalog';
 import { predict, type Cutoffs, type Option, type Profile } from '../lib/predict';
-import { CRITERIA, hasData, LOCATIONS, rankOptions, typeOf, type InstituteInfo } from '../lib/ranking';
-import { questionsFor, scoreQuiz } from '../lib/scoring';
+import { CRITERIA, hasData, rankOptions, type InstituteInfo } from '../lib/ranking';
+import { matchScores, questionsFor, scoreQuiz } from '../lib/scoring';
 import { useSaved } from '../lib/storage';
 
 const files = import.meta.glob<Cutoffs>('../data/cutoffs.json', { import: 'default' });
@@ -42,6 +42,7 @@ export default function Predict() {
 
   const quiz = scoreQuiz(questionsFor(questions, saved.quiz.mode), saved.quiz.answers, dimensionIds, scores);
   const mine = quiz.top.map((r) => r.branchId);
+  const matches = matchScores(quiz, scores);
 
   const update = (next: Profile) => {
     setProfile(next);
@@ -77,48 +78,18 @@ export default function Predict() {
     return (
       <div>
         <h2>{counselling} options ({all.length})</h2>
-        <ol>
-          {all.slice(0, limit).map((o) => {
-            const branch = branchOf.get(o.programme);
-            return (
-              <li key={`${o.institute}${o.programme}`} className="rule space-y-1 py-4">
-                <span className="tag">{o.band}</span>
-                <h3>{o.institute}</h3>
-                <p>{o.programme}</p>
-                <p className="text-sm text-muted">
-                  {typeOf(o.institute)} · {LOCATIONS[o.institute] ?? 'State not available'} ·{' '}
-                  {INFO[o.institute]?.ranking
-                    ? `NIRF ${INFO[o.institute].ranking!.year} engineering rank ${INFO[o.institute].ranking!.nirfRank}`
-                    : 'Not in NIRF 2025 top 100'}
-                </p>
-                <p className="text-sm">
-                  {branch && mine.includes(branch)
-                    ? `${name(branch)} is number ${mine.indexOf(branch) + 1} in your quiz results. `
-                    : 'Not one of your quiz branches. '}
-                  Your rank {o.rank} against a median closing rank of {o.median} ({o.seat}, {o.quota} quota, {o.gender}).
-                </p>
-                <p className="text-sm">
-                  Placement, median salary:{' '}
-                  {INFO[o.institute]?.placement
-                    ? `₹${INFO[o.institute].placement!.medianSalaryInr.toLocaleString('en-IN')} (${INFO[o.institute].placement!.source}, ${INFO[o.institute].placement!.year})`
-                    : 'Not available'}
-                </p>
-                <p className="text-sm text-muted">
-                  Closing rank by year: {o.years.map((y) => `${y.year} (round ${y.round}): ${y.closing}`).join(' · ')}
-                </p>
-                <button
-                  type="button"
-                  aria-pressed={inList.has(choiceId(o))}
-                  aria-label={`${inList.has(choiceId(o)) ? 'Remove from' : 'Add to'} my list: ${o.institute}, ${o.programme}`}
-                  className={`btn ${inList.has(choiceId(o)) ? 'btn-primary' : 'btn-secondary'}`}
-                  onClick={() => toggle(o)}
-                >
-                  {inList.has(choiceId(o)) ? <Check size={18} aria-hidden /> : <Plus size={18} aria-hidden />}
-                  {inList.has(choiceId(o)) ? 'In my list' : 'Add to my list'}
-                </button>
-              </li>
-            );
-          })}
+        <ol className="mt-3 space-y-5">
+          {all.slice(0, limit).map((o) => (
+            <OptionCard
+              key={`${o.institute}${o.programme}`}
+              option={o}
+              info={INFO[o.institute]}
+              match={matches[branch(o)]}
+              branchName={branch(o) ? name(branch(o)) : ''}
+              inList={inList.has(choiceId(o))}
+              onToggle={() => toggle(o)}
+            />
+          ))}
         </ol>
         {all.length > limit && (
           <button type="button" className="btn btn-secondary" onClick={() => setLimit(limit + PAGE)}>Show more</button>

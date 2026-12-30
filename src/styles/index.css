@@ -1,23 +1,30 @@
 /* Fonts are bundled with the app: they work offline and send nothing to Google. */
-@import '@fontsource/source-serif-4/400.css';
-@import '@fontsource/source-serif-4/400-italic.css';
-@import '@fontsource/source-serif-4/600.css';
+/* Fonts are bundled with the app: they work offline and send nothing to Google. */
+@import '@fontsource/bricolage-grotesque/600.css';
+@import '@fontsource/bricolage-grotesque/800.css';
 @import '@fontsource/source-sans-3/400.css';
 @import '@fontsource/source-sans-3/600.css';
 @import 'tailwindcss';
 
 @theme {
   --color-*: initial; /* remove Tailwind's default palette */
-  --color-paper: #f9f6f0;
-  --color-beige: #ede5d6;
-  --color-navy: #1c2a4a;
-  --color-muted: #4a5570;     /* secondary text */
-  --color-gold: #b88a3e;      /* decoration only, never text */
-  --color-gold-ink: #8a6527;  /* small text on paper */
-  --color-gold-deep: #7a5820; /* small text on beige */
-  --color-error: #8c2f1f;
+  --color-paper: #fbf8f1;
+  --color-surface: #ffffff;
+  --color-beige: #efeaff;     /* soft fill */
+  --color-navy: #181430;      /* main text and borders */
+  --color-muted: #514d6b;
+  --color-gold: #7c5cff;      /* accent decoration */
+  --color-gold-ink: #4d31c9;  /* accent text */
+  --color-gold-deep: #43299f;
+  --color-error: #a32a14;
+  /* Bright fills. Text on these is always "ink", in both themes. */
+  --color-ink: #181430;
+  --color-lime: #cdf564;
+  --color-coral: #ff9577;
+  --color-lilac: #c3b4ff;
+  --color-sky: #a5dcff;
 
-  --font-serif: 'Source Serif 4', Georgia, serif;
+  --font-serif: 'Bricolage Grotesque', system-ui, sans-serif; /* headings */
   --font-sans: 'Source Sans 3', system-ui, sans-serif;
 }
 
@@ -25,28 +32,29 @@
 :root { color-scheme: light; }
 :root.dark {
   color-scheme: dark;
-  --color-paper: #12182a;
-  --color-beige: #222b46;
-  --color-navy: #ede5d6;
-  --color-muted: #b9bfd0;
-  --color-gold-ink: #d4a95c;
-  --color-gold-deep: #e0bb78;
-  --color-error: #f0a090;
+  --color-paper: #100d1f;
+  --color-surface: #1a1630;
+  --color-beige: #2a2450;
+  --color-navy: #f4f1ff;
+  --color-muted: #bdb8d8;
+  --color-gold-ink: #c3b4ff;
+  --color-gold-deep: #d8ceff;
+  --color-error: #ffac9a;
 }
 
 @layer base {
   body {
     @apply bg-paper font-sans text-navy antialiased;
-    line-height: 1.6;
+    line-height: 1.55;
   }
-  h1, h2, h3 { @apply font-serif; }
-  h1 { @apply text-4xl font-semibold leading-tight; }
-  h2 { @apply text-2xl font-semibold leading-snug; }
-  h3 { @apply text-lg font-semibold; }
-  a { @apply underline decoration-gold underline-offset-4; }
-  :focus-visible { outline: 2px solid var(--color-navy); outline-offset: 3px; }
-  input:not([type='radio']), select { @apply min-h-11 w-full rounded-sm border border-navy/60 bg-paper px-3; }
-  progress { appearance: none; border: 0; background: var(--color-beige); }
+  h1, h2, h3 { @apply font-serif tracking-tight; }
+  h1 { @apply text-4xl font-extrabold leading-[1.05] sm:text-5xl; }
+  h2 { @apply text-2xl font-extrabold leading-snug; }
+  h3 { @apply text-lg font-semibold leading-snug; }
+  a { @apply underline decoration-gold decoration-2 underline-offset-4; }
+  :focus-visible { outline: 3px solid var(--color-gold); outline-offset: 3px; }
+  input:not([type='radio']):not([type='checkbox']), select { @apply min-h-11 w-full rounded-xl border-2 border-navy/40 bg-surface px-3; }
+  progress { appearance: none; border: 0; background: var(--color-beige); border-radius: 99px; overflow: hidden; }
   progress::-webkit-progress-bar { background: var(--color-beige); }
   progress::-webkit-progress-value { background: var(--color-gold); }
   progress::-moz-progress-bar { background: var(--color-gold); }
@@ -55,17 +63,16 @@
 
 @layer components {
   .btn {
-    @apply inline-flex min-h-11 cursor-pointer items-center gap-2 rounded-sm border border-navy px-5 font-semibold no-underline;
+    @apply inline-flex min-h-11 cursor-pointer items-center gap-2 rounded-full border-2 border-navy px-5 font-semibold no-underline shadow-[3px_3px_0_var(--color-navy)] active:translate-x-0.5 active:translate-y-0.5 active:shadow-none;
   }
-  .btn-primary { @apply bg-navy text-paper; }
-  .btn-secondary { @apply bg-transparent text-navy hover:bg-beige; }
+  .btn-primary { @apply bg-lime text-ink; }
+  .btn-secondary { @apply bg-surface text-navy hover:bg-beige; }
   .eyebrow { @apply text-sm font-semibold text-gold-ink; }
-  .rule { @apply border-t border-navy/20; }
-}
-
-@layer components {
-  .card { @apply rounded-sm border border-navy/20 p-4; }
-  .tag { @apply inline-block rounded-sm border border-gold px-2 text-sm font-semibold text-gold-ink; }
+  .rule { @apply border-t-2 border-navy/10; }
+  .card { @apply rounded-2xl border-2 border-navy bg-surface p-4 shadow-[4px_4px_0_var(--color-navy)]; }
+  .tag { @apply inline-block rounded-full border-2 border-navy/20 bg-beige px-3 text-sm font-semibold; }
+  .chip { @apply inline-block rounded-full border-2 border-ink px-3 text-sm font-semibold text-ink; }
+  .stat { @apply rounded-xl bg-beige p-3; }
 }
 
 /* Splash screen: a short entrance, switched off for people who prefer reduced motion */
@@ -85,21 +92,8 @@
     --color-muted: #333333;
     --color-gold-ink: #5c4218;
   }
-  header, footer, .no-print { display: none !important; }
-  main { border: 0; }
-  .print-item { break-inside: avoid; }
-}
-
-/* Printing and "Save as PDF": black on white, list only */
-@media print {
-  :root, :root.dark {
-    --color-paper: #ffffff;
-    --color-beige: #ffffff;
-    --color-navy: #111111;
-    --color-muted: #333333;
-    --color-gold-ink: #5c4218;
-  }
-  header, footer, .no-print { display: none !important; }
+  header, aside, nav, footer, .no-print { display: none !important; }
+  .card, .btn { box-shadow: none; }
   main { border: 0; }
   .print-item { break-inside: avoid; }
 }

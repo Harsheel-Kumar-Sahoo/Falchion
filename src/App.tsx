@@ -1,9 +1,11 @@
-import { ExternalLink, Heart } from 'lucide-react';
+import { Bookmark, Compass, ExternalLink, Heart, ListOrdered, Scale, Zap } from 'lucide-react';
 import { useEffect } from 'react';
 import { HashRouter, Link, Navigate, NavLink, Route, Routes, useLocation } from 'react-router';
 import Splash from './components/Splash';
 import { ThemeToggle } from './components/ui';
 import { BranchDataProvider, useBranchData } from './lib/branchData';
+import { questions } from './lib/catalog';
+import { hasFinishedQuiz } from './lib/scoring';
 import { SavedProvider, useSaved } from './lib/storage';
 import BranchPage from './pages/BranchPage';
 import Compare from './pages/Compare';
@@ -18,42 +20,64 @@ import Shortlist from './pages/Shortlist';
 import Start from './pages/Start';
 
 const NAV = [
-  ['/explore', 'Explore'],
-  ['/quiz', 'Quiz'],
-  ['/compare', 'Compare'],
-  ['/shortlist', 'Shortlist'],
-  ['/preferences', 'My list'],
+  { to: '/quiz', label: 'Quiz', icon: Zap },
+  { to: '/preferences', label: 'My list', icon: ListOrdered },
+  { to: '/shortlist', label: 'Shortlist', icon: Bookmark },
+  { to: '/explore', label: 'Explore', icon: Compass },
+  { to: '/compare', label: 'Compare', icon: Scale },
 ];
+
+/** A sidebar on wide screens, a bottom bar on phones. */
+function Sidebar() {
+  return (
+    <aside className="fixed inset-x-0 bottom-0 z-40 border-t-2 border-navy bg-surface md:sticky md:top-0 md:h-screen md:w-56 md:shrink-0 md:border-r-2 md:border-t-0 md:p-4">
+      <Link to="/" className="mb-6 hidden font-serif text-3xl font-extrabold no-underline md:block">
+        Qunivo
+      </Link>
+      <nav aria-label="Main">
+        <ul className="grid grid-cols-5 md:block md:space-y-2">
+          {NAV.map(({ to, label, icon: Icon }) => (
+            <li key={to}>
+              <NavLink
+                to={to}
+                className="flex min-h-14 flex-col items-center justify-center gap-1 text-sm font-semibold no-underline aria-[current=page]:bg-lime aria-[current=page]:text-ink md:min-h-11 md:flex-row md:justify-start md:gap-3 md:rounded-full md:px-4"
+              >
+                <Icon size={20} aria-hidden />
+                {label}
+              </NavLink>
+            </li>
+          ))}
+        </ul>
+      </nav>
+    </aside>
+  );
+}
 
 function Layout() {
   const { pathname } = useLocation();
   const { problems } = useBranchData();
   const { saved } = useSaved();
   // A first-time visitor begins with their details, then the quiz, then priorities
-  const firstVisit = !saved.onboarded && !['/start', '/quiz', '/priorities'].includes(pathname);
+  const firstVisit =
+    !saved.onboarded && !hasFinishedQuiz(questions, saved.quiz.answers) && !['/start', '/quiz', '/priorities'].includes(pathname);
   useEffect(() => {
     window.scrollTo(0, 0);
   }, [pathname]);
 
   return (
-    <div className="mx-auto max-w-5xl px-5">
-      <header className="flex flex-wrap items-center gap-x-6 gap-y-2 py-4">
-        <Link to="/" className="font-serif text-2xl font-semibold no-underline">
+    <div className="md:flex">
+      <Sidebar />
+      <div className="mx-auto w-full min-w-0 max-w-4xl px-5 pb-24 md:pb-6">
+      <header className="flex items-center gap-4 py-4">
+        <Link to="/" className="font-serif text-3xl font-extrabold no-underline md:hidden">
           Qunivo
         </Link>
-        <nav aria-label="Main" className="order-3 flex w-full flex-wrap gap-x-5 sm:order-none sm:w-auto">
-          {NAV.map(([to, label]) => (
-            <NavLink key={to} to={to} className="py-2 no-underline aria-[current=page]:font-semibold aria-[current=page]:underline">
-              {label}
-            </NavLink>
-          ))}
-        </nav>
         <div className="ml-auto">
           <ThemeToggle />
         </div>
       </header>
 
-      <main className="rule min-h-[60vh] pt-8">
+      <main className="min-h-[60vh] pt-2">
         {problems.map((p) => (
           <p key={p} role="alert" className="card mb-4 text-error">
             {p}
@@ -105,6 +129,7 @@ function Layout() {
           </a>
         </p>
       </footer>
+      </div>
     </div>
   );
 }
