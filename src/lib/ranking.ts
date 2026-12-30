@@ -63,10 +63,14 @@ const FIGURES = {
   startup: { read: (i?: InstituteInfo) => i?.startup?.score, higher: true },
 };
 
+/** A published figure counts only when at least this many institutes have it. */
+export const MIN_FIGURES = 15;
+
 /** What the student told us about themselves. */
 export interface About {
   profile?: { homeState: string };
   instituteType?: InstituteType | '';
+  minFigures?: number; // lowered only in tests
 }
 
 export interface Rankable {
@@ -81,12 +85,13 @@ export function hasData(c: Criterion, info: Record<string, InstituteInfo>, quizB
   if (c === 'rank') return true;
   if (c === 'home') return Boolean(about.profile?.homeState);
   if (c === 'type') return Boolean(about.instituteType);
-  return Object.values(info).some((i) => FIGURES[c].read(i) !== undefined);
+  const count = Object.values(info).filter((i) => FIGURES[c].read(i) !== undefined).length;
+  return count >= (about.minFigures ?? MIN_FIGURES);
 }
 
 /**
  * A strict order: the first priority sorts the list, and each later one only separates exact ties.
- * An institute with no figure gets the middle value, so it is neither rewarded nor punished.
+ * An institute with no figure comes after those with one, so a guess never outranks a known fact.
  */
 export function rankOptions<T extends Rankable>(
   options: T[],
@@ -108,15 +113,12 @@ export function rankOptions<T extends Rankable>(
     if (c === 'type') return typeOf(o.institute) === about.instituteType ? 1 : 0;
 
     const { read, higher } = FIGURES[c];
-    if (c === 'ranking') {
-      const nirf = read(info[o.institute]);
-      return nirf === undefined ? 0 : 1 / nirf;
-    }
     const all = Object.values(info).flatMap((i) => read(i) ?? []);
     const low = Math.min(...all);
     const high = Math.max(...all);
     const mine = read(info[o.institute]);
-    if (mine === undefined || high === low) return 0.5;
+    if (mine === undefined) return -1;
+    if (high === low) return 0;
     return (higher ? mine - low : high - mine) / (high - low);
   };
 

@@ -55,7 +55,7 @@ export default function Priorities() {
             )}
             {!['interest', 'type', 'home'].includes(c) &&
               !hasData(c, infoData as Record<string, InstituteInfo>, quizBranches) && (
-                <span className="tag">No data yet, so it will not change the order</span>
+                <span className="tag">Not enough data yet, so it will not change the order</span>
               )}
           </>
         )}
