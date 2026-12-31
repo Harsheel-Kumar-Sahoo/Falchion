@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react';
 import { Link, useParams } from 'react-router';
-import ReportView from '../components/ReportView';
+import ReportView, { InstitutePhoto } from '../components/ReportView';
 import infoData from '../data/institute_info.json';
 import { isAdvancedInstitute, type Cutoffs, type Row } from '../lib/predict';
 import { LOCATIONS, typeOf, type InstituteInfo } from '../lib/ranking';
@@ -60,6 +60,7 @@ export default function InstitutePage() {
         <span className="tag">{LOCATIONS[name] ?? 'State not available'}</span>
       </p>
       <h1>{name}</h1>
+      <InstitutePhoto id={id} />
       <dl className="grid grid-cols-2 gap-3 sm:grid-cols-4">
         {stats.map(([label, value, note]) => (
           <div key={label} className="stat">
