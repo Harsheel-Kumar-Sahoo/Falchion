@@ -1,475 +1,485 @@
 {
- "Indian Institute of Technology Madras": {
-  "ranking": {
-   "nirfRank": 1,
-   "source": "NIRF India Rankings 2025, Engineering (nirfindia.org)",
-   "year": 2025
-  },
-  "placement": {
-   "medianSalaryInr": 1750000,
-   "source": "NIRF 2025 Engineering data, UG 4-year, graduates of 2023-24",
-   "year": 2025
-  },
-  "fees": {
-   "annualFeeInr": 200000,
-   "source": "fees_structure_2026_admission_ug_pg.pdf (2026 Admission Batch), official website",
-   "year": 2026
-  }
- },
- "Indian Institute of Technology Delhi": {
-  "ranking": {
-   "nirfRank": 2,
-   "source": "NIRF India Rankings 2025, Engineering (nirfindia.org)",
-   "year": 2025
-  },
-  "placement": {
-   "medianSalaryInr": 1908000,
-   "source": "NIRF 2025 Engineering data, UG 4-year, graduates of 2023-24",
-   "year": 2025
-  },
-  "fees": {
-   "annualFeeInr": 200000,
-   "source": "Fee Structure_2025-26_UG Entry Students.pdf & Fee-Circular-2025-26-2-sem.pdf, official website",
-   "year": 2025
-  }
- },
- "Indian Institute of Technology Bombay": {
-  "ranking": {
-   "nirfRank": 3,
-   "source": "NIRF India Rankings 2025, Engineering (nirfindia.org)",
-   "year": 2025
-  },
-  "placement": {
-   "medianSalaryInr": 1961000,
-   "source": "NIRF 2025 Engineering data, UG 4-year, graduates of 2023-24",
-   "year": 2025
-  },
-  "fees": {
-   "annualFeeInr": 200000,
-   "source": "Fee cirular_24.06.26.pdf (Autumn Semester 2026-27), official website",
-   "year": 2026
-  }
- },
- "Indian Institute of Technology Kanpur": {
-  "ranking": {
-   "nirfRank": 4,
-   "source": "NIRF India Rankings 2025, Engineering (nirfindia.org)",
-   "year": 2025
-  },
-  "fees": {
-   "annualFeeInr": 200000,
-   "source": "Fee-Structure-for-New-UG-for-2026-2027-1st-07-07-26.pdf, official website",
-   "year": 2026
-  },
-  "placement": {
-   "medianSalaryInr": 1940000,
-   "source": "NIRF 2025 Engineering data, UG 4-year, graduates of 2023-24",
-   "year": 2025
-  }
- },
- "Indian Institute of Technology Kharagpur": {
-  "ranking": {
-   "nirfRank": 5,
-   "source": "NIRF India Rankings 2025, Engineering (nirfindia.org)",
-   "year": 2025
-  },
-  "placement": {
-   "medianSalaryInr": 1976000,
-   "source": "NIRF 2025 Engineering data, UG 4-year, graduates of 2023-24",
-   "year": 2025
-  }
- },
- "Indian Institute of Technology Roorkee": {
-  "ranking": {
-   "nirfRank": 6,
-   "source": "NIRF India Rankings 2025, Engineering (nirfindia.org)",
-   "year": 2025
-  },
-  "placement": {
-   "medianSalaryInr": 1700000,
-   "source": "NIRF 2025 Engineering data, UG 4-year, graduates of 2023-24",
-   "year": 2025
-  }
- },
- "Indian Institute of Technology Hyderabad": {
-  "ranking": {
-   "nirfRank": 7,
-   "source": "NIRF India Rankings 2025, Engineering (nirfindia.org)",
-   "year": 2025
-  },
-  "placement": {
-   "medianSalaryInr": 2100000,
-   "source": "NIRF 2025 Engineering data, UG 4-year, graduates of 2023-24",
-   "year": 2025
-  }
- },
- "Indian Institute of Technology Guwahati": {
-  "ranking": {
-   "nirfRank": 8,
-   "source": "NIRF India Rankings 2025, Engineering (nirfindia.org)",
-   "year": 2025
-  },
-  "placement": {
-   "medianSalaryInr": 1948000,
-   "source": "NIRF 2025 Engineering data, UG 4-year, graduates of 2023-24",
-   "year": 2025
-  }
- },
- "National Institute of Technology, Tiruchirappalli": {
-  "ranking": {
-   "nirfRank": 9,
-   "source": "NIRF India Rankings 2025, Engineering (nirfindia.org)",
-   "year": 2025
-  },
-  "placement": {
-   "medianSalaryInr": 1435000,
-   "source": "NIRF 2025 Engineering data, UG 4-year, graduates of 2023-24",
-   "year": 2025
-  },
-  "fees": {
-   "annualFeeInr": 125000,
-   "source": "B.Tech 2026.pdf (2026 Admission Batch), official website",
-   "year": 2026
-  }
- },
- "Indian Institute of Technology (BHU) Varanasi": {
-  "ranking": {
-   "nirfRank": 10,
-   "source": "NIRF India Rankings 2025, Engineering (nirfindia.org)",
-   "year": 2025
-  },
-  "placement": {
-   "medianSalaryInr": 2000000,
-   "source": "NIRF 2025 Engineering data, UG 4-year, graduates of 2023-24",
-   "year": 2025
-  }
- },
- "Indian Institute of Technology Indore": {
-  "ranking": {
-   "nirfRank": 12,
-   "source": "NIRF India Rankings 2025, Engineering (nirfindia.org)",
-   "year": 2025
-  },
-  "placement": {
-   "medianSalaryInr": 1948000,
-   "source": "NIRF 2025 Engineering data, UG 4-year, graduates of 2023-24",
-   "year": 2025
-  }
- },
- "National Institute of Technology, Rourkela": {
-  "ranking": {
-   "nirfRank": 13,
-   "source": "NIRF India Rankings 2025, Engineering (nirfindia.org)",
-   "year": 2025
-  },
-  "placement": {
-   "medianSalaryInr": 1525000,
-   "source": "NIRF 2025 Engineering data, UG 4-year, graduates of 2023-24",
-   "year": 2025
-  }
- },
- "Indian Institute of Technology (ISM) Dhanbad": {
-  "ranking": {
-   "nirfRank": 15,
-   "source": "NIRF India Rankings 2025, Engineering (nirfindia.org)",
-   "year": 2025
-  },
-  "placement": {
-   "medianSalaryInr": 1200000,
-   "source": "NIRF 2025 Engineering data, UG 4-year, graduates of 2023-24",
-   "year": 2025
-  }
- },
- "National Institute of Technology Karnataka, Surathkal": {
-  "ranking": {
-   "nirfRank": 17,
-   "source": "NIRF India Rankings 2025, Engineering (nirfindia.org)",
-   "year": 2025
-  },
-  "placement": {
-   "medianSalaryInr": 1400000,
-   "source": "NIRF 2025 Engineering data, UG 4-year, graduates of 2023-24",
-   "year": 2025
-  }
- },
- "Indian Institute of Technology Patna": {
-  "ranking": {
-   "nirfRank": 19,
-   "source": "NIRF India Rankings 2025, Engineering (nirfindia.org)",
-   "year": 2025
-  },
-  "placement": {
-   "medianSalaryInr": 2250000,
-   "source": "NIRF 2025 Engineering data, UG 4-year, graduates of 2023-24",
-   "year": 2025
-  }
- },
- "National Institute of Technology Calicut": {
-  "ranking": {
-   "nirfRank": 21,
-   "source": "NIRF India Rankings 2025, Engineering (nirfindia.org)",
-   "year": 2025
-  },
-  "placement": {
-   "medianSalaryInr": 1250000,
-   "source": "NIRF 2025 Engineering data, UG 4-year, graduates of 2023-24",
-   "year": 2025
-  }
- },
- "Indian Institute of Technology Gandhinagar": {
-  "ranking": {
-   "nirfRank": 25,
-   "source": "NIRF India Rankings 2025, Engineering (nirfindia.org)",
-   "year": 2025
-  }
- },
- "Indian Institute of Technology Mandi": {
-  "ranking": {
-   "nirfRank": 26,
-   "source": "NIRF India Rankings 2025, Engineering (nirfindia.org)",
-   "year": 2025
-  },
-  "placement": {
-   "medianSalaryInr": 1850000,
-   "source": "NIRF 2025 Engineering data, UG 4-year, graduates of 2023-24",
-   "year": 2025
-  }
- },
- "Indian Institute of Technology Jodhpur": {
-  "ranking": {
-   "nirfRank": 27,
-   "source": "NIRF India Rankings 2025, Engineering (nirfindia.org)",
-   "year": 2025
-  },
-  "placement": {
-   "medianSalaryInr": 1200000,
-   "source": "NIRF 2025 Engineering data, UG 4-year, graduates of 2023-24",
-   "year": 2025
-  }
- },
- "National Institute of Technology, Warangal": {
-  "ranking": {
-   "nirfRank": 28,
-   "source": "NIRF India Rankings 2025, Engineering (nirfindia.org)",
-   "year": 2025
-  },
-  "placement": {
-   "medianSalaryInr": 1420000,
-   "source": "NIRF 2025 Engineering data, UG 4-year, graduates of 2023-24",
-   "year": 2025
-  }
- },
- "Indian Institute of Technology Ropar": {
-  "ranking": {
-   "nirfRank": 32,
-   "source": "NIRF India Rankings 2025, Engineering (nirfindia.org)",
-   "year": 2025
-  },
-  "placement": {
-   "medianSalaryInr": 1697000,
-   "source": "NIRF 2025 Engineering data, UG 4-year, graduates of 2023-24",
-   "year": 2025
-  }
- },
- "Indian Institute of Technology Bhubaneswar": {
-  "ranking": {
-   "nirfRank": 39,
-   "source": "NIRF India Rankings 2025, Engineering (nirfindia.org)",
-   "year": 2025
-  }
- },
- "Malaviya National Institute of Technology Jaipur": {
-  "ranking": {
-   "nirfRank": 42,
-   "source": "NIRF India Rankings 2025, Engineering (nirfindia.org)",
-   "year": 2025
-  }
- },
- "Visvesvaraya National Institute of Technology, Nagpur": {
-  "ranking": {
-   "nirfRank": 44,
-   "source": "NIRF India Rankings 2025, Engineering (nirfindia.org)",
-   "year": 2025
-  }
- },
- "National Institute of Technology Durgapur": {
-  "ranking": {
-   "nirfRank": 49,
-   "source": "NIRF India Rankings 2025, Engineering (nirfindia.org)",
-   "year": 2025
-  }
- },
- "National Institute of Technology, Silchar": {
-  "ranking": {
-   "nirfRank": 50,
-   "source": "NIRF India Rankings 2025, Engineering (nirfindia.org)",
-   "year": 2025
-  }
- },
- "Birla Institute of Technology, Mesra, Ranchi": {
-  "ranking": {
-   "nirfRank": 51,
-   "source": "NIRF India Rankings 2025, Engineering (nirfindia.org)",
-   "year": 2025
-  }
- },
- "National Institute of Technology Patna": {
-  "ranking": {
-   "nirfRank": 53,
-   "source": "NIRF India Rankings 2025, Engineering (nirfindia.org)",
-   "year": 2025
-  },
-  "placement": {
-   "medianSalaryInr": 700000,
-   "source": "NIRF 2025 Engineering data, UG 4-year, graduates of 2023-24",
-   "year": 2025
-  }
- },
- "Indian Institute of Engineering Science and Technology, Shibpur": {
-  "ranking": {
-   "nirfRank": 54,
-   "source": "NIRF India Rankings 2025, Engineering (nirfindia.org)",
-   "year": 2025
-  }
- },
- "Dr. B R Ambedkar National Institute of Technology, Jalandhar": {
-  "ranking": {
-   "nirfRank": 55,
-   "source": "NIRF India Rankings 2025, Engineering (nirfindia.org)",
-   "year": 2025
-  }
- },
- "Indian Institute of Technology Jammu": {
-  "ranking": {
-   "nirfRank": 56,
-   "source": "NIRF India Rankings 2025, Engineering (nirfindia.org)",
-   "year": 2025
-  }
- },
- "Indian Institute of Technology Tirupati": {
-  "ranking": {
-   "nirfRank": 57,
-   "source": "NIRF India Rankings 2025, Engineering (nirfindia.org)",
-   "year": 2025
-  }
- },
- "Motilal Nehru National Institute of Technology Allahabad": {
-  "ranking": {
-   "nirfRank": 62,
-   "source": "NIRF India Rankings 2025, Engineering (nirfindia.org)",
-   "year": 2025
-  }
- },
- "Indian Institute of Technology Palakkad": {
-  "ranking": {
-   "nirfRank": 64,
-   "source": "NIRF India Rankings 2025, Engineering (nirfindia.org)",
-   "year": 2025
-  }
- },
- "National Institute of Technology Delhi": {
-  "ranking": {
-   "nirfRank": 65,
-   "source": "NIRF India Rankings 2025, Engineering (nirfindia.org)",
-   "year": 2025
-  }
- },
- "Sardar Vallabhbhai National Institute of Technology, Surat": {
-  "ranking": {
-   "nirfRank": 66,
-   "source": "NIRF India Rankings 2025, Engineering (nirfindia.org)",
-   "year": 2025
-  }
- },
- "Indian Institute of Technology Bhilai": {
-  "ranking": {
-   "nirfRank": 72,
-   "source": "NIRF India Rankings 2025, Engineering (nirfindia.org)",
-   "year": 2025
-  }
- },
- "National Institute of Technology, Srinagar": {
-  "ranking": {
-   "nirfRank": 73,
-   "source": "NIRF India Rankings 2025, Engineering (nirfindia.org)",
-   "year": 2025
-  }
- },
- "University of Hyderabad": {
-  "ranking": {
-   "nirfRank": 74,
-   "source": "NIRF India Rankings 2025, Engineering (nirfindia.org)",
-   "year": 2025
-  }
- },
- "Indian Institute of Technology Dharwad": {
-  "ranking": {
-   "nirfRank": 77,
-   "source": "NIRF India Rankings 2025, Engineering (nirfindia.org)",
-   "year": 2025
-  }
- },
- "Sant Longowal Institute of Engineering and Technology": {
-  "ranking": {
-   "nirfRank": 79,
-   "source": "NIRF India Rankings 2025, Engineering (nirfindia.org)",
-   "year": 2025
-  }
- },
- "Maulana Azad National Institute of Technology Bhopal": {
-  "ranking": {
-   "nirfRank": 81,
-   "source": "NIRF India Rankings 2025, Engineering (nirfindia.org)",
-   "year": 2025
-  }
- },
- "National Institute of Technology, Jamshedpur": {
-  "ranking": {
-   "nirfRank": 82,
-   "source": "NIRF India Rankings 2025, Engineering (nirfindia.org)",
-   "year": 2025
-  }
- },
- "National Institute of Technology Meghalaya": {
-  "ranking": {
-   "nirfRank": 83,
-   "source": "NIRF India Rankings 2025, Engineering (nirfindia.org)",
-   "year": 2025
-  }
- },
- "National Institute of Technology, Kurukshetra": {
-  "ranking": {
-   "nirfRank": 85,
-   "source": "NIRF India Rankings 2025, Engineering (nirfindia.org)",
-   "year": 2025
-  }
- },
- "National Institute of Technology Raipur": {
-  "ranking": {
-   "nirfRank": 86,
-   "source": "NIRF India Rankings 2025, Engineering (nirfindia.org)",
-   "year": 2025
-  }
- },
- "Atal Bihari Vajpayee Indian Institute of Information Technology & Management Gwalior": {
-  "ranking": {
-   "nirfRank": 96,
-   "source": "NIRF India Rankings 2025, Engineering (nirfindia.org)",
-   "year": 2025
-  }
- },
- "National Institute of Technology Hamirpur": {
-  "ranking": {
-   "nirfRank": 97,
-   "source": "NIRF India Rankings 2025, Engineering (nirfindia.org)",
-   "year": 2025
-  }
- },
- "National Institute of Technology Puducherry": {
-  "ranking": {
-   "nirfRank": 99,
-   "source": "NIRF India Rankings 2025, Engineering (nirfindia.org)",
-   "year": 2025
-  }
- }
+    "Indian Institute of Technology Madras": {
+        "ranking": {
+            "nirfRank": 1,
+            "source": "NIRF India Rankings 2025, Engineering (nirfindia.org)",
+            "year": 2025
+        },
+        "placement": {
+            "medianSalaryInr": 1750000,
+            "source": "NIRF 2025 Engineering data, UG 4-year, graduates of 2023-24",
+            "year": 2025
+        },
+        "fees": {
+            "annualFeeInr": 200000,
+            "source": "fees_structure_2026_admission_ug_pg.pdf (2026 Admission Batch), official website",
+            "year": 2026
+        }
+    },
+    "Indian Institute of Technology Delhi": {
+        "ranking": {
+            "nirfRank": 2,
+            "source": "NIRF India Rankings 2025, Engineering (nirfindia.org)",
+            "year": 2025
+        },
+        "placement": {
+            "medianSalaryInr": 1908000,
+            "source": "NIRF 2025 Engineering data, UG 4-year, graduates of 2023-24",
+            "year": 2025
+        },
+        "fees": {
+            "annualFeeInr": 200000,
+            "source": "Fee Structure_2025-26_UG Entry Students.pdf & Fee-Circular-2025-26-2-sem.pdf, official website",
+            "year": 2025
+        }
+    },
+    "Indian Institute of Technology Bombay": {
+        "ranking": {
+            "nirfRank": 3,
+            "source": "NIRF India Rankings 2025, Engineering (nirfindia.org)",
+            "year": 2025
+        },
+        "placement": {
+            "medianSalaryInr": 1961000,
+            "source": "NIRF 2025 Engineering data, UG 4-year, graduates of 2023-24",
+            "year": 2025
+        },
+        "fees": {
+            "annualFeeInr": 200000,
+            "source": "Fee cirular_24.06.26.pdf (Autumn Semester 2026-27), official website",
+            "year": 2026
+        }
+    },
+    "Indian Institute of Technology Kanpur": {
+        "ranking": {
+            "nirfRank": 4,
+            "source": "NIRF India Rankings 2025, Engineering (nirfindia.org)",
+            "year": 2025
+        },
+        "fees": {
+            "annualFeeInr": 200000,
+            "source": "Fee-Structure-for-New-UG-for-2026-2027-1st-07-07-26.pdf, official website",
+            "year": 2026
+        },
+        "placement": {
+            "medianSalaryInr": 1940000,
+            "source": "NIRF 2025 Engineering data, UG 4-year, graduates of 2023-24",
+            "year": 2025
+        }
+    },
+    "Indian Institute of Technology Kharagpur": {
+        "ranking": {
+            "nirfRank": 5,
+            "source": "NIRF India Rankings 2025, Engineering (nirfindia.org)",
+            "year": 2025
+        },
+        "placement": {
+            "medianSalaryInr": 1976000,
+            "source": "NIRF 2025 Engineering data, UG 4-year, graduates of 2023-24",
+            "year": 2025
+        }
+    },
+    "Indian Institute of Technology Roorkee": {
+        "ranking": {
+            "nirfRank": 6,
+            "source": "NIRF India Rankings 2025, Engineering (nirfindia.org)",
+            "year": 2025
+        },
+        "placement": {
+            "medianSalaryInr": 1700000,
+            "source": "NIRF 2025 Engineering data, UG 4-year, graduates of 2023-24",
+            "year": 2025
+        }
+    },
+    "Indian Institute of Technology Hyderabad": {
+        "ranking": {
+            "nirfRank": 7,
+            "source": "NIRF India Rankings 2025, Engineering (nirfindia.org)",
+            "year": 2025
+        },
+        "placement": {
+            "medianSalaryInr": 2100000,
+            "source": "NIRF 2025 Engineering data, UG 4-year, graduates of 2023-24",
+            "year": 2025
+        }
+    },
+    "Indian Institute of Technology Guwahati": {
+        "ranking": {
+            "nirfRank": 8,
+            "source": "NIRF India Rankings 2025, Engineering (nirfindia.org)",
+            "year": 2025
+        },
+        "placement": {
+            "medianSalaryInr": 1948000,
+            "source": "NIRF 2025 Engineering data, UG 4-year, graduates of 2023-24",
+            "year": 2025
+        }
+    },
+    "National Institute of Technology, Tiruchirappalli": {
+        "ranking": {
+            "nirfRank": 9,
+            "source": "NIRF India Rankings 2025, Engineering (nirfindia.org)",
+            "year": 2025
+        },
+        "placement": {
+            "medianSalaryInr": 1435000,
+            "source": "NIRF 2025 Engineering data, UG 4-year, graduates of 2023-24",
+            "year": 2025
+        },
+        "fees": {
+            "annualFeeInr": 125000,
+            "source": "B.Tech 2026.pdf (2026 Admission Batch), official website",
+            "year": 2026
+        }
+    },
+    "Indian Institute of Technology (BHU) Varanasi": {
+        "ranking": {
+            "nirfRank": 10,
+            "source": "NIRF India Rankings 2025, Engineering (nirfindia.org)",
+            "year": 2025
+        },
+        "placement": {
+            "medianSalaryInr": 2000000,
+            "source": "NIRF 2025 Engineering data, UG 4-year, graduates of 2023-24",
+            "year": 2025
+        }
+    },
+    "Indian Institute of Technology Indore": {
+        "ranking": {
+            "nirfRank": 12,
+            "source": "NIRF India Rankings 2025, Engineering (nirfindia.org)",
+            "year": 2025
+        },
+        "placement": {
+            "medianSalaryInr": 1948000,
+            "source": "NIRF 2025 Engineering data, UG 4-year, graduates of 2023-24",
+            "year": 2025
+        }
+    },
+    "National Institute of Technology, Rourkela": {
+        "ranking": {
+            "nirfRank": 13,
+            "source": "NIRF India Rankings 2025, Engineering (nirfindia.org)",
+            "year": 2025
+        },
+        "placement": {
+            "medianSalaryInr": 1525000,
+            "source": "NIRF 2025 Engineering data, UG 4-year, graduates of 2023-24",
+            "year": 2025
+        }
+    },
+    "Indian Institute of Technology (ISM) Dhanbad": {
+        "ranking": {
+            "nirfRank": 15,
+            "source": "NIRF India Rankings 2025, Engineering (nirfindia.org)",
+            "year": 2025
+        },
+        "placement": {
+            "medianSalaryInr": 1200000,
+            "source": "NIRF 2025 Engineering data, UG 4-year, graduates of 2023-24",
+            "year": 2025
+        }
+    },
+    "National Institute of Technology Karnataka, Surathkal": {
+        "ranking": {
+            "nirfRank": 17,
+            "source": "NIRF India Rankings 2025, Engineering (nirfindia.org)",
+            "year": 2025
+        },
+        "placement": {
+            "medianSalaryInr": 1400000,
+            "source": "NIRF 2025 Engineering data, UG 4-year, graduates of 2023-24",
+            "year": 2025
+        }
+    },
+    "Indian Institute of Technology Patna": {
+        "ranking": {
+            "nirfRank": 19,
+            "source": "NIRF India Rankings 2025, Engineering (nirfindia.org)",
+            "year": 2025
+        },
+        "placement": {
+            "medianSalaryInr": 2250000,
+            "source": "NIRF 2025 Engineering data, UG 4-year, graduates of 2023-24",
+            "year": 2025
+        }
+    },
+    "National Institute of Technology Calicut": {
+        "ranking": {
+            "nirfRank": 21,
+            "source": "NIRF India Rankings 2025, Engineering (nirfindia.org)",
+            "year": 2025
+        },
+        "placement": {
+            "medianSalaryInr": 1250000,
+            "source": "NIRF 2025 Engineering data, UG 4-year, graduates of 2023-24",
+            "year": 2025
+        }
+    },
+    "Indian Institute of Technology Gandhinagar": {
+        "ranking": {
+            "nirfRank": 25,
+            "source": "NIRF India Rankings 2025, Engineering (nirfindia.org)",
+            "year": 2025
+        }
+    },
+    "Indian Institute of Technology Mandi": {
+        "ranking": {
+            "nirfRank": 26,
+            "source": "NIRF India Rankings 2025, Engineering (nirfindia.org)",
+            "year": 2025
+        },
+        "placement": {
+            "medianSalaryInr": 1850000,
+            "source": "NIRF 2025 Engineering data, UG 4-year, graduates of 2023-24",
+            "year": 2025
+        }
+    },
+    "Indian Institute of Technology Jodhpur": {
+        "ranking": {
+            "nirfRank": 27,
+            "source": "NIRF India Rankings 2025, Engineering (nirfindia.org)",
+            "year": 2025
+        },
+        "placement": {
+            "medianSalaryInr": 1200000,
+            "source": "NIRF 2025 Engineering data, UG 4-year, graduates of 2023-24",
+            "year": 2025
+        }
+    },
+    "National Institute of Technology, Warangal": {
+        "ranking": {
+            "nirfRank": 28,
+            "source": "NIRF India Rankings 2025, Engineering (nirfindia.org)",
+            "year": 2025
+        },
+        "placement": {
+            "medianSalaryInr": 1420000,
+            "source": "NIRF 2025 Engineering data, UG 4-year, graduates of 2023-24",
+            "year": 2025
+        }
+    },
+    "Indian Institute of Technology Ropar": {
+        "ranking": {
+            "nirfRank": 32,
+            "source": "NIRF India Rankings 2025, Engineering (nirfindia.org)",
+            "year": 2025
+        },
+        "placement": {
+            "medianSalaryInr": 1697000,
+            "source": "NIRF 2025 Engineering data, UG 4-year, graduates of 2023-24",
+            "year": 2025
+        }
+    },
+    "Indian Institute of Technology Bhubaneswar": {
+        "ranking": {
+            "nirfRank": 39,
+            "source": "NIRF India Rankings 2025, Engineering (nirfindia.org)",
+            "year": 2025
+        }
+    },
+    "Malaviya National Institute of Technology Jaipur": {
+        "ranking": {
+            "nirfRank": 44,
+            "source": "NIRF India Rankings 2025, Engineering",
+            "year": 2025
+        },
+        "placement": {
+            "medianSalaryInr": 900000,
+            "source": "NIRF 2025, UG 4-year graduates, 2023-24",
+            "year": 2025
+        },
+        "fees": {
+            "annualFeeInr": 125000,
+            "source": "VNIT B.Tech fee information",
+            "year": 2026
+        }
+    },
+    "Visvesvaraya National Institute of Technology, Nagpur": {
+        "ranking": {
+            "nirfRank": 44,
+            "source": "NIRF India Rankings 2025, Engineering (nirfindia.org)",
+            "year": 2025
+        }
+    },
+    "National Institute of Technology Durgapur": {
+        "ranking": {
+            "nirfRank": 49,
+            "source": "NIRF India Rankings 2025, Engineering (nirfindia.org)",
+            "year": 2025
+        }
+    },
+    "National Institute of Technology, Silchar": {
+        "ranking": {
+            "nirfRank": 50,
+            "source": "NIRF India Rankings 2025, Engineering (nirfindia.org)",
+            "year": 2025
+        }
+    },
+    "Birla Institute of Technology, Mesra, Ranchi": {
+        "ranking": {
+            "nirfRank": 51,
+            "source": "NIRF India Rankings 2025, Engineering (nirfindia.org)",
+            "year": 2025
+        }
+    },
+    "National Institute of Technology Patna": {
+        "ranking": {
+            "nirfRank": 53,
+            "source": "NIRF India Rankings 2025, Engineering (nirfindia.org)",
+            "year": 2025
+        },
+        "placement": {
+            "medianSalaryInr": 700000,
+            "source": "NIRF 2025 Engineering data, UG 4-year, graduates of 2023-24",
+            "year": 2025
+        }
+    },
+    "Indian Institute of Engineering Science and Technology, Shibpur": {
+        "ranking": {
+            "nirfRank": 54,
+            "source": "NIRF India Rankings 2025, Engineering (nirfindia.org)",
+            "year": 2025
+        }
+    },
+    "Dr. B R Ambedkar National Institute of Technology, Jalandhar": {
+        "ranking": {
+            "nirfRank": 55,
+            "source": "NIRF India Rankings 2025, Engineering (nirfindia.org)",
+            "year": 2025
+        }
+    },
+    "Indian Institute of Technology Jammu": {
+        "ranking": {
+            "nirfRank": 56,
+            "source": "NIRF India Rankings 2025, Engineering (nirfindia.org)",
+            "year": 2025
+        }
+    },
+    "Indian Institute of Technology Tirupati": {
+        "ranking": {
+            "nirfRank": 57,
+            "source": "NIRF India Rankings 2025, Engineering (nirfindia.org)",
+            "year": 2025
+        }
+    },
+    "Motilal Nehru National Institute of Technology Allahabad": {
+        "ranking": {
+            "nirfRank": 62,
+            "source": "NIRF India Rankings 2025, Engineering (nirfindia.org)",
+            "year": 2025
+        }
+    },
+    "Indian Institute of Technology Palakkad": {
+        "ranking": {
+            "nirfRank": 64,
+            "source": "NIRF India Rankings 2025, Engineering (nirfindia.org)",
+            "year": 2025
+        }
+    },
+    "National Institute of Technology Delhi": {
+        "ranking": {
+            "nirfRank": 65,
+            "source": "NIRF India Rankings 2025, Engineering (nirfindia.org)",
+            "year": 2025
+        }
+    },
+    "Sardar Vallabhbhai National Institute of Technology, Surat": {
+        "ranking": {
+            "nirfRank": 66,
+            "source": "NIRF India Rankings 2025, Engineering (nirfindia.org)",
+            "year": 2025
+        }
+    },
+    "Indian Institute of Technology Bhilai": {
+        "ranking": {
+            "nirfRank": 72,
+            "source": "NIRF India Rankings 2025, Engineering (nirfindia.org)",
+            "year": 2025
+        }
+    },
+    "National Institute of Technology, Srinagar": {
+        "ranking": {
+            "nirfRank": 73,
+            "source": "NIRF India Rankings 2025, Engineering (nirfindia.org)",
+            "year": 2025
+        }
+    },
+    "University of Hyderabad": {
+        "ranking": {
+            "nirfRank": 74,
+            "source": "NIRF India Rankings 2025, Engineering (nirfindia.org)",
+            "year": 2025
+        }
+    },
+    "Indian Institute of Technology Dharwad": {
+        "ranking": {
+            "nirfRank": 77,
+            "source": "NIRF India Rankings 2025, Engineering (nirfindia.org)",
+            "year": 2025
+        }
+    },
+    "Sant Longowal Institute of Engineering and Technology": {
+        "ranking": {
+            "nirfRank": 79,
+            "source": "NIRF India Rankings 2025, Engineering (nirfindia.org)",
+            "year": 2025
+        }
+    },
+    "Maulana Azad National Institute of Technology Bhopal": {
+        "ranking": {
+            "nirfRank": 81,
+            "source": "NIRF India Rankings 2025, Engineering (nirfindia.org)",
+            "year": 2025
+        }
+    },
+    "National Institute of Technology, Jamshedpur": {
+        "ranking": {
+            "nirfRank": 82,
+            "source": "NIRF India Rankings 2025, Engineering (nirfindia.org)",
+            "year": 2025
+        }
+    },
+    "National Institute of Technology Meghalaya": {
+        "ranking": {
+            "nirfRank": 83,
+            "source": "NIRF India Rankings 2025, Engineering (nirfindia.org)",
+            "year": 2025
+        }
+    },
+    "National Institute of Technology, Kurukshetra": {
+        "ranking": {
+            "nirfRank": 85,
+            "source": "NIRF India Rankings 2025, Engineering (nirfindia.org)",
+            "year": 2025
+        }
+    },
+    "National Institute of Technology Raipur": {
+        "ranking": {
+            "nirfRank": 86,
+            "source": "NIRF India Rankings 2025, Engineering (nirfindia.org)",
+            "year": 2025
+        }
+    },
+    "Atal Bihari Vajpayee Indian Institute of Information Technology & Management Gwalior": {
+        "ranking": {
+            "nirfRank": 96,
+            "source": "NIRF India Rankings 2025, Engineering (nirfindia.org)",
+            "year": 2025
+        }
+    },
+    "National Institute of Technology Hamirpur": {
+        "ranking": {
+            "nirfRank": 97,
+            "source": "NIRF India Rankings 2025, Engineering (nirfindia.org)",
+            "year": 2025
+        }
+    },
+    "National Institute of Technology Puducherry": {
+        "ranking": {
+            "nirfRank": 99,
+            "source": "NIRF India Rankings 2025, Engineering (nirfindia.org)",
+            "year": 2025
+        }
+    }
 }
