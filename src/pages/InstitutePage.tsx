@@ -72,26 +72,51 @@ export default function InstitutePage() {
       </dl>
 
       <section className="space-y-3">
-        <h2>Courses and closing ranks ({courses.length})</h2>
+        <h2>Opening and Closing Ranks</h2>
+
         <p className="text-sm text-muted">
-          Showing {seats.filter((s, i) => seats.indexOf(s) === i).join(', ')} seats. <Link to="/profile">Change in your profile</Link>.
+          Showing {seats.filter((s, i) => seats.indexOf(s) === i).join(', ')} seats.
+          <Link to="/profile"> Change in your profile</Link>.
           Past cutoffs do not guarantee admission.
         </p>
+
         {courses.map(({ programme, rows }) => (
-          <details key={programme} className="card">
-            <summary className="min-h-11 cursor-pointer content-center font-semibold">{programme}</summary>
-            <ul className="mt-2 text-sm">
-              {rows.map((r) => (
-                <li key={r.slice(2, 6).join('|')} className="rule flex justify-between gap-3 py-2">
-                  <span>
-                    {r[3]}, {r[2]} quota, {/female/i.test(r[4]) ? 'female-only' : 'gender-neutral'}
-                    <span className="block text-muted">{r[5]} {r[6]}, round {r[7]}</span>
-                  </span>
-                  <strong>{r[8].toLocaleString('en-IN')}</strong>
-                </li>
-              ))}
-            </ul>
-          </details>
+          <div key={programme} className="card overflow-x-auto">
+            <h3 className="font-semibold mb-3">{programme}</h3>
+
+            <table className="w-full text-sm text-left">
+              <thead>
+                <tr className="border-b">
+                  <th className="p-3">Quota</th>
+                  <th className="p-3">Category</th>
+                  <th className="p-3">Gender</th>
+                  <th className="p-3">Opening Rank</th>
+                  <th className="p-3">Closing Rank</th>
+                </tr>
+              </thead>
+
+              <tbody>
+                {rows.map((r) => (
+                  <tr
+                    key={r.slice(2, 8).join('|')}
+                    className="border-b rule"
+                  >
+                    <td className="p-3">{r[2]}</td>
+                    <td className="p-3">{r[3]}</td>
+                    <td className="p-3">
+                      {/female/i.test(r[4])
+                        ? 'Female-only'
+                        : 'Gender Neutral'}
+                    </td>
+                    <td className="p-3">—</td>
+                    <td className="p-3 font-semibold">
+                      {r[8].toLocaleString('en-IN')}
+                    </td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
         ))}
       </section>
 
