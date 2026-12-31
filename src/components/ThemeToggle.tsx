@@ -2,7 +2,7 @@ import { Moon, Sun } from 'lucide-react';
 import { useEffect, useState } from 'react';
 import { en } from '../i18n/en';
 
-const KEY = 'qunivo.theme';
+const KEY = 'falchion.theme';
 
 function initialDark() {
   try {

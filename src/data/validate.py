@@ -43,7 +43,7 @@ def main():
             if not d.get(k):
                 errors.append(f"Dimension[{i}] missing or empty '{k}'")
 
-    print("=== Qunivo Data Validation Report ===")
+    print("=== Falchion Data Validation Report ===")
     print(f"programmes.csv rows   : {len(csv_names)}")
     print(f"programmes.json rows  : {len(programmes)}")
     print(f"unique branchIds used : {len(set(p['branchId'] for p in programmes))}")

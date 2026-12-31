@@ -1,4 +1,6 @@
 /** Every institute in the cutoff data, with what is published about it. */
+import { Link } from 'react-router';
+import { slug } from '../lib/slug';
 import { useEffect, useState } from 'react';
 import infoData from '../data/institute_info.json';
 import type { Cutoffs } from '../lib/predict';
@@ -96,7 +98,9 @@ export default function InstitutionList() {
                 <span className="chip bg-lilac">{typeOf(name)}</span>
                 <span className="tag">{LOCATIONS[name] ?? 'State not available'}</span>
               </p>
-              <h3 className="text-xl">{name}</h3>
+              <h3 className="text-xl">
+          <Link to={`/institutes/${slug(name)}`}>{name}</Link>
+        </h3>
               <dl className="grid grid-cols-2 gap-2">
                 <div className="stat">
                   <dt className="text-sm text-muted">NIRF rank</dt>

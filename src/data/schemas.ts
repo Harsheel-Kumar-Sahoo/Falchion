@@ -1,4 +1,4 @@
-// TypeScript schemas for Qunivo data files (src/data/)
+// TypeScript schemas for Falchion data files (src/data/)
 
 export type CategoryType = "engineering" | "other";
 

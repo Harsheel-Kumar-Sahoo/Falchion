@@ -119,7 +119,7 @@ export default function Preferences() {
 
       <p className="text-sm">
         Based on past closing ranks, which do not guarantee admission. Check every choice on the official JoSAA or CSAB
-        portal. Qunivo is not affiliated with JoSAA or CSAB.
+        portal. Falchion is not affiliated with JoSAA or CSAB.
       </p>
       <div className="no-print space-y-2">
         <button type="button" className="btn btn-primary" onClick={() => window.print()}>

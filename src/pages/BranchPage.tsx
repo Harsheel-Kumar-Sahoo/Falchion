@@ -1,4 +1,5 @@
 import { Link, useParams } from 'react-router';
+import ReportView from '../components/ReportView';
 import { Comparison, SaveButton } from '../components/ui';
 import type { Branch } from '../data/schemas';
 import { useBranchData } from '../lib/branchData';
@@ -37,7 +38,7 @@ export default function BranchPage() {
         <p role="status">Loading branch profile…</p>
       ) : branch ? (
         <>
-          <p>{branch.summary}</p>
+          <p>{branch.summary || <span className="text-muted">A description has not been written yet.</span>}</p>
           {LISTS.map(([key, title]) => {
             const items = (branch[key] ?? []) as string[];
             return items.length ? (
@@ -57,6 +58,8 @@ export default function BranchPage() {
           A description of this branch has not been added yet. The programmes below come from the JoSAA 2026 list.
         </p>
       )}
+
+      <ReportView kind="branches" id={id} />
 
       {PAIRS.filter((p) => p.branchIds.includes(id)).map((card) => (
         <Comparison key={card.title} card={card} />

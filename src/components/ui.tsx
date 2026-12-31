@@ -7,7 +7,7 @@ export function ThemeToggle() {
   // Light unless this person has switched to dark before
   const [dark, setDark] = useState(() => {
     try {
-      return localStorage.getItem('qunivo.theme') === 'dark';
+      return (localStorage.getItem('falchion.theme') ?? localStorage.getItem('qunivo.theme')) === 'dark';
     } catch {
       return false;
     }
@@ -26,7 +26,7 @@ export function ThemeToggle() {
       onClick={() => {
         setDark(!dark);
         try {
-          localStorage.setItem('qunivo.theme', dark ? 'light' : 'dark');
+          localStorage.setItem('falchion.theme', dark ? 'light' : 'dark');
         } catch {
           // not remembered
         }

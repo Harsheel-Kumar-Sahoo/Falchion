@@ -1,12 +1,14 @@
-import { Bookmark, Compass, ExternalLink, Heart, House, ListOrdered, Scale, Zap } from 'lucide-react';
+import { Bookmark, Compass, House, ListOrdered, Scale, Settings as SettingsIcon, UserRound, Zap } from 'lucide-react';
 import { useEffect } from 'react';
 import { HashRouter, Link, Navigate, NavLink, Route, Routes, useLocation } from 'react-router';
+import Footer from './components/Footer';
 import Splash from './components/Splash';
 import { ThemeToggle } from './components/ui';
 import { BranchDataProvider, useBranchData } from './lib/branchData';
 import { questions } from './lib/catalog';
 import { hasFinishedQuiz } from './lib/scoring';
 import { SavedProvider, useSaved } from './lib/storage';
+import About from './pages/About';
 import BranchPage from './pages/BranchPage';
 import Compare from './pages/Compare';
 import Explore from './pages/Explore';
@@ -14,10 +16,13 @@ import Home from './pages/Home';
 import Predict from './pages/Predict';
 import Preferences from './pages/Preferences';
 import Priorities from './pages/Priorities';
+import Profile from './pages/Profile';
 import Quiz from './pages/Quiz';
 import Results from './pages/Results';
+import Settings from './pages/Settings';
 import Shortlist from './pages/Shortlist';
 import Start from './pages/Start';
+import Welcome from './pages/Welcome';
 
 const NAV = [
   { to: '/', label: 'Home', icon: House },
@@ -33,7 +38,7 @@ function Sidebar() {
   return (
     <aside className="fixed inset-x-0 bottom-0 z-40 border-t-2 border-navy bg-surface md:sticky md:top-0 md:h-screen md:w-56 md:shrink-0 md:border-r-2 md:border-t-0 md:p-4">
       <Link to="/" className="mb-6 hidden font-serif text-3xl font-extrabold no-underline md:block">
-        Qunivo
+        Falchion
       </Link>
       <nav aria-label="Main">
         <ul className="grid grid-cols-6 md:block md:space-y-2">
@@ -60,10 +65,12 @@ function Layout() {
   const { saved } = useSaved();
   // A first-time visitor begins with their details, then the quiz, then priorities
   const firstVisit =
-    !saved.onboarded && !hasFinishedQuiz(questions, saved.quiz.answers) && !['/start', '/quiz', '/priorities'].includes(pathname);
+    !saved.onboarded && !hasFinishedQuiz(questions, saved.quiz.answers) && !['/start', '/quiz', '/priorities', '/about', '/settings', '/profile'].includes(pathname);
   useEffect(() => {
     window.scrollTo(0, 0);
   }, [pathname]);
+
+  if (!saved.name || !saved.stream) return <Welcome />;
 
   return (
     <div className="md:flex">
@@ -71,10 +78,16 @@ function Layout() {
       <div className="mx-auto w-full min-w-0 max-w-4xl px-5 pb-24 md:pb-6">
       <header className="flex items-center gap-4 py-4">
         <Link to="/" className="font-serif text-3xl font-extrabold no-underline md:hidden">
-          Qunivo
+          Falchion
         </Link>
-        <div className="ml-auto">
+        <div className="ml-auto flex items-center gap-3">
           <ThemeToggle />
+          <Link to="/settings" aria-label="Settings" title="Settings" className="btn btn-secondary w-11 justify-center px-0">
+            <SettingsIcon size={20} aria-hidden />
+          </Link>
+          <Link to="/profile" aria-label="Profile" title="Profile" className="btn btn-secondary w-11 justify-center px-0">
+            <UserRound size={20} aria-hidden />
+          </Link>
         </div>
       </header>
 
@@ -97,39 +110,14 @@ function Layout() {
           <Route path="/predict" element={<Predict />} />
           <Route path="/preferences" element={<Preferences />} />
           <Route path="/shortlist" element={<Shortlist />} />
+          <Route path="/profile" element={<Profile />} />
+          <Route path="/settings" element={<Settings />} />
+          <Route path="/about" element={<About />} />
           <Route path="*" element={<Home />} />
         </Routes>
       </main>
 
-      <footer className="rule mt-16 space-y-2 py-6 text-sm text-muted">
-        <p>
-          <strong>About the data:</strong> branch scores are marked as judgement-based, pending a full review of syllabi
-          from several institutes. Some programme names and institute types are incomplete in the source list. The quiz
-          is an exploration guide, not a validated psychometric test.
-        </p>
-        <p>
-          Check every detail on the official portals. Qunivo is not affiliated with JoSAA or CSAB.
-        </p>
-        <p className="flex flex-wrap gap-5">
-          {[
-            ['JoSAA portal', 'https://josaa.nic.in/'],
-            ['CSAB portal', 'https://csab.nic.in/'],
-          ].map(([label, href]) => (
-            <a key={href} href={href} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1">
-              {label} <ExternalLink size={14} aria-hidden />
-            </a>
-          ))}
-        </p>
-        <p>
-          No login and no tracking. Your answers, rank details and shortlist stay in this browser.
-        </p>
-        <p>
-          Made with <Heart size={14} fill="currentColor" className="inline text-error" role="img" aria-label="love" /> by{' '}
-          <a href="https://harsheel.vercel.app/" target="_blank" rel="noopener noreferrer">
-            Harsheel Kumar Sahoo
-          </a>
-        </p>
-      </footer>
+      <Footer />
       </div>
     </div>
   );

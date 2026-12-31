@@ -1,6 +1,6 @@
-# Qunivo MVP
+# Falchion MVP
 
-Zero-login, browser-only explorer and interest quiz for engineering branches.
+Browser-only explorer and interest quiz for engineering branches. No password or server: the profile is saved on the device.
 
 ## Run it (Windows Command Prompt)
 
@@ -30,7 +30,9 @@ A file with the wrong shape is ignored and the app says so.
     src\data\        your data, plus questions.json
     src\lib\         scoring.ts (+ tests), pairs, catalog, data loading, storage
     src\components\  shared pieces
-    src\pages\       Home, Explore, BranchPage, Compare, Quiz, Results, Shortlist
+    src\pages\       Welcome, Home, Explore, BranchPage, Compare, Quiz, Results, Shortlist, Profile, Settings, About
+
+Team details for the About page are in src\data\team.ts. Streams are listed in src\lib\streams.ts.
 
 ## Things to review
 

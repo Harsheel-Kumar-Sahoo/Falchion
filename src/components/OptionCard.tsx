@@ -1,4 +1,6 @@
 /** One college and branch in the results list. */
+import { Link } from 'react-router';
+import { slug } from '../lib/slug';
 import { Check, Plus } from 'lucide-react';
 import type { BandId } from '../config/prediction';
 import type { Option } from '../lib/predict';
@@ -52,7 +54,9 @@ export default function OptionCard({ option: o, info, match, branchName, inList,
           <span className="tag">{typeOf(o.institute)}</span>
           <span className="tag">{LOCATIONS[o.institute] ?? 'State not available'}</span>
         </p>
-        <h3 className="mt-2 text-xl">{o.institute}</h3>
+        <h3 className="mt-2 text-xl">
+          <Link to={`/institutes/${slug(o.institute)}`}>{o.institute}</Link>
+        </h3>
         <p className="mt-1 font-semibold text-gold-ink">{title}</p>
         <p className="text-sm text-muted">{[duration, degree].filter(Boolean).join(' · ')}</p>
       </div>

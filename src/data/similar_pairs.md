@@ -1,6 +1,6 @@
 # Similar Branch Pairs (Hard for a Quiz to Separate)
 
-Based on the verified research dataset (`gaps.md`), the following 11 branch groups have closely overlapping scores or student misconceptions and should be explicitly explained side-by-side on the Qunivo results screen:
+Based on the verified research dataset (`gaps.md`), the following 11 branch groups have closely overlapping scores or student misconceptions and should be explicitly explained side-by-side on the Falchion results screen:
 
 1. **CSE vs. AI vs. AI & ML vs. AI & DS vs. Data Science**
    - *Why confused:* All involve heavy coding and math.

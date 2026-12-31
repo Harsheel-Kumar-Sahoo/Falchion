@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react';
 
-const KEY = 'qunivo.splashSeen';
+const KEY = 'falchion.splashSeen';
 
 function alreadySeen() {
   try {
@@ -37,7 +37,7 @@ export default function Splash() {
   if (!show) return null;
   return (
     <div className="splash fixed inset-0 z-50 flex flex-col justify-center bg-paper px-8 sm:px-20">
-      <p className="font-serif text-5xl font-semibold">Qunivo</p>
+      <p className="font-serif text-5xl font-semibold">Falchion</p>
       <span className="splash-rule my-4 block h-px w-40 bg-gold" aria-hidden />
       <p className="font-serif text-lg italic text-muted">Your next chapter starts here</p>
       <p className="absolute bottom-8 text-sm text-muted">Press any key or tap to skip</p>

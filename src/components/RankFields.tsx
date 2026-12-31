@@ -38,14 +38,14 @@ export default function RankFields({ profile, onChange }: { profile: Profile; on
           </select>
         </label>
         <label className="block text-sm font-semibold">
-          Seat pool
+          Gender
           <select className="font-normal" value={profile.female ? 'f' : 'n'} onChange={(e) => update({ female: e.target.value === 'f' })}>
-            <option value="n">Gender-neutral only</option>
-            <option value="f">Female candidate (both pools)</option>
+            <option value="n">Male or other</option>
+            <option value="f">Female</option>
           </select>
         </label>
         <label className="block text-sm font-semibold">
-          Home state (Class 12)
+          State where you passed Class 12
           <select required className="font-normal" value={profile.homeState} onChange={(e) => update({ homeState: e.target.value })}>
             <option value="">Choose</option>
             {STATES.map((s) => <option key={s}>{s}</option>)}
@@ -54,10 +54,14 @@ export default function RankFields({ profile, onChange }: { profile: Profile; on
       </div>
       <label className="flex min-h-11 items-center gap-3">
         <input type="checkbox" className="size-4" checked={profile.pwd} onChange={(e) => update({ pwd: e.target.checked })} />
-        I am eligible for PwD seats
+        I have PwD status
       </label>
+      <p className="text-sm text-muted">
+        Female candidates can also get female-only (supernumerary) seats. Your Class 12 state decides the home-state quota at
+        NITs, even if you live somewhere else.
+      </p>
       {examFields('main', 'JEE Main')}
-      {examFields('advanced', 'JEE Advanced (leave empty if not qualified)')}
+      {examFields('advanced', 'JEE Advanced (for IIT seats; leave empty if not qualified)')}
       <p className="text-sm text-muted">These details stay in this browser.</p>
     </div>
   );

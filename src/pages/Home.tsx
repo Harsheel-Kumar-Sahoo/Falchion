@@ -1,21 +1,15 @@
 /** First-timers see the fields we cover. Once the quiz is done, this becomes the dashboard. */
-import { ArrowRight, Bookmark, Briefcase, Compass, ListOrdered, Palette, Scale, School, Wrench, Zap } from 'lucide-react';
+import { ArrowRight, Bookmark, Compass, ListOrdered, Scale, School, Zap } from 'lucide-react';
 import { Link } from 'react-router';
 import { questions } from '../lib/catalog';
 import { hasFinishedQuiz, questionsFor } from '../lib/scoring';
 import { useSaved } from '../lib/storage';
-
-const FIELDS = [
-  { name: 'Engineering', exams: 'JEE Main · JEE Advanced', icon: Wrench, colour: 'bg-lime', live: true },
-  { name: 'Law', exams: 'CLAT · AILET', icon: Scale, colour: 'bg-lilac', live: false },
-  { name: 'Management', exams: 'CAT · XAT · CMAT', icon: Briefcase, colour: 'bg-sky', live: false },
-  { name: 'Design', exams: 'UCEED · CEED · NID DAT', icon: Palette, colour: 'bg-coral', live: false },
-];
+import { STREAMS } from '../lib/streams';
 
 function Fields() {
   return (
     <ul className="grid gap-4 sm:grid-cols-2">
-      {FIELDS.map(({ name, exams, icon: Icon, colour, live }) => (
+      {STREAMS.map(({ name, exams, icon: Icon, colour, live }) => (
         <li key={name} className={`card ${colour} text-ink`}>
           <Icon size={28} aria-hidden />
           <h3 className="mt-2 text-2xl">{name}</h3>
@@ -25,7 +19,7 @@ function Fields() {
               Let’s go <ArrowRight size={18} aria-hidden />
             </Link>
           ) : (
-            <p className="mt-3 flex min-h-11 items-center font-semibold">Dropping soon</p>
+            <p className="mt-3 flex min-h-11 items-center font-semibold">Coming soon</p>
           )}
         </li>
       ))}
@@ -65,7 +59,7 @@ export default function Home() {
 
   return (
     <section className="space-y-6">
-      <h1>Welcome back.</h1>
+      <h1 className="break-words">Welcome back, {saved.name}.</h1>
       <div className="flex flex-wrap gap-3">
         <Link to="/predict" className="btn btn-primary">
           <School size={18} aria-hidden /> See my colleges
@@ -87,7 +81,7 @@ export default function Home() {
           </li>
         ))}
       </ul>
-      <h2 className="pt-4">Other fields</h2>
+      <h2 className="pt-4">All streams</h2>
       <Fields />
     </section>
   );

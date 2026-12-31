@@ -26,7 +26,7 @@ export const en = {
   },
   restart: 'Start over',
   confirmRestart: 'Delete your saved quiz answers?',
-  notAffiliated: 'Qunivo is not affiliated with JoSAA or CSAB.',
+  notAffiliated: 'Falchion is not affiliated with JoSAA or CSAB.',
   // Readable names for the codes in branches_mapped.json
   branches: {
     CSE: 'Computer Science (CSE)',
