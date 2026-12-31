@@ -23,6 +23,7 @@ import Settings from './pages/Settings';
 import Shortlist from './pages/Shortlist';
 import Start from './pages/Start';
 import Welcome from './pages/Welcome';
+import InstitutePage from './pages/InstitutePage';
 
 const NAV = [
   { to: '/', label: 'Home', icon: House },
@@ -103,6 +104,7 @@ function Layout() {
           <Route path="/priorities" element={<Priorities />} />
           <Route path="/" element={<Home />} />
           <Route path="/explore" element={<Explore />} />
+          <Route path="/institutes/:id" element={<InstitutePage />} />
           <Route path="/branches/:id" element={<BranchPage />} />
           <Route path="/compare" element={<Compare />} />
           <Route path="/quiz" element={<Quiz />} />
