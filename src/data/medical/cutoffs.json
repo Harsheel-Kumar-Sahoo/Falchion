@@ -1,0 +1,150 @@
+{
+  "sample": false,
+  "files": [
+    "https://mcc.nic.in/ug-medical-counselling/",
+    "https://aaccc.gov.in/ug-counselling/",
+    "https://www.medadmgujarat.org/",
+    "https://parthgoyal.in/neet-cutoff/aiims/ (secondary)",
+    "https://predico.co.in/neet-ug/aiims-mbbs-cutoff-2026-all-21-aiims-closing-ranks-compared (secondary)"
+  ],
+  "institutes": [
+    "All India Institute of Medical Sciences, New Delhi",
+    "All India Institute of Medical Sciences, Jodhpur",
+    "Jawaharlal Institute of Postgraduate Medical Education and Research, Puducherry",
+    "Institute of Medical Sciences, Banaras Hindu University",
+    "B. J. Medical College, Ahmedabad",
+    "Government Medical College, Baroda",
+    "Kasturba Medical College, Manipal",
+    "Smt. NHL Municipal Medical College, Ahmedabad",
+    "All India Institute of Ayurveda, New Delhi",
+    "National Institute of Homoeopathy, Kolkata"
+  ],
+  "programmes": [
+    "MBBS",
+    "BAMS",
+    "BHMS"
+  ],
+  "rows": [
+    [
+      0,
+      0,
+      "Open Seat",
+      "Open",
+      "Gender-Neutral",
+      "MCC",
+      2026,
+      "Round 1",
+      51
+    ],
+    [
+      0,
+      0,
+      "Open Seat",
+      "Open",
+      "Gender-Neutral",
+      "MCC",
+      2025,
+      "Round 1",
+      48
+    ],
+    [
+      1,
+      0,
+      "Open Seat",
+      "Open",
+      "Gender-Neutral",
+      "MCC",
+      2026,
+      "Round 1",
+      343
+    ],
+    [
+      1,
+      0,
+      "Open Seat",
+      "Open",
+      "Gender-Neutral",
+      "MCC",
+      2026,
+      "Round 3",
+      281
+    ],
+    [
+      1,
+      0,
+      "Open Seat",
+      "Open",
+      "Gender-Neutral",
+      "MCC",
+      2025,
+      "Round 1",
+      392
+    ],
+    [
+      1,
+      0,
+      "Open Seat",
+      "ST",
+      "Gender-Neutral",
+      "MCC",
+      2026,
+      "Round 3",
+      4457
+    ],
+    [
+      2,
+      0,
+      "Open Seat",
+      "Open",
+      "Gender-Neutral",
+      "MCC",
+      2026,
+      "Round 3",
+      407
+    ],
+    [
+      2,
+      0,
+      "Open Seat",
+      "Open",
+      "Gender-Neutral",
+      "MCC",
+      2025,
+      "Round 3",
+      260
+    ],
+    [
+      2,
+      0,
+      "Open Seat",
+      "ST",
+      "Gender-Neutral",
+      "MCC",
+      2026,
+      "Round 3",
+      13644
+    ],
+    [
+      3,
+      0,
+      "Open Seat",
+      "Open",
+      "Gender-Neutral",
+      "MCC",
+      2025,
+      "Round 1",
+      1165
+    ],
+    [
+      3,
+      1,
+      "All India Quota",
+      "Open",
+      "Gender-Neutral",
+      "AACCC",
+      2025,
+      "Round 1",
+      27823
+    ]
+  ]
+}

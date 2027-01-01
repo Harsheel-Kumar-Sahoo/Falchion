@@ -15,6 +15,7 @@ import Counselling from './pages/Counselling';
 import CounsellingDetail from './pages/CounsellingDetail';
 import Explore from './pages/Explore';
 import Home from './pages/Home';
+import Medical from './pages/Medical';
 import Predict from './pages/Predict';
 import Preferences from './pages/Preferences';
 import Priorities from './pages/Priorities';
@@ -45,12 +46,13 @@ function CompareMoved() {
 }
 
 /** Pages that work for streams that are not live yet. */
-const OPEN_PATHS = ['/', '/counselling', '/settings', '/profile', '/about'];
+const OPEN_PATHS = ['/', '/counselling', '/medical', '/settings', '/profile', '/about'];
 
 /** A sidebar on wide screens, a bottom bar on phones. */
 function Sidebar() {
   const { saved } = useSaved();
-  const nav = isLive(saved.stream) ? NAV : NAV.filter(({ to }) => OPEN_PATHS.includes(to));
+  const nav = isLive(saved.stream) ? NAV : NAV.filter(({ to }) => OPEN_PATHS.includes(to) && to !== '/medical');
+  if (saved.stream === 'medical') nav.splice(1, 0, { to: '/medical', label: 'Colleges', icon: Compass });
   return (
     <aside className="fixed inset-x-0 bottom-0 z-40 border-t-2 border-navy bg-surface md:sticky md:top-0 md:h-screen md:w-56 md:shrink-0 md:border-r-2 md:border-t-0 md:p-4">
       <Link to="/" className="mb-6 hidden font-serif text-3xl font-extrabold no-underline md:block">
@@ -130,6 +132,7 @@ function Layout() {
           <Route path="/counselling/:id" element={<CounsellingDetail />} />
           <Route path="/quiz" element={<Quiz />} />
           <Route path="/results" element={<Results />} />
+          <Route path="/medical" element={<Medical />} />
           <Route path="/predict" element={<Predict />} />
           <Route path="/preferences" element={<Preferences />} />
           <Route path="/shortlist" element={<Shortlist />} />

@@ -1,0 +1,172 @@
+{
+  "All India Institute of Medical Sciences, New Delhi": {
+    "ranking": {
+      "nirfRank": 1,
+      "source": "https://www.vedantu.com/neet/medical-colleges-in-india (citing NIRF Medical 2025)",
+      "year": 2025
+    },
+    "fees": {
+      "annualFeeInr": 1628,
+      "source": "https://colleges.freejobalert.com/articles/top-medical-colleges-in-india-2026-nirf-rankings",
+      "year": 2026
+    },
+    "placement": {
+      "medianSalaryInr": null,
+      "source": null,
+      "year": null
+    }
+  },
+  "All India Institute of Medical Sciences, Jodhpur": {
+    "ranking": {
+      "nirfRank": 19,
+      "source": "https://www.vedantu.com/neet/medical-colleges-in-india (citing NIRF Medical 2025)",
+      "year": 2025
+    },
+    "fees": {
+      "annualFeeInr": null,
+      "source": null,
+      "year": null
+    },
+    "placement": {
+      "medianSalaryInr": null,
+      "source": null,
+      "year": null
+    }
+  },
+  "Jawaharlal Institute of Postgraduate Medical Education and Research, Puducherry": {
+    "ranking": {
+      "nirfRank": 4,
+      "source": "https://www.vedantu.com/neet/medical-colleges-in-india (citing NIRF Medical 2025)",
+      "year": 2025
+    },
+    "fees": {
+      "annualFeeInr": 5000,
+      "source": "https://colleges.freejobalert.com/articles/top-medical-colleges-in-india-2026-nirf-rankings",
+      "year": 2026
+    },
+    "placement": {
+      "medianSalaryInr": null,
+      "source": null,
+      "year": null
+    }
+  },
+  "Institute of Medical Sciences, Banaras Hindu University": {
+    "ranking": {
+      "nirfRank": 6,
+      "source": "https://www.vedantu.com/neet/medical-colleges-in-india (citing NIRF Medical 2025)",
+      "year": 2025
+    },
+    "fees": {
+      "annualFeeInr": 12000,
+      "source": "https://colleges.freejobalert.com/articles/top-medical-colleges-in-india-2026-nirf-rankings",
+      "year": 2026
+    },
+    "placement": {
+      "medianSalaryInr": null,
+      "source": null,
+      "year": null
+    }
+  },
+  "B. J. Medical College, Ahmedabad": {
+    "ranking": {
+      "nirfRank": 45,
+      "source": "https://www.vedantu.com/neet/medical-colleges-in-india (citing NIRF Medical 2025)",
+      "year": 2025
+    },
+    "fees": {
+      "annualFeeInr": null,
+      "source": null,
+      "year": null
+    },
+    "placement": {
+      "medianSalaryInr": null,
+      "source": null,
+      "year": null
+    }
+  },
+  "Government Medical College, Baroda": {
+    "ranking": {
+      "nirfRank": null,
+      "source": null,
+      "year": null
+    },
+    "fees": {
+      "annualFeeInr": null,
+      "source": null,
+      "year": null
+    },
+    "placement": {
+      "medianSalaryInr": null,
+      "source": null,
+      "year": null
+    }
+  },
+  "Kasturba Medical College, Manipal": {
+    "ranking": {
+      "nirfRank": 10,
+      "source": "https://www.vedantu.com/neet/medical-colleges-in-india (citing NIRF Medical 2025)",
+      "year": 2025
+    },
+    "fees": {
+      "annualFeeInr": null,
+      "source": null,
+      "year": null
+    },
+    "placement": {
+      "medianSalaryInr": null,
+      "source": null,
+      "year": null
+    }
+  },
+  "Smt. NHL Municipal Medical College, Ahmedabad": {
+    "ranking": {
+      "nirfRank": null,
+      "source": null,
+      "year": null
+    },
+    "fees": {
+      "annualFeeInr": null,
+      "source": null,
+      "year": null
+    },
+    "placement": {
+      "medianSalaryInr": null,
+      "source": null,
+      "year": null
+    }
+  },
+  "All India Institute of Ayurveda, New Delhi": {
+    "ranking": {
+      "nirfRank": null,
+      "source": null,
+      "year": null
+    },
+    "fees": {
+      "annualFeeInr": null,
+      "source": null,
+      "year": null
+    },
+    "placement": {
+      "medianSalaryInr": null,
+      "source": null,
+      "year": null
+    }
+  },
+  "National Institute of Homoeopathy, Kolkata": {
+    "ranking": {
+      "nirfRank": null,
+      "source": null,
+      "year": null
+    },
+    "fees": {
+      "annualFeeInr": null,
+      "source": null,
+      "year": null
+    },
+    "placement": {
+      "medianSalaryInr": null,
+      "source": null,
+      "year": null
+    }
+  }
+}

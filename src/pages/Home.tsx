@@ -38,7 +38,10 @@ export default function Home() {
       <section className="space-y-4">
         <h1 className="break-words">Welcome, {saved.name}.</h1>
         <p>{streamName(saved.stream)} is still being built. Counselling links are ready.</p>
-        <Link to="/counselling" className="btn btn-primary">
+        {saved.stream === 'medical' && (
+          <Link to="/medical" className="btn btn-primary">See medical colleges</Link>
+        )}
+        <Link to="/counselling" className="btn btn-secondary">
           {mine?.name} counselling <ArrowRight size={18} aria-hidden />
         </Link>
       </section>

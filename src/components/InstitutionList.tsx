@@ -1,5 +1,6 @@
 /** Every institute in the cutoff data, with what is published about it. */
 import { Link } from 'react-router';
+import { matchesInstitute } from '../lib/instituteSearch';
 import { slug } from '../lib/slug';
 import { useEffect, useState } from 'react';
 import infoData from '../data/institute_info.json';
@@ -40,10 +41,9 @@ export default function InstitutionList() {
   if (list === undefined) return <p role="status">Loading…</p>;
   if (list === null) return <p className="card">Institute data has not been added yet.</p>;
 
-  const search = text.trim().toLowerCase();
   const found = list.filter(
     (i) =>
-      (!search || i.name.toLowerCase().includes(search)) &&
+      matchesInstitute(i.name, text) &&
       (!type || typeOf(i.name) === type) &&
       (!state || LOCATIONS[i.name] === state),
   );
