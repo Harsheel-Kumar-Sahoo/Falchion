@@ -1,0 +1,721 @@
+{
+ "slug": "indian-institute-of-technology-patna",
+ "updated": "2027-01-01",
+ "summary": "Indian Institute of Technology Patna is a public technical university and Institute of National Importance, established in 2008 as one of the second-generation IITs. Its permanent campus is at Bihta (Kanpa Road), west of central Patna in a peri-urban/semi-rural setting. It ranked 19th in NIRF 2025 Engineering with a score of 64.52.",
+ "image": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/3/33/Central_Lecture_Hall%2C_IIT_Patna.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+  "page": "https://commons.wikimedia.org/wiki/File:Central_Lecture_Hall,_IIT_Patna.jpg",
+  "alt": "Central Lecture Hall at IIT Patna, March 2025",
+  "author": "Ravi Dwivedi",
+  "license": "CC BY-SA 4.0"
+ },
+ "sections": [
+  {
+   "title": "Summary",
+   "points": [
+    {
+     "text": "Type: Public technical university (Institute of National Importance under the Institutes of Technology Act).",
+     "sources": []
+    },
+    {
+     "text": "City: Patna (Bihta).",
+     "sources": []
+    },
+    {
+     "text": "State: Bihar.",
+     "sources": []
+    },
+    {
+     "text": "Founding year: 2008.",
+     "sources": []
+    },
+    {
+     "text": "Campus size: 500-501 acres (permanent campus at Bihta; secondary sources).",
+     "sources": []
+    },
+    {
+     "text": "Official website: https://www.iitp.ac.in (the academics portal link was removed in the report).",
+     "sources": [
+      "https://www.iitp.ac.in/"
+     ]
+    },
+    {
+     "text": "NIRF Engineering rank: 19 (score 64.52) in NIRF 2025, the latest published edition; NIRF 2026 not confirmed on the official NIRF site in search.",
+     "sources": []
+    },
+    {
+     "text": "Tuition: INR 1,00,000 per semester for Indian Nationals (4-year B.Tech/BS, July 2023 admission fee schedule; full/partial remissions apply).",
+     "sources": [
+      "https://academics.iitp.ac.in/index.php?option=com_content&view=article&id=68&Itemid=244"
+     ]
+    },
+    {
+     "text": "Median salary: INR 28,50,000 (NIRF UG 4-year median for 2024-25, secondary summary).",
+     "sources": []
+    },
+    {
+     "text": "Median salary conflict: 2023-24 reported as INR 19,00,000 in Shiksha/MSM Unify vs INR 22,50,000 in NIRFRank.",
+     "sources": []
+    }
+   ]
+  },
+  {
+   "title": "Overview",
+   "points": [
+    {
+     "text": "History: established in 2008 as one of India's second-generation IITs.",
+     "sources": []
+    },
+    {
+     "text": "Leadership: Director Prof. Amit Patra.",
+     "sources": []
+    },
+    {
+     "text": "Campus: permanent campus at Bihta (Kanpa Road), about 30-40 km west of central Patna, with academic blocks, hostels, a library, sports facilities and a health care center.",
+     "sources": []
+    },
+    {
+     "text": "Earlier report version: the campus is about 30 km west of Patna.",
+     "sources": []
+    },
+    {
+     "text": "Setting: peri-urban/semi-rural, with lower outside-city commercial density than central Patna and ongoing regional connectivity projects.",
+     "sources": []
+    },
+    {
+     "text": "Earlier report version: a quieter campus environment alongside ongoing regional road and airport development.",
+     "sources": []
+    }
+   ]
+  },
+  {
+   "title": "Rankings",
+   "points": [
+    {
+     "text": "NIRF 2026: not confirmed on the official NIRF site in search.",
+     "sources": []
+    },
+    {
+     "text": "NIRF Engineering 2025: rank 19, score 64.52 (NIRF ID IR-E-U-0064; secondary summary of official NIRF table).",
+     "sources": []
+    },
+    {
+     "text": "NIRF Engineering 2024: rank 34, score 58.40 (secondary).",
+     "sources": []
+    },
+    {
+     "text": "NIRF Engineering 2023: rank 41, score 55.03 (secondary).",
+     "sources": []
+    },
+    {
+     "text": "NIRF Engineering 2022: rank 33, score 56.19 (secondary).",
+     "sources": []
+    },
+    {
+     "text": "NIRF Engineering 2021: rank 21, score 57.38 (secondary).",
+     "sources": []
+    },
+    {
+     "text": "NIRF Overall (secondary): 2025 rank 36, score 57.63; 2024 rank 73, score 51.24; 2023 rank 66, score 49.79; 2022 rank 59, score 49.47; 2021 rank 51, score 47.67.",
+     "sources": []
+    },
+    {
+     "text": "NIRF Research (secondary): 2025 rank 39, score 48.75; 2022 rank 41, score 41.19; 2021 rank 47, score 39.99.",
+     "sources": []
+    },
+    {
+     "text": "QS Asia University Rankings 2026: =577 (Southern Asia 159). QS Science 2026: 577; 2027: 586 (secondary).",
+     "sources": []
+    },
+    {
+     "text": "Times Higher Education World University Rankings 2027: 701-800. Overall 2026: 601-800; Computer Science and Physical Sciences 2026: 501-600; Engineering 2026: 601-800 (secondary).",
+     "sources": []
+    },
+    {
+     "text": "India Today 2026: B.E./B.Tech rank 9 (2025: 11, 2024: 10); Engineering rank 8 (2025: 10); Universities rank 11 (2025: 13) (secondary).",
+     "sources": []
+    },
+    {
+     "text": "The Week 2026: Engineering (Government) rank 20 (secondary).",
+     "sources": []
+    },
+    {
+     "text": "Accreditations: Statutory Institute of National Importance. Secondary listings (India Today Best Colleges) report \"No\" for AICTE approval, NBA, NAAC and ABET accreditation, and AIU membership; verify official status at https://www.iitp.ac.in and https://www.nirfindia.org.",
+     "sources": [
+      "https://www.iitp.ac.in/",
+      "https://www.nirfindia.org/"
+     ]
+    },
+    {
+     "text": "Earlier report version: specific NBA/NAAC accreditation status \"Not found\"; check https://www.iitp.ac.in and https://www.nirfindia.org.",
+     "sources": [
+      "https://www.iitp.ac.in/",
+      "https://www.nirfindia.org/"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Programmes",
+   "points": [
+    {
+     "text": "4-year B.Tech: 11 programmes on the IIT Patna academics portal; total 638, including 603 base/listed and 35 supernumerary.",
+     "sources": [
+      "https://academics.iitp.ac.in/index.php?option=com_content&view=article&id=19&Itemid=202"
+     ]
+    },
+    {
+     "text": "Chemical Engineering: B.Tech, 4 years.",
+     "sources": [
+      "https://academics.iitp.ac.in/index.php?option=com_content&view=article&id=19&Itemid=202"
+     ]
+    },
+    {
+     "text": "Civil Engineering: B.Tech, 4 years.",
+     "sources": [
+      "https://academics.iitp.ac.in/index.php?option=com_content&view=article&id=19&Itemid=202"
+     ]
+    },
+    {
+     "text": "Computer Science and Engineering: B.Tech, 4 years.",
+     "sources": [
+      "https://academics.iitp.ac.in/index.php?option=com_content&view=article&id=19&Itemid=202"
+     ]
+    },
+    {
+     "text": "Mechanical Engineering: B.Tech, 4 years.",
+     "sources": [
+      "https://academics.iitp.ac.in/index.php?option=com_content&view=article&id=19&Itemid=202"
+     ]
+    },
+    {
+     "text": "Metallurgical and Materials Engineering: B.Tech, 4 years.",
+     "sources": [
+      "https://academics.iitp.ac.in/index.php?option=com_content&view=article&id=19&Itemid=202"
+     ]
+    },
+    {
+     "text": "Artificial Intelligence and Data Science: B.Tech, 4 years.",
+     "sources": [
+      "https://academics.iitp.ac.in/index.php?option=com_content&view=article&id=19&Itemid=202"
+     ]
+    },
+    {
+     "text": "Engineering Physics: B.Tech, 4 years.",
+     "sources": [
+      "https://academics.iitp.ac.in/index.php?option=com_content&view=article&id=19&Itemid=202"
+     ]
+    },
+    {
+     "text": "Electronics and Communication Engineering: B.Tech, 4 years.",
+     "sources": [
+      "https://academics.iitp.ac.in/index.php?option=com_content&view=article&id=19&Itemid=202"
+     ]
+    },
+    {
+     "text": "Electrical and Electronics Engineering: B.Tech, 4 years.",
+     "sources": [
+      "https://academics.iitp.ac.in/index.php?option=com_content&view=article&id=19&Itemid=202"
+     ]
+    },
+    {
+     "text": "Mathematics and Computing: B.Tech, 4 years.",
+     "sources": [
+      "https://academics.iitp.ac.in/index.php?option=com_content&view=article&id=19&Itemid=202"
+     ]
+    },
+    {
+     "text": "Chemical Science and Technology: B.Tech, 4 years.",
+     "sources": [
+      "https://academics.iitp.ac.in/index.php?option=com_content&view=article&id=19&Itemid=202"
+     ]
+    },
+    {
+     "text": "B.S.: referenced in academic/placement disclosures alongside B.Tech (batch size notes group B.Tech and B.S.).",
+     "sources": []
+    },
+    {
+     "text": "Earlier report version: B.S. programmes listed in academic/fee disclosures (for example B.S. in Mathematics and Computing in an earlier JoSAA profile); hybrid/NEP offerings exist in secondary reviews.",
+     "sources": []
+    },
+    {
+     "text": "B.Arch: Not offered in JoSAA/IITP results.",
+     "sources": []
+    },
+    {
+     "text": "Dual degrees: not confirmed as active JEE undergraduate entries in the current IIT Patna B.Tech listing; check https://josaa.admissions.nic.in.",
+     "sources": [
+      "https://josaa.admissions.nic.in/"
+     ]
+    },
+    {
+     "text": "Earlier report version: 5-year B.Tech-M.Tech and B.Tech/BS-MBA structures appear in JoSAA institute profile notes (conflicts with the later version).",
+     "sources": []
+    },
+    {
+     "text": "2026 seats: programme-wise figures not fully verified; the IIT Patna portal shows 638 total and secondary 2026 JoSAA guides show conflicting branch/aggregate counts. Verify the exact 2026 matrix on JoSAA.",
+     "sources": [
+      "https://josaa.admissions.nic.in/applicant/seatmatrix/seatmatrixinfo.aspx"
+     ]
+    },
+    {
+     "text": "Earlier report version: JoSAA 2026 total reported as 817 in a secondary analysis (654 gender-neutral, 163 female-only including 35 supernumerary), conflicting with 507 in another secondary table.",
+     "sources": []
+    },
+    {
+     "text": "Medical restrictions: standard JoSAA/IIT fitness rules apply (vision, colour blindness and monocularity restrictions vary by programme); exact IIT Patna branch-wise rules \"Not found\"; check https://josaa.admissions.nic.in.",
+     "sources": [
+      "https://josaa.admissions.nic.in/"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Admissions",
+   "points": [
+    {
+     "text": "Exam: JEE (Main) qualification followed by JEE (Advanced).",
+     "sources": []
+    },
+    {
+     "text": "Counselling: JoSAA (CSAB applies to NIT+/IIIT/GFTI special rounds, not regular IIT allocation).",
+     "sources": []
+    },
+    {
+     "text": "Quotas and reservation: All-India IIT allocation under Government of India norms (OPEN, Gen-EWS, OBC-NCL, SC, ST, horizontal PwD, and female-only/supernumerary pools).",
+     "sources": []
+    },
+    {
+     "text": "Documents: Class X certificate (date of birth), Class XII marksheet, JEE (Main) and JEE (Advanced) scorecards, ID proof, bank cheque/passbook, category/PwD certificates (OBC-NCL/EWS validity rules apply per counselling year), and JoSAA medical certificate (Annexure 7 format).",
+     "sources": []
+    },
+    {
+     "text": "Reporting process: online acceptance and document verification, then physical reporting with originals.",
+     "sources": []
+    },
+    {
+     "text": "Earlier report version: seat acceptance fee payment and online document upload/verification during JoSAA rounds; income certificates where applicable.",
+     "sources": []
+    },
+    {
+     "text": "Earlier report version: exact 2026/2027 checklist \"Not found\"; verify on https://josaa.admissions.nic.in and https://www.iitp.ac.in.",
+     "sources": [
+      "https://josaa.admissions.nic.in/",
+      "https://www.iitp.ac.in/"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Fees",
+   "points": [
+    {
+     "text": "Basis: fee schedule from July 2023 admission onwards, 4-year B.Tech/BS; verify any 2026/2027 revision.",
+     "sources": [
+      "https://academics.iitp.ac.in/index.php?option=com_content&view=article&id=68&Itemid=244"
+     ]
+    },
+    {
+     "text": "One-time refundable deposits (1st semester): academic fee deposit INR 20,000 + hostel deposit INR 5,000 = INR 25,000.",
+     "sources": [
+      "https://academics.iitp.ac.in/index.php?option=com_content&view=article&id=68&Itemid=244"
+     ]
+    },
+    {
+     "text": "1st semester total (Indian National): INR 1,64,750 (tuition INR 1,00,000, refundable deposits INR 25,000, academic fee INR 10,750, hostel INR 6,500, other institute resources INR 14,000, gymkhana INR 5,000, transport INR 1,500, annual health insurance INR 2,000 tentative).",
+     "sources": [
+      "https://academics.iitp.ac.in/index.php?option=com_content&view=article&id=68&Itemid=244"
+     ]
+    },
+    {
+     "text": "2nd semester onward total (Indian National): INR 1,25,000 (tuition INR 1,00,000, academic fee INR 6,000, hostel INR 5,000, other institute resources INR 7,500, gymkhana INR 5,000, transport INR 1,500; excludes annual insurance and mess).",
+     "sources": [
+      "https://academics.iitp.ac.in/index.php?option=com_content&view=article&id=68&Itemid=244"
+     ]
+    },
+    {
+     "text": "International/NRI/OCI tuition: INR 3,00,000 per semester (1st semester total INR 3,64,750; 2nd onward INR 3,25,000).",
+     "sources": [
+      "https://academics.iitp.ac.in/index.php?option=com_content&view=article&id=68&Itemid=244"
+     ]
+    },
+    {
+     "text": "Mess: paid separately in advance per semester; exact current B.Tech rate not confirmed in search. Secondary hostel fee range INR 28,000-51,000; an M.Tech TIH note cites INR 25,988 tentative.",
+     "sources": []
+    },
+    {
+     "text": "Earlier report version: an older JoSAA page cited a mess charge of INR 13,066 per semester.",
+     "sources": []
+    },
+    {
+     "text": "Waivers: SC/ST/PwD full tuition waiver; family income below INR 1 lakh full tuition remission; INR 1-5 lakh two-thirds remission (tuition INR 33,333 per semester).",
+     "sources": []
+    },
+    {
+     "text": "Scholarships and loans: Bharti Airtel Scholarship Program, Rupa Rahul Bajaj Scholarship Program for Women in Core Engineering, PM Vidyalaxmi scheme (Canara Bank), National Overseas Scholarship (ST), and education loans.",
+     "sources": []
+    },
+    {
+     "text": "Estimate (8 semesters, Indian National, full tuition, excluding mess and recurring annual health insurance): 1st semester INR 1,64,750.",
+     "sources": []
+    },
+    {
+     "text": "Semesters 2 to 8: 7 x INR 1,25,000 = INR 8,75,000.",
+     "sources": []
+    },
+    {
+     "text": "Subtotal: 1,64,750 + 8,75,000 = INR 10,39,750 (includes INR 25,000 refundable deposits).",
+     "sources": []
+    }
+   ]
+  },
+  {
+   "title": "Placements",
+   "points": [
+    {
+     "text": "NIRF UG 4-year medians below are secondary summaries of NIRF submissions; verify PDFs on https://www.nirfindia.org.",
+     "sources": [
+      "https://www.nirfindia.org/"
+     ]
+    },
+    {
+     "text": "2024-25 (NIRF): median INR 28,50,000; 501 placed of 506 graduated (99.0%); 5 higher studies.",
+     "sources": []
+    },
+    {
+     "text": "2023-24 (NIRF): median INR 19,00,000 in Shiksha/MSM Unify table (320 placed of 335 graduated, 95.5%; 15 higher studies) vs INR 22,50,000 in NIRFRank summary.",
+     "sources": []
+    },
+    {
+     "text": "2022-23 (NIRF): median INR 17,00,000; 273 placed of 333 graduated (82.0%).",
+     "sources": []
+    },
+    {
+     "text": "Earlier report version: 2022-23: 13 graduates went to higher studies.",
+     "sources": []
+    },
+    {
+     "text": "Placement cell (CCDC), B.Tech 2025-26: average INR 23.20 LPA, 95.54% placed.",
+     "sources": []
+    },
+    {
+     "text": "Placement cell (CCDC), B.Tech 2024-25: average INR 19.80 LPA, 89.01% placed.",
+     "sources": []
+    },
+    {
+     "text": "Placement cell (CCDC), B.Tech 2023-24: average INR 15.90 LPA.",
+     "sources": []
+    },
+    {
+     "text": "Placement cell (CCDC), M.Tech 2025-26: average INR 14.54 LPA, 80.35% placed (2024-25: INR 15.06 LPA, 77.11%).",
+     "sources": []
+    },
+    {
+     "text": "Branch-wise figures: official 2026 tables \"Not found\"; check https://ccdc.iitp.ac.in/.",
+     "sources": [
+      "https://ccdc.iitp.ac.in/"
+     ]
+    },
+    {
+     "text": "Highest package: Not published on CCDC/Placement Brochure 2026-27 in search (\"Not found\"); check https://ccdc.iitp.ac.in/.",
+     "sources": [
+      "https://ccdc.iitp.ac.in/"
+     ]
+    },
+    {
+     "text": "Earlier report version: secondary sources cite a highest package of INR 150 LPA (2025) and INR 137 LPA (CSE, 2022 batch); treat as unverified until confirmed by CCDC.",
+     "sources": []
+    },
+    {
+     "text": "Recruiters: CCDC reports 300+ recruiters across tech, core engineering, finance and analytics.",
+     "sources": [
+      "https://ccdc.iitp.ac.in/"
+     ]
+    },
+    {
+     "text": "Internships: brochure lists 220+ internships.",
+     "sources": []
+    },
+    {
+     "text": "Startups: startup/incubation counts \"Not found\" in search.",
+     "sources": []
+    }
+   ]
+  },
+  {
+   "title": "Academics and Research",
+   "points": [
+    {
+     "text": "Faculty and student-faculty ratio: exact current faculty count and official ratio \"Not found\"; check https://www.iitp.ac.in.",
+     "sources": [
+      "https://www.iitp.ac.in/"
+     ]
+    },
+    {
+     "text": "NIRF 2025 submission summary lists 2,407 total students, including 742 PhD scholars.",
+     "sources": []
+    },
+    {
+     "text": "Branch change (conflict): the JoSAA institute profile states IIT Patna does not permit change of branch, whereas an older B.Tech Ordinance (2019 onwards) has 3rd-semester merit-based branch-change clauses; verify current Senate policy.",
+     "sources": [
+      "https://academics.iitp.ac.in/images/regulation/B.Tech_Ordinance_2019_onwards.pdf"
+     ]
+    },
+    {
+     "text": "Minors and exchanges: NEP 2020 compliant curriculum updates are listed on the academics portal; detailed minor/exchange rules \"Not found\".",
+     "sources": []
+    },
+    {
+     "text": "Labs and library: campus reviews report air-conditioned classrooms, labs, and a central/digital library.",
+     "sources": []
+    },
+    {
+     "text": "Earlier report version: lab lists and central library metrics \"Not found\" in search.",
+     "sources": []
+    }
+   ]
+  },
+  {
+   "title": "Campus Life",
+   "points": [
+    {
+     "text": "Hostels: boys' and girls' hostels plus married scholar apartments; reviews note a 3-2-2-1 sharing progression for boys.",
+     "sources": []
+    },
+    {
+     "text": "Mess: mess halls serve four meals daily with monthly menus; student feedback is mixed on mess taste and washroom upkeep.",
+     "sources": []
+    },
+    {
+     "text": "Earlier report version: student reviews note mixed views on mess quality and room space.",
+     "sources": []
+    },
+    {
+     "text": "Clubs: technical, cultural and entrepreneurship clubs including NJACK (programming), robotics, PIXXeL (photography), literary, music, dance and E-Cell.",
+     "sources": []
+    },
+    {
+     "text": "Earlier report version: major events include Nebula (freshers), Reverberance (Diwali), Celesta (techno-management) and Anwesha (annual techno-cultural fest).",
+     "sources": []
+    },
+    {
+     "text": "Sports: sports complex (cricket, football, hockey, tennis, volleyball, basketball) and gymkhana (table tennis, badminton, chess, gym).",
+     "sources": []
+    },
+    {
+     "text": "Medical and safety: health care center, fire safety, lifts, geysers and a zero-tolerance anti-ragging policy.",
+     "sources": []
+    },
+    {
+     "text": "Accessibility: detailed wheelchair/accessibility audit \"Not found\".",
+     "sources": []
+    },
+    {
+     "text": "Earlier report version: campus medical center, hostel accessibility and safety specifics \"Not found\" in search; verify on https://www.iitp.ac.in.",
+     "sources": [
+      "https://www.iitp.ac.in/"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Location",
+   "points": [
+    {
+     "text": "Nearest railway station: Bihta railway station (local railhead near campus); Patna Junction is the main rail hub.",
+     "sources": []
+    },
+    {
+     "text": "Earlier report version: Bihta station is about 3.5 km from campus; Patna Junction is about 30 km away.",
+     "sources": []
+    },
+    {
+     "text": "Airport: Lok Nayak Jayaprakash Narayan Airport in Patna is the nearest operating commercial airport.",
+     "sources": []
+    },
+    {
+     "text": "Earlier report version: Bihta airport development is underway.",
+     "sources": []
+    },
+    {
+     "text": "Metro: connectivity details to Bihta \"Not found\" in search.",
+     "sources": []
+    },
+    {
+     "text": "Climate: humid subtropical with hot summers, monsoon rains and cool winters.",
+     "sources": []
+    },
+    {
+     "text": "Earlier report version: monsoon July-October; winters mild to cool.",
+     "sources": []
+    }
+   ]
+  },
+  {
+   "title": "Verdict",
+   "points": [
+    {
+     "text": "Opinion - strengths: strong upward trajectory in NIRF Engineering (rank 19 in 2025), high reported B.Tech placement rates (95.54% in 2025-26 per CCDC) and a large residential campus.",
+     "sources": []
+    },
+    {
+     "text": "Opinion - watch-outs: peri-urban Bihta location, conflicting branch-change and seat-count disclosures, mixed student feedback on mess/maintenance, and missing public highest-offer and branch-wise sheets.",
+     "sources": []
+    },
+    {
+     "text": "Opinion - who it suits: students seeking an IIT degree, computing/AI or core engineering training, and a self-contained residential environment.",
+     "sources": []
+    },
+    {
+     "text": "Opinion - similar institutes: IIT Hyderabad, IIT Jodhpur, IIT Mandi and IIT Ropar (compare by branch and latest disclosures).",
+     "sources": []
+    }
+   ]
+  },
+  {
+   "title": "Data gaps and conflicts",
+   "points": [
+    {
+     "text": "NIRF 2026 official Engineering results were not confirmed directly on nirfindia.org.",
+     "sources": []
+    },
+    {
+     "text": "Branch-change policy conflict: JoSAA profile says no branch change, while the 2019+ B.Tech ordinance describes merit-based branch change.",
+     "sources": [
+      "https://academics.iitp.ac.in/images/regulation/B.Tech_Ordinance_2019_onwards.pdf"
+     ]
+    },
+    {
+     "text": "2023-24 UG median salary conflict: INR 19,00,000 vs INR 22,50,000 across secondary aggregators.",
+     "sources": []
+    },
+    {
+     "text": "Seat matrix conflict: 638 in the IIT Patna portal summary vs conflicting secondary 2026 JoSAA tables.",
+     "sources": []
+    },
+    {
+     "text": "Earlier report version: 817 total seats (secondary 2026 JoSAA summary) vs 507 (another secondary table) vs 603/638 B.Tech capacity in the academic listing.",
+     "sources": []
+    },
+    {
+     "text": "Missing items: current faculty/student-faculty ratio, exact B.Tech mess advance rate, official NBA/NAAC status, highest package, and 2026 branch-wise placement reports.",
+     "sources": []
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "IIT Patna Official Website",
+   "url": "https://www.iitp.ac.in/"
+  },
+  {
+   "title": "NIRF India",
+   "url": "https://www.nirfindia.org/"
+  },
+  {
+   "title": "NIRF 2025 Engineering Rankings",
+   "url": "https://www.nirfindia.org/Rankings/2025/EngineeringRanking.html"
+  },
+  {
+   "title": "JoSAA",
+   "url": "https://josaa.admissions.nic.in/"
+  },
+  {
+   "title": "JoSAA Institute Profile - IIT Patna",
+   "url": "https://josaa.admissions.nic.in/applicant/seatmatrix/InstProfile.aspx?instcd=112"
+  },
+  {
+   "title": "JoSAA 2026 Seat Matrix Info",
+   "url": "https://josaa.admissions.nic.in/applicant/seatmatrix/seatmatrixinfo.aspx"
+  },
+  {
+   "title": "IIT Patna B.Tech Academics & Seat Matrix",
+   "url": "https://academics.iitp.ac.in/index.php?option=com_content&view=article&id=19&Itemid=202"
+  },
+  {
+   "title": "IIT Patna Fee Structure",
+   "url": "https://academics.iitp.ac.in/index.php?option=com_content&view=article&id=68&Itemid=244"
+  },
+  {
+   "title": "IIT Patna B.Tech Ordinances (2019 onwards)",
+   "url": "https://academics.iitp.ac.in/images/regulation/B.Tech_Ordinance_2019_onwards.pdf"
+  },
+  {
+   "title": "IIT Patna Information Brochure for PhD Admissions",
+   "url": "https://academics.iitp.ac.in/files/phdadmissionbrochure.pdf"
+  },
+  {
+   "title": "IIT Patna Hostels",
+   "url": "https://www.iitp.ac.in/hostels"
+  },
+  {
+   "title": "IIT Patna CCDC",
+   "url": "https://ccdc.iitp.ac.in/"
+  },
+  {
+   "title": "NIRFRank IIT Patna Profile (secondary)",
+   "url": "https://www.nirfrank.in/college/indian-institute-of-technology-patna-nirf-ranking"
+  },
+  {
+   "title": "MSM Unify IIT Patna Rankings (secondary)",
+   "url": "https://www.msmunify.com/in/college/iit-patna/ranking"
+  },
+  {
+   "title": "MSM Unify IIT Patna Placements (secondary)",
+   "url": "https://www.msmunify.com/in/college/iit-patna/placements"
+  },
+  {
+   "title": "Shiksha IIT Patna Rankings (secondary)",
+   "url": "https://www.shiksha.com/college/indian-institute-of-technology-patna-32697/ranking"
+  },
+  {
+   "title": "Shiksha IIT Patna Placements (secondary)",
+   "url": "https://www.shiksha.com/college/indian-institute-of-technology-patna-32697/placement"
+  },
+  {
+   "title": "Shiksha IIT Patna Infrastructure (secondary)",
+   "url": "https://www.shiksha.com/college/indian-institute-of-technology-patna-32697/infrastructure"
+  },
+  {
+   "title": "MatrixEdu JEE Advanced 2026 Seat Matrix (secondary)",
+   "url": "https://www.matrixedu.in/blog/jee-advanced-iit-seat-matrix/"
+  },
+  {
+   "title": "Bihta - Wikipedia (secondary)",
+   "url": "https://en.wikipedia.org/wiki/Bihta"
+  },
+  {
+   "title": "CollegeDekho IIT Patna Reviews (secondary)",
+   "url": "https://www.collegedekho.com/colleges/iit-patna-reviews"
+  },
+  {
+   "title": "AdmissionChalo IIT Patna Rankings (secondary)",
+   "url": "https://admissionchalo.com/college/iit-patna/rankings"
+  },
+  {
+   "title": "Collegedunia IIT Patna B.Tech (secondary)",
+   "url": "https://collegedunia.com/university/25409-iit-patna-indian-institute-of-technology-iitp-patna/bachelor-of-technology-btech-full-time"
+  },
+  {
+   "title": "Collegedunia IIT Patna Reviews (secondary)",
+   "url": "https://collegedunia.com/university/25409-iit-patna-indian-institute-of-technology-iitp-patna/reviews/page-17"
+  },
+  {
+   "title": "India Today Best Colleges - IIT Patna (secondary)",
+   "url": "https://bestcolleges.indiatoday.in/universities-details/3/indian-institute-of-technology-patna-iit-patna"
+  },
+  {
+   "title": "MyCollegePath IIT Fee Structure 2026 (secondary)",
+   "url": "https://mycollegepath.in/iit-fee-structure-2026.html"
+  },
+  {
+   "title": "Masai School JoSAA Documents Checklist (secondary)",
+   "url": "https://www.masaischool.com/resources/josaa-documents-required-2027"
+  },
+  {
+   "title": "MyExams JoSAA 2026 Documents Guide (secondary)",
+   "url": "https://myexams.ai/counselling/josaa-2026-documents-required/"
+  }
+ ]
+}
