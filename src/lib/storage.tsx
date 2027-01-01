@@ -9,6 +9,8 @@ import type { StreamId } from './streams';
 export interface Saved {
   name: string;          // local profile name
   stream: StreamId | '';
+  counselling: string;   // id from COUNSELLINGS for the chosen stream
+  signedOut: boolean;    // data is kept, but the app waits at the welcome screen
   quiz: { mode: Mode; index: number; answers: Answers };
   branches: string[];   // shortlisted branchIds
   programmes: string[]; // shortlisted programmeIds
@@ -21,7 +23,7 @@ export interface Saved {
 
 const KEY = 'falchion.v1';
 const OLD_KEY = 'qunivo.mvp.v1'; // data saved before the rename is carried over
-const EMPTY: Saved = { name: '', stream: '', quiz: { mode: 'quick', index: 0, answers: {} }, branches: [], programmes: [], profile: EMPTY_PROFILE, choices: [], ranking: DEFAULT_ORDER, onboarded: false, instituteType: '' };
+const EMPTY: Saved = { name: '', stream: '', counselling: '', signedOut: false, quiz: { mode: 'quick', index: 0, answers: {} }, branches: [], programmes: [], profile: EMPTY_PROFILE, choices: [], ranking: DEFAULT_ORDER, onboarded: false, instituteType: '' };
 
 function read(): Saved {
   try {
@@ -45,9 +47,12 @@ function useSavedState() {
 
   return {
     saved,
-    createProfile: (name: string, stream: StreamId) => setSaved((s) => ({ ...s, name, stream })),
+    createProfile: (name: string, stream: StreamId, counselling: string) =>
+      setSaved((s) => ({ ...s, name, stream, counselling, signedOut: false })),
+    signIn: () => setSaved((s) => ({ ...s, signedOut: false })),
+    signOut: () => setSaved((s) => ({ ...s, signedOut: true })),
     setName: (name: string) => setSaved((s) => ({ ...s, name })),
-    setStream: (stream: StreamId) => setSaved((s) => ({ ...s, stream })),
+    setCounselling: (stream: StreamId, counselling: string) => setSaved((s) => ({ ...s, stream, counselling })),
     setQuiz: (quiz: Partial<Saved['quiz']>) => setSaved((s) => ({ ...s, quiz: { ...s.quiz, ...quiz } })),
     setProfile: (profile: Profile) => setSaved((s) => ({ ...s, profile })),
     setChoices: (choices: Choice[]) => setSaved((s) => ({ ...s, choices })),

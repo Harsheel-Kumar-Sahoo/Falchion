@@ -7,6 +7,7 @@ import { ThemeToggle } from './components/ui';
 import { BranchDataProvider, useBranchData } from './lib/branchData';
 import { questions } from './lib/catalog';
 import { hasFinishedQuiz } from './lib/scoring';
+import { isLive } from './lib/streams';
 import { SavedProvider, useSaved } from './lib/storage';
 import About from './pages/About';
 import BranchPage from './pages/BranchPage';
@@ -43,8 +44,13 @@ function CompareMoved() {
   return <Navigate to={`/explore?${next}`} replace />;
 }
 
+/** Pages that work for streams that are not live yet. */
+const OPEN_PATHS = ['/', '/counselling', '/settings', '/profile', '/about'];
+
 /** A sidebar on wide screens, a bottom bar on phones. */
 function Sidebar() {
+  const { saved } = useSaved();
+  const nav = isLive(saved.stream) ? NAV : NAV.filter(({ to }) => OPEN_PATHS.includes(to));
   return (
     <aside className="fixed inset-x-0 bottom-0 z-40 border-t-2 border-navy bg-surface md:sticky md:top-0 md:h-screen md:w-56 md:shrink-0 md:border-r-2 md:border-t-0 md:p-4">
       <Link to="/" className="mb-6 hidden font-serif text-3xl font-extrabold no-underline md:block">
@@ -52,7 +58,7 @@ function Sidebar() {
       </Link>
       <nav aria-label="Main">
         <ul className="grid grid-cols-6 md:block md:space-y-2">
-          {NAV.map(({ to, label, icon: Icon }) => (
+          {nav.map(({ to, label, icon: Icon }) => (
             <li key={to}>
               <NavLink
                 to={to}
@@ -74,13 +80,14 @@ function Layout() {
   const { problems } = useBranchData();
   const { saved } = useSaved();
   // A first-time visitor begins with their details, then the quiz, then priorities
+  const locked = !isLive(saved.stream) && !OPEN_PATHS.includes(pathname);
   const firstVisit =
-    !saved.onboarded && !hasFinishedQuiz(questions, saved.quiz.answers) && !['/start', '/quiz', '/priorities', '/about', '/settings', '/profile'].includes(pathname);
+    isLive(saved.stream) &&    !saved.onboarded && !hasFinishedQuiz(questions, saved.quiz.answers) && !['/start', '/quiz', '/priorities', '/about', '/settings', '/profile'].includes(pathname);
   useEffect(() => {
     window.scrollTo(0, 0);
   }, [pathname]);
 
-  if (!saved.name || !saved.stream) return <Welcome />;
+  if (!saved.name || !saved.stream || !saved.counselling || saved.signedOut) return <Welcome />;
 
   return (
     <div className="md:flex">
@@ -108,6 +115,9 @@ function Layout() {
           </p>
         ))}
         {firstVisit && <Navigate to="/start" replace />}
+        {locked ? (
+          <p className="card">This page is coming soon for your stream.</p>
+        ) : (
         <Routes>
           <Route path="/start" element={<Start />} />
           <Route path="/priorities" element={<Priorities />} />
@@ -128,6 +138,7 @@ function Layout() {
           <Route path="/about" element={<About />} />
           <Route path="*" element={<Home />} />
         </Routes>
+        )}
       </main>
 
       <Footer />

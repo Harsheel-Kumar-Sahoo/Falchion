@@ -4,6 +4,7 @@ import OptionCard from '../components/OptionCard';
 import RankFields from '../components/RankFields';
 import RoundPicker, { type Round } from '../components/RoundPicker';
 import { FINAL_ROUND } from '../config/prediction';
+import { findCounselling } from '../data/counselling';
 import extraBranches from '../data/programme_branches_extra.json';
 import infoData from '../data/institute_info.json';
 import stateData from '../data/institute_states.json';
@@ -191,8 +192,13 @@ export default function Predict() {
             <p>{result.unknownState} institutes have home-state seats that are not shown, because their home state is not filled in.</p>
           )}
           {shown?.length === 0 && <p>No options found within these ranks. Try unticking the quiz-branch filter.</p>}
-          {listFor('JoSAA')}
-          {listFor('CSAB')}
+          {saved.counselling !== 'josaa' && saved.counselling !== 'csab' && (
+            <p className="card">
+              Cutoffs for {findCounselling(saved.stream, saved.counselling)?.name} are not added yet. These are JoSAA and CSAB options.
+            </p>
+          )}
+          {saved.counselling !== 'csab' && listFor('JoSAA')}
+          {saved.counselling !== 'josaa' && listFor('CSAB')}
         </>
       )}
     </section>

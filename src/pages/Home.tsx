@@ -3,8 +3,9 @@ import { ArrowRight, Bookmark, Compass, Landmark, ListOrdered, School, Zap } fro
 import { Link } from 'react-router';
 import { questions } from '../lib/catalog';
 import { hasFinishedQuiz, questionsFor } from '../lib/scoring';
+import { findCounselling } from '../data/counselling';
 import { useSaved } from '../lib/storage';
-import { STREAMS } from '../lib/streams';
+import { isLive, STREAMS, streamName } from '../lib/streams';
 
 function Fields() {
   return (
@@ -30,6 +31,20 @@ function Fields() {
 export default function Home() {
   const { saved } = useSaved();
 
+  const mine = findCounselling(saved.stream, saved.counselling);
+
+  if (!isLive(saved.stream)) {
+    return (
+      <section className="space-y-4">
+        <h1 className="break-words">Welcome, {saved.name}.</h1>
+        <p>{streamName(saved.stream)} is still being built. Counselling links are ready.</p>
+        <Link to="/counselling" className="btn btn-primary">
+          {mine?.name} counselling <ArrowRight size={18} aria-hidden />
+        </Link>
+      </section>
+    );
+  }
+
   if (!hasFinishedQuiz(questions, saved.quiz.answers)) {
     return (
       <section className="space-y-6">
@@ -54,7 +69,7 @@ export default function Home() {
     { to: '/preferences', icon: ListOrdered, colour: 'bg-lilac', title: 'My list', text: count(saved.choices.length) },
     { to: '/shortlist', icon: Bookmark, colour: 'bg-sky', title: 'Shortlist', text: count(saved.branches.length + saved.programmes.length) },
     { to: '/explore', icon: Compass, colour: 'bg-coral', title: 'Explore', text: 'Browse and compare branches and colleges.' },
-    { to: '/counselling', icon: Landmark, colour: 'bg-lime', title: 'Counselling', text: 'JoSAA, CSAB, state counsellings and a mock round.' },
+    { to: '/counselling', icon: Landmark, colour: 'bg-lime', title: 'Counselling', text: `Yours: ${mine?.name}.` },
   ];
 
   return (

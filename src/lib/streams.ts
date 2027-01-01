@@ -11,4 +11,6 @@ export const STREAMS = [
   { id: 'management', name: 'Management', exams: 'CAT · XAT · CMAT', icon: Briefcase, colour: 'bg-beige text-navy!', live: false },
 ] as const;
 
+export const isLive = (id: string) => STREAMS.some((s) => s.id === id && s.live);
+
 export const streamName = (id: string) => STREAMS.find((s) => s.id === id)?.name ?? 'Not selected';

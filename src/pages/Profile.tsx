@@ -1,12 +1,15 @@
-import { Settings as SettingsIcon } from 'lucide-react';
-import { Link } from 'react-router';
+import { LogOut, Settings as SettingsIcon } from 'lucide-react';
+import { Link, useNavigate } from 'react-router';
+import { findCounselling } from '../data/counselling';
 import { useSaved } from '../lib/storage';
 import { streamName } from '../lib/streams';
 
 export default function Profile() {
-  const { saved } = useSaved();
+  const { saved, signOut } = useSaved();
+  const navigate = useNavigate();
   const stats = [
     ['Stream', streamName(saved.stream)],
+    ['Counselling', findCounselling(saved.stream, saved.counselling)?.name ?? 'Not selected'],
     ['Home state', saved.profile.homeState || 'Not added'],
     ['Preference list', `${saved.choices.length} saved`],
     ['Shortlist', `${saved.branches.length + saved.programmes.length} saved`],
@@ -32,9 +35,21 @@ export default function Profile() {
           </div>
         ))}
       </dl>
-      <Link to="/settings" className="btn btn-secondary">
-        <SettingsIcon size={18} aria-hidden /> Edit in Settings
-      </Link>
+      <div className="flex flex-wrap gap-3">
+        <Link to="/settings" className="btn btn-secondary">
+          <SettingsIcon size={18} aria-hidden /> Edit in Settings
+        </Link>
+        <button
+          type="button"
+          className="btn btn-secondary text-error"
+          onClick={() => {
+            navigate('/');
+            signOut();
+          }}
+        >
+          <LogOut size={18} aria-hidden /> Sign out
+        </button>
+      </div>
     </section>
   );
 }

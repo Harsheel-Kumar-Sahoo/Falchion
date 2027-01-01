@@ -1,31 +1,30 @@
 import { ChevronRight, ExternalLink } from 'lucide-react';
 import { Link } from 'react-router';
-import { COUNSELLINGS } from '../data/counselling';
+import { COUNSELLINGS, findCounselling } from '../data/counselling';
 import { useSaved } from '../lib/storage';
 
 export default function Counselling() {
   const { saved } = useSaved();
 
-  if (saved.stream !== 'engineering') {
-    return (
-      <section className="space-y-4">
-        <h1>Counselling support</h1>
-        <p className="card">Counselling help for your stream is coming soon. Engineering is ready now.</p>
-      </section>
-    );
-  }
+  if (!saved.stream) return null;
+  const mine = findCounselling(saved.stream, saved.counselling);
+  // The chosen counselling comes first
+  const list = [...COUNSELLINGS[saved.stream]].sort((x, y) => Number(y === mine) - Number(x === mine));
 
   return (
     <section className="max-w-3xl space-y-6">
       <h1>Counselling support</h1>
-      <p>Pick your counselling. JoSAA has a schedule page and a mock round; the others link to their official sites for now.</p>
+      <p>
+        Your counselling is <strong>{mine?.name}</strong>. <Link to="/settings">Change it in Settings</Link>.
+      </p>
       <ul className="grid gap-4 sm:grid-cols-2">
-        {COUNSELLINGS.map((c) => {
+        {list.map((c) => {
           const full = c.id === 'josaa';
           const body = (
             <>
               <span className="flex flex-wrap gap-2">
                 <span className="tag">{c.where}</span>
+                {c === mine && <span className="chip bg-lilac">Yours</span>}
                 {full && <span className="chip bg-lime">Mock round</span>}
               </span>
               <strong className="flex items-center gap-1 font-serif text-2xl font-extrabold leading-tight">

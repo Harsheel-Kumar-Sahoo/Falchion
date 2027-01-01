@@ -1,12 +1,14 @@
 import { useState } from 'react';
 import { useNavigate } from 'react-router';
+import CounsellingPicker from '../components/CounsellingPicker';
 import StreamPicker from '../components/StreamPicker';
 import { useSaved } from '../lib/storage';
 
 export default function Settings() {
-  const { saved, setName, setStream, clear } = useSaved();
+  const { saved, setName, setCounselling, clear } = useSaved();
   const navigate = useNavigate();
   const [draft, setDraft] = useState(saved.name);
+  const [stream, setStream] = useState(saved.stream);
   const changed = draft.trim() !== '' && draft.trim() !== saved.name;
 
   return (
@@ -35,8 +37,14 @@ export default function Settings() {
 
       <div className="rule space-y-3 pt-6">
         <h2>Stream</h2>
-        <p>Changes are saved straight away. More streams will unlock here.</p>
-        <StreamPicker value={saved.stream} onChange={setStream} />
+        <StreamPicker value={stream} onChange={setStream} />
+        <h2 className="pt-3">Counselling</h2>
+        <p role="status">
+          {stream === saved.stream ? 'Changes are saved straight away.' : 'Pick a counselling to save your new stream.'}
+        </p>
+        {stream && (
+          <CounsellingPicker stream={stream} value={stream === saved.stream ? saved.counselling : ''} onChange={(id) => setCounselling(stream, id)} />
+        )}
       </div>
 
       <div className="rule space-y-3 pt-6">
