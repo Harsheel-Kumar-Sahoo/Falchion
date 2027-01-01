@@ -1,0 +1,553 @@
+{
+ "slug": "indian-institute-of-technology-jodhpur",
+ "updated": "2027-01-01",
+ "summary": "Indian Institute of Technology Jodhpur is a central government Institute of National Importance in Jodhpur, Rajasthan, established in 2008 as part of the second wave of IITs. Its permanent 852-acre residential campus is on NH 65, Nagaur Road, Karwar. It ranked 27th in NIRF 2025 Engineering with a score of 61.31.",
+ "image": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/IIT_Jodhpur.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+  "page": "https://commons.wikimedia.org/wiki/File:IIT_Jodhpur.jpg",
+  "alt": "Entrance of IIT Jodhpur with the institute name in Hindi and English, May 2025",
+  "author": "Vsoni98",
+  "license": "CC0"
+ },
+ "sections": [
+  {
+   "title": "Summary",
+   "points": [
+    {
+     "text": "Type: Central government institute; Institute of National Importance (IIT).",
+     "sources": []
+    },
+    {
+     "text": "City: Jodhpur.",
+     "sources": []
+    },
+    {
+     "text": "State: Rajasthan.",
+     "sources": []
+    },
+    {
+     "text": "Founding year: 2008.",
+     "sources": []
+    },
+    {
+     "text": "Campus size: 852 acres (permanent residential campus at NH 65, Nagaur Road, Karwar, Jodhpur 342037).",
+     "sources": []
+    },
+    {
+     "text": "Earlier report version: campus size was given as Not found (check iitj.ac.in campus overview and institute repository documents).",
+     "sources": []
+    },
+    {
+     "text": "Official website: https://iitj.ac.in",
+     "sources": [
+      "https://iitj.ac.in"
+     ]
+    },
+    {
+     "text": "NIRF Engineering rank: 27, score 61.31 (NIRF 2025; 2026 Engineering rank/score not confirmed in retrieved official tables).",
+     "sources": [
+      "https://www.nirfindia.org/Rankings/2025/EngineeringRanking.html"
+     ]
+    },
+    {
+     "text": "Tuition: Rs 1,00,000 per semester for B.Tech/B.S. students with family income above Rs 5 lakh; Rs 33,333 per semester for Rs 1 lakh to Rs 5 lakh; SC, ST and PwD students exempted from tuition fees (AY 2025-26 fee structure).",
+     "sources": [
+      "https://iitj.ac.in/PageImages/Gallery/07-2025/Fee-structure-for-AY-202526except-executive-programmes638871419004336219.pdf"
+     ]
+    },
+    {
+     "text": "Median salary: Rs 12,00,000 (Rs 12 LPA) for 4-year UG graduates (2023-24 batch, NIRF filing).",
+     "sources": []
+    }
+   ]
+  },
+  {
+   "title": "Overview",
+   "points": [
+    {
+     "text": "History: established in 2008 as part of the second wave of IITs created by the Government of India.",
+     "sources": []
+    },
+    {
+     "text": "Campus: shifted to its permanent 852-acre residential campus on NH 65, Nagaur Road, Karwar, starting around May-June 2017.",
+     "sources": []
+    },
+    {
+     "text": "Setting: about 20 km north-northeast of central Jodhpur.",
+     "sources": []
+    },
+    {
+     "text": "Development: Phase 2 expansion and Net Zero energy/water/waste goals.",
+     "sources": []
+    },
+    {
+     "text": "The masterplan received the 2017 GRIHA Exemplary Performance Award under Passive Architecture Design.",
+     "sources": []
+    },
+    {
+     "text": "The campus hosts native flora and fauna including Khejri trees, blackbucks, chinkaras and nilgai.",
+     "sources": []
+    },
+    {
+     "text": "Earlier report version: offers undergraduate, postgraduate, doctoral and executive programmes across engineering, sciences, humanities and management.",
+     "sources": []
+    }
+   ]
+  },
+  {
+   "title": "Rankings",
+   "points": [
+    {
+     "text": "NIRF Engineering 2026: not confirmed in retrieved official NIRF tables (check nirfindia.org and the IIT Jodhpur NIRF repository).",
+     "sources": [
+      "https://iitj.ac.in/institute-repository/en/nirf"
+     ]
+    },
+    {
+     "text": "Earlier report version: a 2026 Engineering NIRF PDF is listed in the IIT Jodhpur repository; official published rank/score not confirmed.",
+     "sources": [
+      "https://iitj.ac.in/institute-repository/en/nirf"
+     ]
+    },
+    {
+     "text": "NIRF Engineering 2025: rank 27, score 61.31.",
+     "sources": [
+      "https://www.nirfindia.org/Rankings/2025/EngineeringRanking.html"
+     ]
+    },
+    {
+     "text": "NIRF Engineering 2024: rank 28, score 60.61.",
+     "sources": []
+    },
+    {
+     "text": "NIRF Engineering 2023: rank 30, score 58.03.",
+     "sources": []
+    },
+    {
+     "text": "NIRF Engineering 2022: rank 30, score 56.70.",
+     "sources": []
+    },
+    {
+     "text": "NIRF Overall 2025 (secondary): rank 66, score 53.17.",
+     "sources": []
+    },
+    {
+     "text": "NIRF Management 2025 (secondary): rank 98, score 45.02.",
+     "sources": []
+    },
+    {
+     "text": "QS Asian University Rankings 2026 (secondary): =666 (Southern Asia: =200).",
+     "sources": []
+    },
+    {
+     "text": "U.S. News Best Global Universities 2026-2027 (secondary): 1579 (tie); Asia: 620 (tie); India: 53.",
+     "sources": []
+    },
+    {
+     "text": "Accreditations: as an Institute of National Importance under central legislation, IIT Jodhpur is not graded by NAAC.",
+     "sources": []
+    },
+    {
+     "text": "Programmatic accreditation status: not confirmed in retrieved snippets (check iitj.ac.in).",
+     "sources": []
+    }
+   ]
+  },
+  {
+   "title": "Programmes",
+   "points": [
+    {
+     "text": "Degree families in regulations and fee circulars: B.Tech, B.S., B.Sc.-B.Ed., B.Tech.-M.Tech. dual degree, B.Tech.-MBA dual degree, M.Tech., M.Sc., M.Sc.-M.Tech. dual degree, M.Des., MBA, MS by Research and Ph.D.",
+     "sources": []
+    },
+    {
+     "text": "Curriculum: 4-year B.Tech pathways, Double B.Tech options (such as Engineering Science), department area specialisations and minors (including entrepreneurship).",
+     "sources": []
+    },
+    {
+     "text": "Earlier report version: Computer Science and Engineering: 4-year B.Tech, 72 seats (secondary 2026-27 JoSAA/institute listing).",
+     "sources": []
+    },
+    {
+     "text": "Earlier report version: Artificial Intelligence and Data Science: 4-year B.Tech, 72 seats (secondary 2026-27 JoSAA/institute listing).",
+     "sources": []
+    },
+    {
+     "text": "Earlier report version: Mechanical Engineering: 4-year B.Tech, 72 seats (secondary 2026-27 JoSAA/institute listing).",
+     "sources": []
+    },
+    {
+     "text": "Earlier report version: Electrical Engineering: 4-year B.Tech, 48 seats (secondary 2026-27 JoSAA/institute listing).",
+     "sources": []
+    },
+    {
+     "text": "Earlier report version: Electronics Engineering: 4-year B.Tech, 48 seats (secondary 2026-27 JoSAA/institute listing).",
+     "sources": []
+    },
+    {
+     "text": "Earlier report version: Civil and Infrastructure Engineering: 4-year B.Tech, 48 seats (secondary 2026-27 JoSAA/institute listing).",
+     "sources": []
+    },
+    {
+     "text": "Earlier report version: Aerospace Engineering: 4-year B.Tech, 40 seats (secondary 2026-27 JoSAA/institute listing).",
+     "sources": []
+    },
+    {
+     "text": "Earlier report version: Chemical Engineering: 4-year B.Tech, 40 seats (secondary 2026-27 JoSAA/institute listing).",
+     "sources": []
+    },
+    {
+     "text": "Earlier report version: Bio Engineering: 4-year B.Tech, 40 seats (secondary 2026-27 JoSAA/institute listing).",
+     "sources": []
+    },
+    {
+     "text": "Earlier report version: Materials Engineering: 4-year B.Tech, 40 seats (secondary 2026-27 JoSAA/institute listing).",
+     "sources": []
+    },
+    {
+     "text": "Earlier report version: B.S. programmes (such as Physics and Chemistry) and dual-degree options exist at the institute.",
+     "sources": []
+    },
+    {
+     "text": "Exact 2026 JoSAA seat matrices for every B.Tech, B.S., B.Arch and dual-degree programme: not fully verified (check josaa.admissions.nic.in and iitj.ac.in).",
+     "sources": []
+    },
+    {
+     "text": "Medical restrictions: formal restrictions not fully verified in retrieved official JoSAA tables (check josaa.admissions.nic.in and iitj.ac.in).",
+     "sources": []
+    }
+   ]
+  },
+  {
+   "title": "Admissions",
+   "points": [
+    {
+     "text": "Exam: JEE (Advanced) for undergraduate IIT admission via JoSAA.",
+     "sources": []
+    },
+    {
+     "text": "Counselling: JoSAA (CSAB applies to NIT+ system seats; verify any special/spot rules on josaa.admissions.nic.in and csab.nic.in).",
+     "sources": []
+    },
+    {
+     "text": "Quotas and reservation: Government of India reservation policy applies per UG regulations.",
+     "sources": []
+    },
+    {
+     "text": "Earlier report version: institute fee-remission income slabs apply alongside reservation norms.",
+     "sources": []
+    },
+    {
+     "text": "Registration as a hosteller is mandatory for regular students (except part-time/online/external).",
+     "sources": []
+    },
+    {
+     "text": "Documents and reporting: Not found in full in retrieved snippets (check josaa.admissions.nic.in and iitj.ac.in).",
+     "sources": []
+    }
+   ]
+  },
+  {
+   "title": "Fees",
+   "points": [
+    {
+     "text": "Basis: IIT Jodhpur AY 2025-26 fee structure (except executive programmes).",
+     "sources": [
+      "https://iitj.ac.in/PageImages/Gallery/07-2025/Fee-structure-for-AY-202526except-executive-programmes638871419004336219.pdf"
+     ]
+    },
+    {
+     "text": "One-time charges (new students): Admission Fee Rs 3,800; Convocation Fee Rs 3,000 (subtotal Rs 6,800).",
+     "sources": [
+      "https://iitj.ac.in/PageImages/Gallery/07-2025/Fee-structure-for-AY-202526except-executive-programmes638871419004336219.pdf"
+     ]
+    },
+    {
+     "text": "Refundable deposits (one-time): Rs 8,000.",
+     "sources": [
+      "https://iitj.ac.in/PageImages/Gallery/07-2025/Fee-structure-for-AY-202526except-executive-programmes638871419004336219.pdf"
+     ]
+    },
+    {
+     "text": "Earlier report version: a secondary 2026-27 summary lists one-time components totalling Rs 48,050 for applicable programmes (verify refundable caution deposits separately on iitj.ac.in).",
+     "sources": []
+    },
+    {
+     "text": "Semester tuition (B.Tech/B.S.): Rs 1,00,000 (family income above Rs 5 lakh); Rs 33,333 (Rs 1 lakh to Rs 5 lakh); exempted for SC, ST and PwD students.",
+     "sources": [
+      "https://iitj.ac.in/PageImages/Gallery/07-2025/Fee-structure-for-AY-202526except-executive-programmes638871419004336219.pdf"
+     ]
+    },
+    {
+     "text": "Earlier report version: a secondary 2026-27 summary also lists tuition remission for family income below Rs 1 lakh.",
+     "sources": []
+    },
+    {
+     "text": "B.Tech.-MBA dual degree tuition: Rs 2,25,000 per semester (AY 2025-26 circular).",
+     "sources": [
+      "https://iitj.ac.in/PageImages/Gallery/07-2025/Fee-structure-for-AY-202526except-executive-programmes638871419004336219.pdf"
+     ]
+    },
+    {
+     "text": "B.Tech.-MBA dual degree tuition: Rs 2,00,000 per semester (AY 2024-25 circular).",
+     "sources": [
+      "https://iitj.ac.in/PageImages/Gallery/03-2025/fee-structure-202425-638780609512096806.pdf"
+     ]
+    },
+    {
+     "text": "Hostel and mess: exact semester line items were not fully extracted (check the full AY 2025-26 PDF and Annexure-I on iitj.ac.in).",
+     "sources": []
+    },
+    {
+     "text": "Waivers, scholarships and loans: income-based remissions, SC/ST/PwD tuition exemptions, government/institute scholarships and bank loans apply (verify current terms on iitj.ac.in).",
+     "sources": []
+    },
+    {
+     "text": "Estimate (tuition only, 4-year B.Tech/B.S., family income above Rs 5 lakh): 8 semesters x Rs 1,00,000 = Rs 8,00,000.",
+     "sources": []
+    },
+    {
+     "text": "The estimate excludes the one-time Rs 6,800, refundable Rs 8,000, non-tuition semester charges, hostel and mess.",
+     "sources": []
+    }
+   ]
+  },
+  {
+   "title": "Placements",
+   "points": [
+    {
+     "text": "NIRF UG 4-year 2023-24: median Rs 12,00,000; 322 placed of 418 graduates (77.0%); 94 in higher studies (22.5%).",
+     "sources": []
+    },
+    {
+     "text": "NIRF UG 4-year 2022-23: median Rs 16,00,000; 256 placed of 312 graduates (82.1%).",
+     "sources": []
+    },
+    {
+     "text": "NIRF UG 4-year 2021-22: median Rs 15,00,000; 164 placed of 207 graduates (79.2%).",
+     "sources": []
+    },
+    {
+     "text": "CSE 2025 B.Tech (secondary portals, mixed definitions): average Rs 21.26 LPA.",
+     "sources": []
+    },
+    {
+     "text": "AI & Data Science 2025 B.Tech (secondary portals, mixed definitions): average Rs 18.22 LPA.",
+     "sources": []
+    },
+    {
+     "text": "EE 2025 B.Tech (secondary portals, mixed definitions): average Rs 15.98 LPA.",
+     "sources": []
+    },
+    {
+     "text": "ME 2025 B.Tech (secondary portals, mixed definitions): average Rs 14.76 LPA.",
+     "sources": []
+    },
+    {
+     "text": "Civil 2025 B.Tech (secondary portals, mixed definitions): average Rs 11.34 LPA.",
+     "sources": []
+    },
+    {
+     "text": "Highest offers (secondary, 2025 B.Tech): e.g., CSE Rs 56.00 LPA; Engineering Science Rs 110.00 LPA.",
+     "sources": []
+    },
+    {
+     "text": "Another tracker notes no institute-verified highest package.",
+     "sources": []
+    },
+    {
+     "text": "Recruiters, internships, higher studies and startups: partial secondary reporting only (verify official placement reports and incubation cells on iitj.ac.in).",
+     "sources": []
+    },
+    {
+     "text": "Earlier report version: recruiters, PPOs, international offers, summer internships and startup incubation details are partially reported in secondary summaries.",
+     "sources": []
+    }
+   ]
+  },
+  {
+   "title": "Academics and Research",
+   "points": [
+    {
+     "text": "Academic year: Semester I (late July to late November), Semester II (late December to late April) and Summer Term (mid-May to mid-July).",
+     "sources": []
+    },
+    {
+     "text": "Branch change (UG students admitted in AY 2025-26): requires completing prescribed credits with no backlog and no disciplinary action, subject to seat-cap floor rules.",
+     "sources": [
+      "https://iitj.ac.in/bachelor-of-technology/en/registration-academic-session"
+     ]
+    },
+    {
+     "text": "Faculty headcount, student-faculty ratio, minor/exchange lists, lab inventories and library counts: not fully confirmed in retrieved snippets (check iitj.ac.in).",
+     "sources": []
+    }
+   ]
+  },
+  {
+   "title": "Campus Life",
+   "points": [
+    {
+     "text": "Hostels: residential campus with mandatory hosteller registration for regular UG/PG students.",
+     "sources": []
+    },
+    {
+     "text": "Mess and retail: dining/food court, laundry services, Community Center (groceries, dairy, salon, stationery) and SBI branch at Jaisalmer Club.",
+     "sources": []
+    },
+    {
+     "text": "Schools and family support: Kendriya Vidyalaya on campus (opened October 6, 2017) plus employee day-care.",
+     "sources": []
+    },
+    {
+     "text": "Medical: on-campus Primary Health Center with ambulance.",
+     "sources": []
+    },
+    {
+     "text": "Referral/priority tie-ups include AIIMS Jodhpur, S. N. Medical College, Goyal Hospital, Medi Pulse, Vasan Eye Care and Vasundhara Hospital.",
+     "sources": []
+    },
+    {
+     "text": "Clubs, fests, sports, safety and accessibility: detailed schedules and audits not fully confirmed (check iitj.ac.in).",
+     "sources": []
+    }
+   ]
+  },
+  {
+   "title": "Location",
+   "points": [
+    {
+     "text": "Nearest railway station: Jodhpur Junction (verify exact distance and transit time).",
+     "sources": []
+    },
+    {
+     "text": "Nearest airport: Jodhpur Airport (verify exact distance and flight schedules).",
+     "sources": []
+    },
+    {
+     "text": "Metro: no metro rail system is confirmed for Jodhpur.",
+     "sources": []
+    },
+    {
+     "text": "Climate: arid/semi-arid desert climate of western Rajasthan (hot summers, mild winters).",
+     "sources": []
+    }
+   ]
+  },
+  {
+   "title": "Verdict",
+   "points": [
+    {
+     "text": "Opinion: IIT Jodhpur combines a large sustainable campus, steady NIRF Engineering standing (27th in 2025) and flexible interdisciplinary degree tracks.",
+     "sources": []
+    },
+    {
+     "text": "Opinion - strengths: rising NIRF Engineering score trend from 2022 to 2025; expanding UG cohort and higher-studies participation in NIRF filings.",
+     "sources": []
+    },
+    {
+     "text": "Opinion - watch-outs: NIRF UG median salary declined from Rs 16 LPA (2022-23) to Rs 12 LPA (2023-24); secondary highest-package and branch-wise claims conflict.",
+     "sources": []
+    },
+    {
+     "text": "Opinion - who it suits: candidates looking for a second-generation IIT with computing, AI/interdisciplinary engineering or research options.",
+     "sources": []
+    },
+    {
+     "text": "Opinion - similar institutes: IIT Mandi, IIT Ropar, IIT Gandhinagar and IIT Patna.",
+     "sources": []
+    }
+   ]
+  },
+  {
+   "title": "Data gaps and conflicts",
+   "points": [
+    {
+     "text": "NIRF 2026 Engineering official rank/score was not confirmed in retrieved official tables (2025 used as latest confirmed ranking).",
+     "sources": []
+    },
+    {
+     "text": "The complete 2026 JoSAA seat matrix, medical eligibility restrictions, exact hostel/mess tariffs, faculty/student-faculty ratio and accessibility metrics remain incomplete.",
+     "sources": []
+    },
+    {
+     "text": "Earlier report version: one-time vs refundable deposits and branch-change rules were not fully verified.",
+     "sources": []
+    },
+    {
+     "text": "B.Tech.-MBA dual degree semester fee differs: Rs 2,00,000 (AY 2024-25) vs Rs 2,25,000 (AY 2025-26).",
+     "sources": [
+      "https://iitj.ac.in/PageImages/Gallery/03-2025/fee-structure-202425-638780609512096806.pdf",
+      "https://iitj.ac.in/PageImages/Gallery/07-2025/Fee-structure-for-AY-202526except-executive-programmes638871419004336219.pdf"
+     ]
+    },
+    {
+     "text": "Secondary placement trackers conflict on verified highest packages and branch-wise metrics.",
+     "sources": []
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "IIT Jodhpur Surroundings & FAQ",
+   "url": "https://www.iitj.ac.in/main/en/it-jodhpur-surroundings"
+  },
+  {
+   "title": "IIT Jodhpur Brochure PDF",
+   "url": "https://iitj.ac.in/PageImages/Gallery/03-2025/Brochure-1-638785941111940671.pdf"
+  },
+  {
+   "title": "NIRF 2025 Engineering Ranking",
+   "url": "https://www.nirfindia.org/Rankings/2025/EngineeringRanking.html"
+  },
+  {
+   "title": "IIT Jodhpur Fee Structure AY 2025-26 PDF",
+   "url": "https://iitj.ac.in/PageImages/Gallery/07-2025/Fee-structure-for-AY-202526except-executive-programmes638871419004336219.pdf"
+  },
+  {
+   "title": "IIT Jodhpur Fee Structure AY 2024-25 PDF",
+   "url": "https://iitj.ac.in/PageImages/Gallery/03-2025/fee-structure-202425-638780609512096806.pdf"
+  },
+  {
+   "title": "IIT Jodhpur B.Tech Overview",
+   "url": "https://www.iitj.ac.in/main/en/ac"
+  },
+  {
+   "title": "IIT Jodhpur Registration & Branch Change",
+   "url": "https://iitj.ac.in/bachelor-of-technology/en/registration-academic-session"
+  },
+  {
+   "title": "IIT Jodhpur Academic Regulations",
+   "url": "https://iitj.ac.in/office-of-academics/en/academic-regulations"
+  },
+  {
+   "title": "IIT Jodhpur NIRF Repository",
+   "url": "https://iitj.ac.in/institute-repository/en/nirf"
+  },
+  {
+   "title": "IIT Jodhpur Placement Data PDF (secondary/institute host)",
+   "url": "https://www.iitj.ac.in/PageImages/Gallery/10-2025/2025PassingOutBTechMTechData638975041134883981.pdf"
+  },
+  {
+   "title": "MSM Unify IIT Jodhpur Ranking (secondary)",
+   "url": "https://www.msmunify.com/in/college/iit-jodhpur/ranking"
+  },
+  {
+   "title": "Careers360 IIT Jodhpur Placements (secondary)",
+   "url": "https://www.careers360.com/university/indian-institute-of-technology-jodhpur/placement"
+  },
+  {
+   "title": "RankToCollege IIT Jodhpur Placements (secondary)",
+   "url": "https://www.ranktocollege.com/placements/iit-jodhpur"
+  },
+  {
+   "title": "TalentGro IIT Jodhpur Profile (secondary)",
+   "url": "https://talentg.io/college-finder/indian-institute-of-technology-jodhpur"
+  },
+  {
+   "title": "IIT Jodhpur Fee Structure & Student Intake",
+   "url": "https://iitj.ac.in/schools/en/fee-structure-student-intake"
+  }
+ ]
+}
