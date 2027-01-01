@@ -77,7 +77,7 @@ export default function InstitutePage() {
         <p className="text-sm text-muted">
           Showing {seats.filter((s, i) => seats.indexOf(s) === i).join(', ')} seats.
           <Link to="/profile"> Change in your profile</Link>.
-          Past cutoffs do not guarantee admission.
+          Each rank is from the latest round we have. Past cutoffs do not guarantee admission.
         </p>
 
         {courses.map(({ programme, rows }) => (

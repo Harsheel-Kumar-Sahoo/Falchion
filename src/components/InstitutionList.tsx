@@ -129,7 +129,7 @@ export default function InstitutionList() {
       {found.length > limit && (
         <button type="button" className="btn btn-secondary" onClick={() => setLimit(limit + PAGE)}>Show more</button>
       )}
-      <p className="text-sm text-muted">Courses are those listed in the JoSAA 2026 round 1 and 2 data.</p>
+      <p className="text-sm text-muted">Courses are those listed in the JoSAA 2026 round 1 to 3 data.</p>
     </div>
   );
 }

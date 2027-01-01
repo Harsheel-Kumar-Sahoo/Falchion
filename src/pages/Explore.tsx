@@ -3,6 +3,7 @@ import { Link, useSearchParams } from 'react-router';
 import InstitutionList from '../components/InstitutionList';
 import { SaveButton } from '../components/ui';
 import { useBranchData } from '../lib/branchData';
+import Compare from './Compare';
 import { branchIds, NAME_FLAGS, programmes } from '../lib/catalog';
 
 const unique = (values: string[]) => [...new Set(values)].sort();
@@ -13,7 +14,7 @@ const NONE = 'Not listed';
 export default function Explore() {
   const { name } = useBranchData();
   const [params, setParams] = useSearchParams();
-  const view = (['branches', 'institutions'] as const).find((v) => v === params.get('view')) ?? 'programmes';
+  const view = (['branches', 'institutions', 'compare'] as const).find((v) => v === params.get('view')) ?? 'programmes';
   const [filters, setFilters] = useState({ text: '', degree: '', years: '', branch: params.get('branch') ?? '', type: '' });
   const set = (key: keyof typeof filters) => (e: { target: { value: string } }) =>
     setFilters({ ...filters, [key]: e.target.value });
@@ -46,7 +47,7 @@ export default function Explore() {
     <section className="space-y-6">
       <h1>Explore</h1>
       <div className="flex flex-wrap gap-3">
-        {(['programmes', 'branches', 'institutions'] as const).map((v) => (
+        {(['programmes', 'branches', 'institutions', 'compare'] as const).map((v) => (
           <button
             key={v}
             type="button"
@@ -59,7 +60,9 @@ export default function Explore() {
         ))}
       </div>
 
-      {view === 'institutions' ? (
+      {view === 'compare' ? (
+        <Compare />
+      ) : view === 'institutions' ? (
         <InstitutionList />
       ) : view === 'branches' ? (
         <ul className="grid gap-x-8 sm:grid-cols-2">

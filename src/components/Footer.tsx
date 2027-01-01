@@ -2,7 +2,7 @@ import { ExternalLink } from 'lucide-react';
 import { Link } from 'react-router';
 
 const COLUMNS: { title: string; links: [string, string][] }[] = [
-  { title: 'Product', links: [['Interest quiz', '/quiz'], ['Explore', '/explore'], ['Compare', '/compare'], ['My list', '/preferences']] },
+  { title: 'Product', links: [['Interest quiz', '/quiz'], ['Explore', '/explore'], ['Compare', '/explore?view=compare'], ['My list', '/preferences'], ['Counselling', '/counselling']] },
   { title: 'Company', links: [['About us', '/about']] },
   { title: 'Account', links: [['Profile', '/profile'], ['Settings', '/settings']] },
   { title: 'Official portals', links: [['JoSAA', 'https://josaa.nic.in/'], ['CSAB', 'https://csab.nic.in/']] },

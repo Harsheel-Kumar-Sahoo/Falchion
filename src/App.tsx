@@ -1,6 +1,6 @@
-import { Bookmark, Compass, House, ListOrdered, Scale, Settings as SettingsIcon, UserRound, Zap } from 'lucide-react';
+import { Bookmark, Compass, House, Landmark, ListOrdered, Settings as SettingsIcon, UserRound, Zap } from 'lucide-react';
 import { useEffect } from 'react';
-import { HashRouter, Link, Navigate, NavLink, Route, Routes, useLocation } from 'react-router';
+import { HashRouter, Link, Navigate, NavLink, Route, Routes, useLocation, useSearchParams } from 'react-router';
 import Footer from './components/Footer';
 import Splash from './components/Splash';
 import { ThemeToggle } from './components/ui';
@@ -10,7 +10,8 @@ import { hasFinishedQuiz } from './lib/scoring';
 import { SavedProvider, useSaved } from './lib/storage';
 import About from './pages/About';
 import BranchPage from './pages/BranchPage';
-import Compare from './pages/Compare';
+import Counselling from './pages/Counselling';
+import CounsellingDetail from './pages/CounsellingDetail';
 import Explore from './pages/Explore';
 import Home from './pages/Home';
 import Predict from './pages/Predict';
@@ -31,8 +32,16 @@ const NAV = [
   { to: '/preferences', label: 'My list', icon: ListOrdered },
   { to: '/shortlist', label: 'Shortlist', icon: Bookmark },
   { to: '/explore', label: 'Explore', icon: Compass },
-  { to: '/compare', label: 'Compare', icon: Scale },
+  { to: '/counselling', label: 'Counselling', icon: Landmark },
 ];
+
+/** Compare now lives inside Explore. Old links and bookmarks still work. */
+function CompareMoved() {
+  const [params] = useSearchParams();
+  const next = new URLSearchParams(params);
+  next.set('view', 'compare');
+  return <Navigate to={`/explore?${next}`} replace />;
+}
 
 /** A sidebar on wide screens, a bottom bar on phones. */
 function Sidebar() {
@@ -47,7 +56,7 @@ function Sidebar() {
             <li key={to}>
               <NavLink
                 to={to}
-                className="flex min-h-14 flex-col items-center justify-center gap-1 text-xs font-semibold md:text-sm no-underline aria-[current=page]:bg-lime aria-[current=page]:text-ink md:min-h-11 md:flex-row md:justify-start md:gap-3 md:rounded-full md:px-4"
+                className="flex min-h-14 flex-col items-center justify-center gap-1 text-[0.68rem] font-semibold md:text-sm no-underline aria-[current=page]:bg-lime aria-[current=page]:text-ink md:min-h-11 md:flex-row md:justify-start md:gap-3 md:rounded-full md:px-4"
               >
                 <Icon size={20} aria-hidden />
                 {label}
@@ -106,7 +115,9 @@ function Layout() {
           <Route path="/explore" element={<Explore />} />
           <Route path="/institutes/:id" element={<InstitutePage />} />
           <Route path="/branches/:id" element={<BranchPage />} />
-          <Route path="/compare" element={<Compare />} />
+          <Route path="/compare" element={<CompareMoved />} />
+          <Route path="/counselling" element={<Counselling />} />
+          <Route path="/counselling/:id" element={<CounsellingDetail />} />
           <Route path="/quiz" element={<Quiz />} />
           <Route path="/results" element={<Results />} />
           <Route path="/predict" element={<Predict />} />

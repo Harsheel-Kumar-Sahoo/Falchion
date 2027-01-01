@@ -1,6 +1,7 @@
 import { FileDown, Trash2 } from 'lucide-react';
 import { useState } from 'react';
 import { Link } from 'react-router';
+import RankHistory from '../components/RankHistory';
 import SortableList from '../components/SortableList';
 import infoData from '../data/institute_info.json';
 import { useBranchData } from '../lib/branchData';
@@ -9,11 +10,14 @@ import type { Choice } from '../lib/preferences';
 import { rankOptions, type InstituteInfo } from '../lib/ranking';
 import { questionsFor, scoreQuiz } from '../lib/scoring';
 import { useSaved } from '../lib/storage';
+import { useCutoffs } from '../lib/useCutoffs';
+import stateData from '../data/institute_states.json';
 
 export default function Preferences() {
   const { saved, setChoices } = useSaved();
   const { scores } = useBranchData();
   const [message, setMessage] = useState('');
+  const data = useCutoffs();
   const { choices, ranking } = saved;
 
   const quiz = scoreQuiz(questionsFor(questions, saved.quiz.mode), saved.quiz.answers, dimensionIds, scores);
@@ -99,7 +103,7 @@ export default function Preferences() {
                   <p className="eyebrow">Choice {i + 1} · {c.band}</p>
                   <h3>{c.institute}</h3>
                   <p>{c.programme}</p>
-                  <p className="text-sm text-muted">Median closing rank {c.median} ({c.seat}, {c.quota} quota)</p>
+                  <RankHistory data={data} choice={c} profile={saved.profile} states={stateData as Record<string, string[]>} />
                 </>
               )}
               extra={(c) => (

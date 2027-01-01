@@ -7,6 +7,7 @@ import { pairsFor } from '../lib/pairs';
 const level = (score?: number) => (score === undefined ? 'Not added yet' : score >= 4 ? 'A lot' : score >= 2 ? 'Some' : 'Little');
 const join = (values?: (string | number)[]) => (values?.length ? [...new Set(values)].join(', ') : 'Not listed');
 
+/** Shown as the Compare tab inside Explore. */
 export default function Compare() {
   const { find, name, scores } = useBranchData();
   const [params, setParams] = useSearchParams();
@@ -34,8 +35,8 @@ export default function Compare() {
   ];
 
   return (
-    <section className="space-y-6">
-      <h1>Compare side by side</h1>
+    <div className="space-y-6">
+      <h2>Compare two branches side by side</h2>
       <div className="grid grid-cols-2 gap-3">
         {(['a', 'b'] as const).map((key, i) => (
           <label key={key} className="block text-sm font-semibold">
@@ -43,7 +44,7 @@ export default function Compare() {
             <select
               value={ids[i]}
               className="font-normal"
-              onChange={(e) => setParams({ a: ids[0], b: ids[1], [key]: e.target.value })}
+              onChange={(e) => setParams({ view: 'compare', a: ids[0], b: ids[1], [key]: e.target.value })}
             >
               {branchIds.map((id) => (
                 <option key={id} value={id}>
@@ -72,6 +73,6 @@ export default function Compare() {
           </div>
         ))}
       </dl>
-    </section>
+    </div>
   );
 }

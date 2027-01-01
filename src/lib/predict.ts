@@ -56,7 +56,7 @@ export const bandFor = (rank: number, closing: number): BandId | null =>
   BANDS.find((b) => rank <= b.factor * closing)?.id ?? null;
 
 /** Your rank for this kind of seat, or undefined if you cannot take it. */
-function rankFor(profile: Profile, institute: string, seat: string, gender: string): number | undefined {
+export function rankFor(profile: Profile, institute: string, seat: string, gender: string): number | undefined {
   const match = seat.match(/^(OPEN|EWS|OBC-NCL|SC|ST)( \(PwD\))?$/);
   if (!match) return;
   const [, category, pwdSeat] = match;
@@ -69,7 +69,7 @@ function rankFor(profile: Profile, institute: string, seat: string, gender: stri
 }
 
 /** null = we cannot tell, because the institute's home state is not filled in. */
-function quotaAllows(quota: string, homeState: string, homes: string[] | undefined, hasGoa: boolean): boolean | null {
+export function quotaAllows(quota: string, homeState: string, homes: string[] | undefined, hasGoa: boolean): boolean | null {
   if (quota === 'AI') return true;
   if (quota in STATE_QUOTAS) return STATE_QUOTAS[quota] === homeState;
   if (quota !== 'HS' && quota !== 'OS') return false;

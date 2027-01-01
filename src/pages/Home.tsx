@@ -1,5 +1,5 @@
 /** First-timers see the fields we cover. Once the quiz is done, this becomes the dashboard. */
-import { ArrowRight, Bookmark, Compass, ListOrdered, Scale, School, Zap } from 'lucide-react';
+import { ArrowRight, Bookmark, Compass, Landmark, ListOrdered, School, Zap } from 'lucide-react';
 import { Link } from 'react-router';
 import { questions } from '../lib/catalog';
 import { hasFinishedQuiz, questionsFor } from '../lib/scoring';
@@ -53,8 +53,8 @@ export default function Home() {
     },
     { to: '/preferences', icon: ListOrdered, colour: 'bg-lilac', title: 'My list', text: count(saved.choices.length) },
     { to: '/shortlist', icon: Bookmark, colour: 'bg-sky', title: 'Shortlist', text: count(saved.branches.length + saved.programmes.length) },
-    { to: '/explore', icon: Compass, colour: 'bg-coral', title: 'Explore', text: 'Browse branches and programmes.' },
-    { to: '/compare', icon: Scale, colour: 'bg-lime', title: 'Compare', text: 'Put two branches side by side.' },
+    { to: '/explore', icon: Compass, colour: 'bg-coral', title: 'Explore', text: 'Browse and compare branches and colleges.' },
+    { to: '/counselling', icon: Landmark, colour: 'bg-lime', title: 'Counselling', text: 'JoSAA, CSAB, state counsellings and a mock round.' },
   ];
 
   return (

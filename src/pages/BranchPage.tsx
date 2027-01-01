@@ -77,7 +77,7 @@ export default function BranchPage() {
           ))}
         </ul>
       </section>
-      <Link to={`/compare?a=${id}`} className="btn btn-secondary">
+      <Link to={`/explore?view=compare&a=${id}`} className="btn btn-secondary">
         Compare with another branch
       </Link>
     </article>

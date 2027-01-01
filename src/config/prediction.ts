@@ -6,7 +6,7 @@ export const BANDS = [
 ] as const;
 
 /** Number of JoSAA rounds in a year, used to warn when later rounds are missing. */
-export const FINAL_ROUND: Record<number, number> = { 2026: 6 };
+export const FINAL_ROUND: Record<number, number> = { 2026: 5 };
 
 export type BandId = (typeof BANDS)[number]['id'];
 
