@@ -40,3 +40,4 @@ Team details for the About page are in src\data\team.ts. Streams are listed in s
 - src\lib\pairs.ts maps each card in similar_pairs.md to branch ids.
 - Scoring thresholds are in RULES at the top of src\lib\scoring.ts.
 - Screen text is English and written inside the components.
+- welcome
