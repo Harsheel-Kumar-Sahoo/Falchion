@@ -1,0 +1,622 @@
+{
+ "slug": "indian-institute-of-technology-goa",
+ "updated": "2027-01-01",
+ "summary": "Indian Institute of Technology Goa is a central government Institute of National Importance in Ponda (Farmagudi), Goa, established in 2016 as one of the third-generation IITs. It operates from transit facilities at the GEC Campus in Farmagudi while permanent campus development proceeds. It is in the 101-150 band in NIRF 2025 Engineering.",
+ "sections": [
+  {
+   "title": "Summary",
+   "points": [
+    {
+     "text": "Type: Central government Institute of National Importance (Indian Institute of Technology).",
+     "sources": []
+    },
+    {
+     "text": "City: Ponda (Farmagudi).",
+     "sources": []
+    },
+    {
+     "text": "State: Goa.",
+     "sources": []
+    },
+    {
+     "text": "Founding year: 2016.",
+     "sources": []
+    },
+    {
+     "text": "Campus size: 115.15 acres net developable area referenced in a 2026 Expression of Interest document for permanent campus site development; operates from transit facilities at GEC Farmagudi.",
+     "sources": [
+      "https://iitgoa.ac.in/wp-content/uploads/EOIIITGoaIWDCDP2026-2714.pdf"
+     ]
+    },
+    {
+     "text": "Earlier report version: campus size was given as Not found (check iitgoa.ac.in and permanent campus land-handover notices).",
+     "sources": []
+    },
+    {
+     "text": "Earlier report version: total acreage is not separately stated on the homepage.",
+     "sources": []
+    },
+    {
+     "text": "Official website: https://www.iitgoa.ac.in (placement portal: https://iitgoa.ac.in/~placement/Placements.html).",
+     "sources": [
+      "https://www.iitgoa.ac.in",
+      "https://iitgoa.ac.in/~placement/Placements.html"
+     ]
+    },
+    {
+     "text": "NIRF Engineering rank: 101-150 band in NIRF 2025 (secondary sources note individual rank 116; NIRF 2026 results were on hold by court order per secondary reporting).",
+     "sources": []
+    },
+    {
+     "text": "Tuition: INR 1,00,000 per semester for Slab IV (General/EWS/OBC-NCL, annual parental income above INR 5,00,000), INR 33,333 per semester for Slab III (income INR 1,00,000 to INR 5,00,000), INR 0 for Slab I (SC/ST/PwD) and Slab II (income below INR 1,00,000), per JoSAA 2026 profile.",
+     "sources": [
+      "https://josaa.admissions.nic.in/applicant/seatmatrix/InstProfile.aspx?instcd=119"
+     ]
+    },
+    {
+     "text": "Median salary: INR 12.67 LPA in 2025 placement/NIRF reporting (secondary).",
+     "sources": []
+    }
+   ]
+  },
+  {
+   "title": "Overview",
+   "points": [
+    {
+     "text": "History: established in 2016 as one of the third-generation IITs under the Ministry of Education.",
+     "sources": []
+    },
+    {
+     "text": "Campus: operates from temporary/transit facilities at the GEC Campus in Farmagudi, Ponda, while permanent campus development proceeds.",
+     "sources": []
+    },
+    {
+     "text": "A 2026 EOI cites 115.15 acres net developable area; secondary reporting notes permanent land handover in 2026.",
+     "sources": [
+      "https://iitgoa.ac.in/wp-content/uploads/EOIIITGoaIWDCDP2026-2714.pdf"
+     ]
+    },
+    {
+     "text": "Setting: semi-urban hillock setting in Goa near Ponda, with small student cohorts compared with older IITs.",
+     "sources": []
+    },
+    {
+     "text": "Earlier report version: the setting was described as South/Central Goa in one version and North Goa in another.",
+     "sources": []
+    }
+   ]
+  },
+  {
+   "title": "Rankings",
+   "points": [
+    {
+     "text": "NIRF Engineering 2026: official rank/score not confirmed in search results (submitted data PDF, May 2026, published on IIT Goa's NIRF page; secondary sources report court hold on 2026 Engineering/Overall lists).",
+     "sources": [
+      "https://iitgoa.ac.in/national-institutional-ranking-framework/",
+      "https://iitgoa.ac.in/wp-content/uploads/Indian-Institute-of-TechnologyGoa20260511-.pdf"
+     ]
+    },
+    {
+     "text": "NIRF Engineering 2025: 101-150 band on nirfindia.org (secondary source cites individual rank 116; score not found).",
+     "sources": [
+      "https://www.nirfindia.org/Rankings/2025/EngineeringRanking150.html"
+     ]
+    },
+    {
+     "text": "NIRF Engineering 2024: secondary source cites rank 127; official score/band not confirmed in search results.",
+     "sources": []
+    },
+    {
+     "text": "Earlier report version: NIRF Engineering 2024 was given as Not found (check nirfindia.org).",
+     "sources": []
+    },
+    {
+     "text": "NIRF Engineering 2023: secondary source reports not ranked; verify on nirfindia.org.",
+     "sources": []
+    },
+    {
+     "text": "NIRF Engineering 2022: Not found (check nirfindia.org).",
+     "sources": []
+    },
+    {
+     "text": "Collegedunia B.Tech (secondary): 47 of 500 in 2026; 38 of 500 in 2025.",
+     "sources": []
+    },
+    {
+     "text": "IIRF B.Tech (secondary): 50 of 146 in 2026; 60 of 150 in 2025.",
+     "sources": []
+    },
+    {
+     "text": "Accreditations: Institute of National Importance under statute; NAAC grading is not applicable.",
+     "sources": []
+    }
+   ]
+  },
+  {
+   "title": "Programmes",
+   "points": [
+    {
+     "text": "B.Tech Computer Science and Engineering, 4 years: 36 seats (secondary 2026 JoSAA figure); earlier cohort size about 43.",
+     "sources": []
+    },
+    {
+     "text": "B.Tech Electrical Engineering, 4 years: 36 seats (secondary 2026 JoSAA figure); earlier cohort size about 39.",
+     "sources": []
+    },
+    {
+     "text": "B.Tech Mechanical Engineering, 4 years: 36 seats (secondary 2026 JoSAA figure); earlier cohort size about 32.",
+     "sources": []
+    },
+    {
+     "text": "B.Tech Mathematics and Computing, 4 years: 24 seats (secondary 2026 JoSAA figure); earlier cohort size about 31.",
+     "sources": []
+    },
+    {
+     "text": "B.S., B.Arch and dual degree programmes: Not found in retrieved official 2026 undergraduate listings (check josaa.admissions.nic.in and iitgoa.ac.in).",
+     "sources": []
+    },
+    {
+     "text": "Medical restrictions: standard JoSAA/IIT medical fitness standards apply; exact branch-specific restrictions not found in retrieved snippets (check josaa.admissions.nic.in).",
+     "sources": []
+    }
+   ]
+  },
+  {
+   "title": "Admissions",
+   "points": [
+    {
+     "text": "Exam: JEE (Advanced) for B.Tech.",
+     "sources": []
+    },
+    {
+     "text": "Counselling: JoSAA (Joint Seat Allocation Authority); CSAB applies to the NIT+ System rather than IITs.",
+     "sources": []
+    },
+    {
+     "text": "Quotas and reservation: All-India IIT admission with statutory Government of India reservations (SC, ST, OBC-NCL, EWS, PwD) and gender-neutral / female-only seat pools per JoSAA rules.",
+     "sources": []
+    },
+    {
+     "text": "Documents and reporting: seat acceptance via JoSAA, document verification, income affidavit/certificate for fee remission slabs (FY 2025-26) and physical/online reporting per schedule.",
+     "sources": []
+    },
+    {
+     "text": "Fee payment: online through the institute's designated portal (Academic Management System / Billdesk); direct NEFT/RTGS/UPI/cheques not accepted per the 2026 brochure.",
+     "sources": [
+      "https://iitgoa.ac.in/wp-content/uploads/Admission-BrochureB.Tech_.-2026.pdf"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Fees",
+   "points": [
+    {
+     "text": "Basis: JoSAA 2026 institute profile; totals are calculated from the published structure and are planning estimates.",
+     "sources": [
+      "https://josaa.admissions.nic.in/applicant/seatmatrix/InstProfile.aspx?instcd=119"
+     ]
+    },
+    {
+     "text": "One-time non-refundable fee: INR 5,000 (Admission INR 1,400, Grade Card INR 300, Provisional Certificate INR 200, Medical Exam INR 200, Students Welfare Fund INR 1,000, Modernisation INR 1,500, ID Card INR 400).",
+     "sources": [
+      "https://josaa.admissions.nic.in/applicant/seatmatrix/InstProfile.aspx?instcd=119"
+     ]
+    },
+    {
+     "text": "Refundable deposits at admission (JoSAA 2026 profile): INR 5,000 (Institute INR 1,000, Library INR 1,000, Mess Security INR 1,000, Mess Advance INR 2,000).",
+     "sources": [
+      "https://josaa.admissions.nic.in/applicant/seatmatrix/InstProfile.aspx?instcd=119"
+     ]
+    },
+    {
+     "text": "Refundable deposits (2026 admission brochure): INR 3,000 security deposits + INR 2,000 refundable mess advance = INR 5,000 total.",
+     "sources": [
+      "https://iitgoa.ac.in/wp-content/uploads/Admission-BrochureB.Tech_.-2026.pdf"
+     ]
+    },
+    {
+     "text": "Non-tuition semester fees (all slabs): INR 16,750 per semester.",
+     "sources": [
+      "https://josaa.admissions.nic.in/applicant/seatmatrix/InstProfile.aspx?instcd=119"
+     ]
+    },
+    {
+     "text": "Tuition per semester: INR 1,00,000 (Slab IV), INR 33,333 (Slab III), INR 0 (Slab I and Slab II).",
+     "sources": [
+      "https://josaa.admissions.nic.in/applicant/seatmatrix/InstProfile.aspx?instcd=119"
+     ]
+    },
+    {
+     "text": "Medical insurance (autumn semester, non-refundable): INR 1,892 per year in the JoSAA 2026 profile.",
+     "sources": [
+      "https://josaa.admissions.nic.in/applicant/seatmatrix/InstProfile.aspx?instcd=119"
+     ]
+    },
+    {
+     "text": "Medical insurance (2026 admission brochure): INR 2,650, subject to actuals.",
+     "sources": [
+      "https://iitgoa.ac.in/wp-content/uploads/Admission-BrochureB.Tech_.-2026.pdf"
+     ]
+    },
+    {
+     "text": "Mess charges: tentative INR 18,000 per semester in the JoSAA 2026 profile.",
+     "sources": [
+      "https://josaa.admissions.nic.in/applicant/seatmatrix/InstProfile.aspx?instcd=119"
+     ]
+    },
+    {
+     "text": "Mess charges (2026 brochure): INR 19,757 for the initial semester.",
+     "sources": [
+      "https://iitgoa.ac.in/wp-content/uploads/Admission-BrochureB.Tech_.-2026.pdf"
+     ]
+    },
+    {
+     "text": "Waivers: full tuition waiver for SC/ST/PwD and income-based remission for General/EWS/OBC-NCL.",
+     "sources": []
+    },
+    {
+     "text": "Scholarships and loans: Merit-cum-Means scholarships, government portals and bank education loans (exact bank tie-ups not found in snippets).",
+     "sources": []
+    },
+    {
+     "text": "4-year estimate (Slab IV, JoSAA 2026 base figures, excluding refundable deposits): one-time INR 5,000.",
+     "sources": []
+    },
+    {
+     "text": "8 semesters tuition + non-tuition: 8 x (INR 1,00,000 + INR 16,750) = INR 9,34,000.",
+     "sources": []
+    },
+    {
+     "text": "8 semesters estimated mess: 8 x INR 18,000 = INR 1,44,000.",
+     "sources": []
+    },
+    {
+     "text": "4 years insurance: 4 x INR 1,892 = INR 7,568.",
+     "sources": []
+    },
+    {
+     "text": "Total estimated 4-year outlay: INR 10,90,568 (5,000 + 9,34,000 + 1,44,000 + 7,568).",
+     "sources": []
+    },
+    {
+     "text": "Earlier report version: the tuition + non-tuition line was given as INR 9,33,000 and the total as INR 10,89,568.",
+     "sources": []
+    }
+   ]
+  },
+  {
+   "title": "Placements",
+   "points": [
+    {
+     "text": "Official NIRF salary PDFs were not directly retrieved; figures are from secondary placement aggregators and IIT Goa CDC reporting.",
+     "sources": []
+    },
+    {
+     "text": "2025-26 (CDC/secondary): 107 of 116 registered B.Tech placed (92.24%); 10 of 12 registered M.Tech placed (83.33%).",
+     "sources": [
+      "https://iitgoa.ac.in/~placement/Placements.html"
+     ]
+    },
+    {
+     "text": "Earlier report version: 2025-26 cumulative (CDC): 117 of 128 placed (91.41%).",
+     "sources": [
+      "https://iitgoa.ac.in/~placement/Placements.html"
+     ]
+    },
+    {
+     "text": "2025 (secondary): B.Tech median INR 12.67 LPA, average INR 19.15 LPA, 91.3% placed.",
+     "sources": []
+    },
+    {
+     "text": "2025 (secondary): M.Tech median INR 10 LPA, average INR 11.13 LPA.",
+     "sources": []
+    },
+    {
+     "text": "Earlier report version: 2025 overall average (secondary): INR 18.85 LPA.",
+     "sources": []
+    },
+    {
+     "text": "2024 (secondary): B.Tech median INR 14 LPA (another table cites INR 11.50 LPA overall), average INR 15.51 LPA, 92.73% placed.",
+     "sources": []
+    },
+    {
+     "text": "Earlier report version: 2024 (secondary): B.Tech median INR 13 LPA, average INR 15.41 LPA.",
+     "sources": []
+    },
+    {
+     "text": "2023 (secondary): B.Tech median INR 15 LPA, average INR 17.19 LPA, 99.04% placed.",
+     "sources": []
+    },
+    {
+     "text": "2022 (secondary): B.Tech median INR 16 LPA, average INR 23.40 LPA, 98.6% placed.",
+     "sources": []
+    },
+    {
+     "text": "Branch-wise 2025-26 registered/placed (CDC): CSE 38/39, EE 23/29, ME 20/21, MnC 26/27.",
+     "sources": [
+      "https://iitgoa.ac.in/~placement/Placements.html"
+     ]
+    },
+    {
+     "text": "CSE 2025 (secondary): average INR 22.65 LPA, median INR 17.00 LPA.",
+     "sources": []
+    },
+    {
+     "text": "EE 2025 (secondary): average INR 18.92 LPA, median INR 14.52 LPA.",
+     "sources": []
+    },
+    {
+     "text": "ME 2025 (secondary): average INR 12.92 LPA, median INR 8.50 LPA.",
+     "sources": []
+    },
+    {
+     "text": "MnC 2025 (secondary): average INR 16.81 LPA, median INR 14.84 LPA.",
+     "sources": []
+    },
+    {
+     "text": "Highest package: secondary 2022 table cites INR 1.12 Cr PA; secondary 2024 table cites up to INR 51 LPA (CSE and MnC).",
+     "sources": []
+    },
+    {
+     "text": "Earlier report version: highest package was described as not consistently verified across official sources.",
+     "sources": []
+    },
+    {
+     "text": "Recruiters (secondary 2022-2026 tracking): Google, MathWorks, Texas Instruments, Discovery, Siemens EDA, Trilogy Innovations, Bharat Electronics, Nvidia, Samsung R&D, Amazon, Microsoft, Adobe, GE Aerospace, AMD and Goldman Sachs.",
+     "sources": []
+    },
+    {
+     "text": "Internships: CDC reports about 91.4% of registered B.Tech students secured 6-month internships in 2025-26.",
+     "sources": [
+      "https://iitgoa.ac.in/~placement/Placements.html"
+     ]
+    },
+    {
+     "text": "Earlier report version: roles span software engineering, product management, R&D and analytics.",
+     "sources": []
+    },
+    {
+     "text": "Higher-studies counts and startup metrics: Not found (check iitgoa.ac.in/~placement).",
+     "sources": []
+    }
+   ]
+  },
+  {
+   "title": "Academics and Research",
+   "points": [
+    {
+     "text": "Faculty count, exchanges and detailed lab/library inventories: Not found in current snippets (check iitgoa.ac.in).",
+     "sources": []
+    },
+    {
+     "text": "Student-faculty ratio: 8, as cited in IIT Goa's 2023 placement brochure.",
+     "sources": [
+      "https://iitgoa.ac.in/~placement/files/Placement_Brochure_IIT_Goa.pdf"
+     ]
+    },
+    {
+     "text": "Faculty advisors and student mentors are allotted at an average of 10 students each (2026 admission brochure).",
+     "sources": [
+      "https://iitgoa.ac.in/wp-content/uploads/Admission-BrochureB.Tech_.-2026.pdf"
+     ]
+    },
+    {
+     "text": "Library, sports courts and academic blocks exist on campus; current minor-degree rules and full lab lists require checking iitgoa.ac.in.",
+     "sources": []
+    },
+    {
+     "text": "Branch change (Ver 2.0 rules): permitted after the first two semesters (before semester 3), subject to completing prescribed credits, no backlog and no academic misconduct.",
+     "sources": [
+      "https://iitgoa.ac.in/wp-content/uploads/Branch-Change-Rules-and-Regulations-Ver-2.0.pdf"
+     ]
+    },
+    {
+     "text": "Branch change minimum second-semester SPI: 8.00 (Open/Gen-EWS/OBC-NCL) or 7.00 (SC/ST/PwD).",
+     "sources": [
+      "https://iitgoa.ac.in/wp-content/uploads/Branch-Change-Rules-and-Regulations-Ver-2.0.pdf"
+     ]
+    },
+    {
+     "text": "Branch change seat limits: additional seats capped at 10% of sanctioned strength, and branch strength must not fall below 70% (max 30% drop).",
+     "sources": [
+      "https://iitgoa.ac.in/wp-content/uploads/Branch-Change-Rules-and-Regulations-Ver-2.0.pdf"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Campus Life",
+   "points": [
+    {
+     "text": "Hostels and mess: student accommodation and mess operate on campus/transit facilities with semester mess billing; rooms may be shared.",
+     "sources": []
+    },
+    {
+     "text": "Clubs and sports: Gymkhana activities and sports courts (basketball, badminton).",
+     "sources": []
+    },
+    {
+     "text": "Medical: medical insurance is part of student life/fees.",
+     "sources": []
+    },
+    {
+     "text": "Fest names, accessibility audits and safety metrics: Not found in retrieved snippets (check iitgoa.ac.in).",
+     "sources": []
+    }
+   ]
+  },
+  {
+   "title": "Location",
+   "points": [
+    {
+     "text": "Nearest railway station: Madgaon (24 km from IIT Goa per the official How to Reach page).",
+     "sources": [
+      "https://iitgoa.ac.in/how-to-reach/"
+     ]
+    },
+    {
+     "text": "Earlier report version: prepaid taxi/bus is available from Madgaon.",
+     "sources": []
+    },
+    {
+     "text": "Karmali is also noted as a nearby rail option in 2026 conclave information.",
+     "sources": []
+    },
+    {
+     "text": "Airports: Dabolim Airport / Vasco (38 km) and Manohar International Airport, Mopa (65 km) per the official How to Reach page.",
+     "sources": [
+      "https://iitgoa.ac.in/how-to-reach/"
+     ]
+    },
+    {
+     "text": "Metro: no metro rail system in Goa.",
+     "sources": []
+    },
+    {
+     "text": "Bus: Ponda bus stand (5 km), Madgaon bus stand (24 km), Panjim bus stand (28 km).",
+     "sources": []
+    },
+    {
+     "text": "Climate: tropical coastal/monsoon climate with warm, humid weather and heavy southwest monsoon rains.",
+     "sources": []
+    }
+   ]
+  },
+  {
+   "title": "Verdict",
+   "points": [
+    {
+     "text": "Opinion - strengths: small B.Tech cohorts, strong recent placement ratios reported by CDC, faculty/mentor support, and dedicated Mathematics and Computing alongside core branches.",
+     "sources": []
+    },
+    {
+     "text": "Opinion - watch-outs: lower NIRF band than older IITs, transit/evolving permanent-campus infrastructure, and limited publicly indexed multi-year NIRF PDF figures.",
+     "sources": []
+    },
+    {
+     "text": "Opinion - who it suits: students prioritising small-batch interaction and software/quantitative or core engineering tracks who are comfortable with a younger IIT's campus transition.",
+     "sources": []
+    },
+    {
+     "text": "Opinion - similar institutes: other third-generation IITs (such as IIT Dharwad, IIT Jammu, IIT Bhilai or IIT Tirupati, depending on branch preference).",
+     "sources": []
+    }
+   ]
+  },
+  {
+   "title": "Data gaps and conflicts",
+   "points": [
+    {
+     "text": "NIRF 2026 official PDFs and 5-year NIRF score histories were not directly retrieved; secondary sources mention a court hold on 2026 results.",
+     "sources": []
+    },
+    {
+     "text": "Fee figures conflict slightly between the JoSAA 2026 profile (INR 18,000 mess advance estimate, INR 1,892 insurance, INR 5,000 deposits) and the 2026 B.Tech admission brochure (INR 19,757 mess charges, INR 2,650 insurance, INR 3,000 security deposits + INR 2,000 mess advance).",
+     "sources": [
+      "https://josaa.admissions.nic.in/applicant/seatmatrix/InstProfile.aspx?instcd=119",
+      "https://iitgoa.ac.in/wp-content/uploads/Admission-BrochureB.Tech_.-2026.pdf"
+     ]
+    },
+    {
+     "text": "Seat counts differ between secondary 2026 JoSAA summaries (36/36/36/24) and earlier batch totals on the CDC page.",
+     "sources": []
+    },
+    {
+     "text": "Current faculty count, minor-degree rules, accessibility audits and verified highest CTC require direct inspection of primary institute publications.",
+     "sources": []
+    },
+    {
+     "text": "Earlier report version: railway station distance was also listed as needing direct inspection.",
+     "sources": []
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "JoSAA 2026 Institute Profile (IIT Goa, instcd=119)",
+   "url": "https://josaa.admissions.nic.in/applicant/seatmatrix/InstProfile.aspx?instcd=119"
+  },
+  {
+   "title": "IIT Goa Admission Brochure (B.Tech.) 2026",
+   "url": "https://iitgoa.ac.in/wp-content/uploads/Admission-BrochureB.Tech_.-2026.pdf"
+  },
+  {
+   "title": "IIT Goa Branch Change Rules and Regulations Ver 2.0",
+   "url": "https://iitgoa.ac.in/wp-content/uploads/Branch-Change-Rules-and-Regulations-Ver-2.0.pdf"
+  },
+  {
+   "title": "NIRF 2025 Engineering Rank-Band 101-150",
+   "url": "https://www.nirfindia.org/Rankings/2025/EngineeringRanking150.html"
+  },
+  {
+   "title": "IIT Goa Expression of Interest (2026-27 site development)",
+   "url": "https://iitgoa.ac.in/wp-content/uploads/EOIIITGoaIWDCDP2026-2714.pdf"
+  },
+  {
+   "title": "IIT Goa NIRF Page",
+   "url": "https://iitgoa.ac.in/national-institutional-ranking-framework/"
+  },
+  {
+   "title": "IIT Goa NIRF 2026 Submitted Data PDF",
+   "url": "https://iitgoa.ac.in/wp-content/uploads/Indian-Institute-of-TechnologyGoa20260511-.pdf"
+  },
+  {
+   "title": "IIT Goa Placement Brochure 2023 (SFR reference)",
+   "url": "https://iitgoa.ac.in/~placement/files/Placement_Brochure_IIT_Goa.pdf"
+  },
+  {
+   "title": "IIT Goa How to Reach",
+   "url": "https://iitgoa.ac.in/how-to-reach/"
+  },
+  {
+   "title": "IIT Goa Plan Your Visit",
+   "url": "https://iitgoa.ac.in/plan-your-visit/"
+  },
+  {
+   "title": "IIT Goa Career Development Cell Placements",
+   "url": "https://iitgoa.ac.in/~placement/Placements.html"
+  },
+  {
+   "title": "CSAB Special Rounds 2026 Brochure",
+   "url": "https://cdnbbsr.s3waas.gov.in/s305a70454516ecd9194c293b0e415777f/uploads/2026/06/202606031562154793.pdf"
+  },
+  {
+   "title": "AdmissionChalo IIT Goa Rankings (secondary)",
+   "url": "https://admissionchalo.com/college/iit-goa/rankings"
+  },
+  {
+   "title": "Shiksha IIT Goa NIRF Ranking Trend (secondary)",
+   "url": "https://www.shiksha.com/college/articles/iit-goa-nirf-ranking-blogId-242605"
+  },
+  {
+   "title": "Placement.report IIT Goa (secondary)",
+   "url": "https://placement.report/iit-goa/"
+  },
+  {
+   "title": "Careers360 IIT Goa Placements (secondary)",
+   "url": "https://www.careers360.com/university/indian-institute-of-technology-goa/placement"
+  },
+  {
+   "title": "Vedantu IIT Fee Structure 2026 (secondary)",
+   "url": "https://www.vedantu.com/jee-advanced/iits-btech-fee-structure"
+  },
+  {
+   "title": "RankMatrix IIT Goa (secondary)",
+   "url": "https://www.rankmatrix.in/colleges/indian-institute-of-technology-goa"
+  },
+  {
+   "title": "Shiksha IIT Goa Placements (secondary)",
+   "url": "https://www.shiksha.com/college/iit-goa-indian-institute-of-technology-ponda-53787/placement"
+  },
+  {
+   "title": "Collegedunia IIT Goa Rankings (secondary)",
+   "url": "https://collegedunia.com/university/57671-iit-goa-indian-institute-of-technology-iit-goa-ponda/ranking"
+  },
+  {
+   "title": "TalentGro IIT Goa (secondary)",
+   "url": "https://talentg.io/college-finder/indian-institute-of-technology-goa"
+  }
+ ]
+}
