@@ -87,6 +87,7 @@ export default function InstitutePage() {
             <table className="w-full text-sm text-left">
               <thead>
                 <tr className="border-b">
+                  <th className="p-3">Counselling</th>
                   <th className="p-3">Quota</th>
                   <th className="p-3">Category</th>
                   <th className="p-3">Gender</th>
@@ -101,6 +102,7 @@ export default function InstitutePage() {
                     key={r.slice(2, 8).join('|')}
                     className="border-b rule"
                   >
+                    <td className="p-3">{r[5]} {r[6]} R{r[7]}</td>
                     <td className="p-3">{r[2]}</td>
                     <td className="p-3">{r[3]}</td>
                     <td className="p-3">

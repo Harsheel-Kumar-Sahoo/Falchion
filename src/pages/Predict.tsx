@@ -197,8 +197,8 @@ export default function Predict() {
               Cutoffs for {findCounselling(saved.stream, saved.counselling)?.name} are not added yet. These are JoSAA and CSAB options.
             </p>
           )}
-          {saved.counselling !== 'csab' && listFor('JoSAA')}
-          {saved.counselling !== 'josaa' && listFor('CSAB')}
+          {(when ? when.counselling === 'JoSAA' : saved.counselling !== 'csab') && listFor('JoSAA')}
+          {(when ? when.counselling === 'CSAB' : saved.counselling !== 'josaa') && listFor('CSAB')}
         </>
       )}
     </section>
