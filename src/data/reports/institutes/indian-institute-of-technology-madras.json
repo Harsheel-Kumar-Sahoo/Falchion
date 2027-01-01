@@ -1,0 +1,674 @@
+{
+ "slug": "indian-institute-of-technology-madras",
+ "updated": "2027-01-01",
+ "summary": "Indian Institute of Technology Madras is a central government Institute of National Importance in Chennai, Tamil Nadu, established in 1959 with assistance from West Germany. Its main campus in South Chennai spans about 630 acres. It ranked 1st in NIRF 2025 Engineering with a score of 88.72.",
+ "image": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Facade_of_IIT_Madras_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+  "page": "https://commons.wikimedia.org/wiki/File:Facade_of_IIT_Madras_(cropped).jpg",
+  "alt": "Front gate wall of IIT Madras with the institute name and emblem, January 2025",
+  "author": "Raydann",
+  "license": "CC BY-SA 4.0"
+ },
+ "sections": [
+  {
+   "title": "Summary",
+   "points": [
+    {
+     "text": "Type: Central government Institute of National Importance (Indian Institute of Technology, third IIT established).",
+     "sources": []
+    },
+    {
+     "text": "City: Chennai.",
+     "sources": []
+    },
+    {
+     "text": "State: Tamil Nadu.",
+     "sources": []
+    },
+    {
+     "text": "Founding year: 1959.",
+     "sources": []
+    },
+    {
+     "text": "Campus size: 630 acres per the IIT Madras history page (620 acres / 2.5 sq km in secondary summaries and campus presentation).",
+     "sources": [
+      "https://www.iitm.ac.in/the-institute/about-iit-madras/history"
+     ]
+    },
+    {
+     "text": "Official website: https://www.iitm.ac.in",
+     "sources": [
+      "https://www.iitm.ac.in"
+     ]
+    },
+    {
+     "text": "NIRF Engineering rank: Rank 1, score 88.72 in NIRF 2025 (used because NIRF 2026 was not verified on nirfindia.org in retrieved results).",
+     "sources": [
+      "https://www.nirfindia.org/Rankings/2025/EngineeringRanking.html"
+     ]
+    },
+    {
+     "text": "Tuition: Rs 1,00,000 per semester for Indian B.Tech, B.S. and Dual Degree students (2026 admission batch, before income/category remissions).",
+     "sources": [
+      "https://fees.iitm.ac.in/assets/circular/fees_structure_2026_admission_ug_pg.pdf"
+     ]
+    },
+    {
+     "text": "Median salary: Rs 17.78 lakh per annum for 4-year UG placed graduates in the 2024-25 NIRF submission (Rs 17.5 lakh in 2023-24; Rs 16.63 lakh in 2022-23).",
+     "sources": []
+    }
+   ]
+  },
+  {
+   "title": "Overview",
+   "points": [
+    {
+     "text": "History: established in 1959 with technical, academic and financial assistance from West Germany; formally inaugurated by Prof. Humayun Kabir.",
+     "sources": []
+    },
+    {
+     "text": "Campus: main campus in South Chennai spanning about 630 acres (secondary: 620 acres / about 250 hectares).",
+     "sources": [
+      "https://www.iitm.ac.in/the-institute/about-iit-madras/history"
+     ]
+    },
+    {
+     "text": "Satellite and research facilities include IITM Research Park and Discovery Campus.",
+     "sources": []
+    },
+    {
+     "text": "Setting: urban institutional campus in South Chennai (IIT P.O., Chennai 600036).",
+     "sources": []
+    }
+   ]
+  },
+  {
+   "title": "Rankings",
+   "points": [
+    {
+     "text": "NIRF Engineering 2025: rank 1, score 88.72 (NIRF 2026 not verified on official site).",
+     "sources": [
+      "https://www.nirfindia.org/Rankings/2025/EngineeringRanking.html"
+     ]
+    },
+    {
+     "text": "NIRF Engineering 2024: rank 1, score 89.46 (secondary).",
+     "sources": []
+    },
+    {
+     "text": "NIRF Engineering 2023: rank 1, score 89.79 (secondary).",
+     "sources": []
+    },
+    {
+     "text": "NIRF Engineering 2022: rank 1, score 90.04 (secondary).",
+     "sources": []
+    },
+    {
+     "text": "NIRF Engineering 2021: rank 1, score not shown in snippet (secondary; 2020 was rank 1, score 89.93).",
+     "sources": []
+    },
+    {
+     "text": "NIRF 2025 Engineering parameter scores (secondary compilation): TLR 95.70, RP 90.74, GO 82.29, OI 63.25, Perception 100.",
+     "sources": []
+    },
+    {
+     "text": "NIRF 2025 Overall: rank 1 (87.31).",
+     "sources": []
+    },
+    {
+     "text": "NIRF 2025 Research: rank 2 (82.99).",
+     "sources": []
+    },
+    {
+     "text": "NIRF 2025 Management: rank 13 (66.50).",
+     "sources": []
+    },
+    {
+     "text": "QS World University Rankings 2027 (secondary): rank 170, up from 180 in 2026 and 227 in 2025.",
+     "sources": []
+    },
+    {
+     "text": "Earlier report version: QS World University Rankings 2026 rank 180 (secondary mention via IITM press release).",
+     "sources": [
+      "https://www.iitm.ac.in/happenings/press-releases-and-coverages/celebrating-decade-excellence-iit-madras-tops-nirf-once"
+     ]
+    },
+    {
+     "text": "Accreditations: Institute of National Importance under central government statutes.",
+     "sources": []
+    },
+    {
+     "text": "NAAC/UGC mentions appear in secondary summaries; verify exact current NBA/NAAC standing at https://www.iitm.ac.in.",
+     "sources": []
+    }
+   ]
+  },
+  {
+   "title": "Programmes",
+   "points": [
+    {
+     "text": "B.Tech (4 years): Aerospace Engineering; Biological Engineering; Chemical Engineering; Civil Engineering; Computer Science and Engineering; Artificial Intelligence and Data Analytics; Electrical Engineering; Engineering Physics; Instrumentation and Biomedical Engineering; Mechanical Engineering; Metallurgical and Materials Engineering; Naval Architecture and Ocean Engineering; Computational Engineering and Mechanics.",
+     "sources": []
+    },
+    {
+     "text": "B.S. (4 years): Biological Science; Mathematics; Physics; Medical Science and Engineering (via IAT); Chemistry (via IAT).",
+     "sources": []
+    },
+    {
+     "text": "B.Arch: Not found in verified seat matrix; check https://josaa.admissions.nic.in.",
+     "sources": []
+    },
+    {
+     "text": "Dual degree (5 years): Aerospace Engineering (B.Tech + M.Tech); Engineering Design (B.Tech + M.Tech).",
+     "sources": []
+    },
+    {
+     "text": "Interdisciplinary Dual Degree (IDDD) options also exist internally.",
+     "sources": []
+    },
+    {
+     "text": "2026 seats: complete institute-wide total across all pools is not fully verified in snippets.",
+     "sources": []
+    },
+    {
+     "text": "2026-27 seats (secondary): Instrumentation and Biomedical Engineering 40.",
+     "sources": []
+    },
+    {
+     "text": "2026-27 seats (secondary): B.S. Biological Science 30; B.S. Mathematics 20; B.S. Physics 11.",
+     "sources": []
+    },
+    {
+     "text": "Approved-seat totals in earlier secondary listings: 961 UG 4-year and 93 UG 5-year.",
+     "sources": []
+    },
+    {
+     "text": "Earlier report version: sample 2026 seat-matrix entry: Computer Science and Engineering, 69 gender-neutral, 18 female-only.",
+     "sources": []
+    },
+    {
+     "text": "Earlier report version: sample 2026 seat-matrix entry: Electrical Engineering, 123 gender-neutral, 31 female-only.",
+     "sources": []
+    },
+    {
+     "text": "Earlier report version: sample 2026 seat-matrix entry: Mechanical Engineering, 115 gender-neutral, 29 female-only.",
+     "sources": []
+    },
+    {
+     "text": "Earlier report version: sample 2026 seat-matrix entry: AI and Data Analytics, 40 gender-neutral, 10 female-only.",
+     "sources": []
+    },
+    {
+     "text": "Medical restrictions: Not found in search results; check https://josaa.admissions.nic.in and https://ugadmissions.iitm.ac.in.",
+     "sources": []
+    }
+   ]
+  },
+  {
+   "title": "Admissions",
+   "points": [
+    {
+     "text": "Exam: JEE (Advanced) via JoSAA for B.Tech, Dual Degree and JEE-routed B.S. programmes.",
+     "sources": []
+    },
+    {
+     "text": "B.S. Medical Science and Engineering and B.S. Chemistry: IISER Aptitude Test (IAT) via https://ugadmissions.iitm.ac.in/bsiat.",
+     "sources": [
+      "https://ugadmissions.iitm.ac.in/bsiat"
+     ]
+    },
+    {
+     "text": "Counselling: JoSAA handles IIT admissions; CSAB does not cover IIT seats.",
+     "sources": []
+    },
+    {
+     "text": "Quotas: All-India seats with Gender-Neutral and Female-Only (including supernumerary) pools.",
+     "sources": []
+    },
+    {
+     "text": "Reservation: OPEN, GEN-EWS, OBC-NCL, SC, ST and PwD provisions per Government of India / JoSAA rules.",
+     "sources": []
+    },
+    {
+     "text": "Documents and reporting: category/income certificates as applicable, JoSAA allotment documents, and on-campus reporting/orientation per JoSAA and IITM circulars; check https://josaa.admissions.nic.in.",
+     "sources": []
+    },
+    {
+     "text": "Earlier report version: 2026 orientation listed for July 24-29, 2026 on the JoSAA profile; exact document checklist not fully listed in snippets.",
+     "sources": [
+      "https://josaa.admissions.nic.in/applicant/seatmatrix/InstProfile.aspx?instcd=110"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Fees",
+   "points": [
+    {
+     "text": "One-time fees (2026 admission batch, Indian nationals): Admission Rs 3,000 + Student Welfare Fund Rs 1,500 + Career Pathway Facility Charges Rs 9,500 + Alumni Services Fee Rs 7,000 = Rs 21,000.",
+     "sources": [
+      "https://fees.iitm.ac.in/assets/circular/fees_structure_2026_admission_ug_pg.pdf"
+     ]
+    },
+    {
+     "text": "Semester fees (2026 admission batch): Tuition Rs 1,00,000 + Enrolment Rs 1,500 + Medical Rs 1,500 + Seat Rent Rs 7,500 + Extra-Curricular Rs 2,000 + Student Wellness Rs 500 + Student Medical Insurance Premium (per annum basis in circular) Rs 2,402 = Rs 1,15,402.",
+     "sources": [
+      "https://fees.iitm.ac.in/assets/circular/fees_structure_2026_admission_ug_pg.pdf"
+     ]
+    },
+    {
+     "text": "Hostel: the July-Nov 2026 circular lists Rs 28,250 for new B.Tech/B.S./Dual Degree admissions (includes Rs 5,000 refundable deposit).",
+     "sources": [
+      "https://fees.iitm.ac.in/assets/circular/Hostel_fee_circular_for_jul_nov_2026.pdf"
+     ]
+    },
+    {
+     "text": "Hostel, continuing batches: mandatory charges Rs 15,750 in the Jan-May 2027 summary; optional fest fee Rs 7,500.",
+     "sources": []
+    },
+    {
+     "text": "Mess (Jul-Nov 2026, billed in advance per mess tender): Rs 18,879 non-veg / Rs 18,026 veg for 116 days.",
+     "sources": [
+      "https://fees.iitm.ac.in/assets/circular/Hostel_fee_circular_for_jul_nov_2026.pdf"
+     ]
+    },
+    {
+     "text": "Mess (secondary Jan-May 2027 table): Rs 19,855 non-veg / Rs 18,959 veg.",
+     "sources": []
+    },
+    {
+     "text": "Deposits: refundable caution/hostel deposit Rs 5,000.",
+     "sources": []
+    },
+    {
+     "text": "Waivers: SC/ST/PwD tuition fee exemption; General/OBC-NCL/EWS full tuition remission below Rs 1 lakh family income; 2/3 tuition remission for Rs 1 lakh to Rs 5 lakh family income.",
+     "sources": []
+    },
+    {
+     "text": "Scholarships and loans: PM-Vidyalaxmi Scheme referenced in fee circular.",
+     "sources": [
+      "https://fees.iitm.ac.in/assets/circular/fees_structure_2026_admission_ug_pg.pdf"
+     ]
+    },
+    {
+     "text": "SBI IIT Madras hostel loan account details are published in the hostel circular.",
+     "sources": [
+      "https://fees.iitm.ac.in/assets/circular/Hostel_fee_circular_for_jul_nov_2026.pdf"
+     ]
+    },
+    {
+     "text": "Earlier report version: institute-specific merit/MCM scholarship details not verified in snippets.",
+     "sources": []
+    },
+    {
+     "text": "Estimate (4-year B.Tech, Indian top band, before revisions), institute fees only, excluding hostel, mess and refundable deposits: Rs 21,000 + (8 x Rs 1,15,402) = Rs 9,44,216.",
+     "sources": []
+    },
+    {
+     "text": "Indicative 8-semester hostel (Jul-Nov 2026 rates): 8 x Rs 23,250 (excluding Rs 5,000 deposit) = Rs 1,86,000.",
+     "sources": []
+    },
+    {
+     "text": "Indicative 8-semester non-veg mess: 8 x Rs 18,879 = Rs 1,51,032.",
+     "sources": []
+    },
+    {
+     "text": "Hostel plus mess plus Rs 5,000 deposit: Rs 3,42,032.",
+     "sources": []
+    },
+    {
+     "text": "Combined 4-year indicative total (institute + hostel + non-veg mess + Rs 5,000 deposit): Rs 9,44,216 + Rs 3,42,032 = Rs 12,86,248 (secondary estimate; subject to semester revisions).",
+     "sources": []
+    }
+   ]
+  },
+  {
+   "title": "Placements",
+   "points": [
+    {
+     "text": "NIRF medians, 4-year UG (secondary NIRF compilation).",
+     "sources": []
+    },
+    {
+     "text": "2022-23: median Rs 16.63 lakh (496 of 639 placed; 77.6%).",
+     "sources": []
+    },
+    {
+     "text": "2023-24: median Rs 17.50 lakh (549 of 714 placed; 76.9%).",
+     "sources": []
+    },
+    {
+     "text": "2024-25: median Rs 17.78 lakh (631 of 781 placed; 80.8%).",
+     "sources": []
+    },
+    {
+     "text": "Earlier report version: 2021-22 median Rs 17.0 lakh (4-year UG, secondary NIRF compilation).",
+     "sources": []
+    },
+    {
+     "text": "Branch-wise figures below are from CPC reports (secondary compilation), B.Tech 2025-26, as median / average.",
+     "sources": []
+    },
+    {
+     "text": "CSE (2025-26): median Rs 44.5 lakh; average Rs 51.4 lakh.",
+     "sources": []
+    },
+    {
+     "text": "Electrical (2025-26): median Rs 33.5 lakh; average Rs 35.7 lakh.",
+     "sources": []
+    },
+    {
+     "text": "Aerospace (2025-26): median Rs 26.8 lakh; average Rs 39.0 lakh.",
+     "sources": []
+    },
+    {
+     "text": "Engineering Physics (2025-26): median Rs 22.6 lakh; average Rs 32.7 lakh.",
+     "sources": []
+    },
+    {
+     "text": "Chemical (2025-26): median Rs 21.1 lakh; average Rs 23.1 lakh.",
+     "sources": []
+    },
+    {
+     "text": "Metallurgical & Materials (2025-26): median Rs 20.9 lakh; average Rs 20.9 lakh.",
+     "sources": []
+    },
+    {
+     "text": "Mechanical (2025-26): median Rs 20.5 lakh; average Rs 22.0 lakh.",
+     "sources": []
+    },
+    {
+     "text": "Civil (2025-26): median Rs 20.2 lakh; average Rs 22.4 lakh.",
+     "sources": []
+    },
+    {
+     "text": "Ocean Engineering (2025-26): median Rs 16.5 lakh; average Rs 20.9 lakh.",
+     "sources": []
+    },
+    {
+     "text": "Highest package: not officially standardized across cycles in snippets; secondary media/CPC summaries cite about Rs 1.32 crore (2022-23 UG max).",
+     "sources": []
+    },
+    {
+     "text": "Rs 4.3 crore media-reported international PPO (2023-24).",
+     "sources": []
+    },
+    {
+     "text": "The 2025-26 overall peak has not been published.",
+     "sources": []
+    },
+    {
+     "text": "Earlier report version: highest package not found in verified official NIRF/placement data.",
+     "sources": []
+    },
+    {
+     "text": "Recruiters (secondary): 256 participating companies in 2023-24 (1,091 placed); sectors include software/AI, quant finance, consulting, core engineering and analytics.",
+     "sources": []
+    },
+    {
+     "text": "Earlier report version: recruiters not found as a verified complete list.",
+     "sources": []
+    },
+    {
+     "text": "Internships: exact institute-wide internship counts not verified in retrieved snippets.",
+     "sources": []
+    },
+    {
+     "text": "5-year UG NIRF median (reported under higher studies): Rs 17.0 lakh (2022-23).",
+     "sources": []
+    },
+    {
+     "text": "5-year UG NIRF median: Rs 19.4 lakh (2023-24).",
+     "sources": []
+    },
+    {
+     "text": "5-year UG NIRF 2024-25: median Rs 22.0 lakh; 259 of 306 placed, 44 in higher studies.",
+     "sources": []
+    },
+    {
+     "text": "Earlier report version: 5-year UG NIRF median Rs 18.9 lakh (2021-22).",
+     "sources": []
+    },
+    {
+     "text": "Startups: active incubation and entrepreneurship ecosystem (Discovery Campus startups, E-Summit, Pravartak); verified annual startup counts not in snippets.",
+     "sources": []
+    }
+   ]
+  },
+  {
+   "title": "Academics and Research",
+   "points": [
+    {
+     "text": "Faculty: secondary summaries report about 627-674 academic/faculty staff depending on year and definition; verify the current roster at https://www.iitm.ac.in.",
+     "sources": []
+    },
+    {
+     "text": "Student-faculty ratio: a secondary listing cites 16:1; official NIRF/institute breakdown not confirmed in snippets.",
+     "sources": []
+    },
+    {
+     "text": "Branch change: formally discontinued from the 2024 batch onwards under academic reforms (secondary report and M.Sc ordinance reference).",
+     "sources": [
+      "https://askiitm.com/insightful-reads/is-there-branch-change-at-iit-madras/"
+     ]
+    },
+    {
+     "text": "Minors: minor credits available across departments alongside electives and Interdisciplinary Dual Degrees (IDDD).",
+     "sources": []
+    },
+    {
+     "text": "Exchanges: international MoUs and exchange/study-abroad pathways exist; exact current partner counts not in snippets.",
+     "sources": []
+    },
+    {
+     "text": "Labs and library: departmental labs, central library, NPTEL, IITM Research Park and Bharat Semiconductor Research Centre.",
+     "sources": []
+    }
+   ]
+  },
+  {
+   "title": "Campus Life",
+   "points": [
+    {
+     "text": "Hostels: multi-storeyed on-campus hostels (including Mandakini, Sindhu, Pampa, Mahanadhi, Tamiraparani, Swarnamukhi and Tunga) with mandatory and optional charges.",
+     "sources": []
+    },
+    {
+     "text": "Mess: tender-based student dining system with veg and non-veg advance cycles.",
+     "sources": []
+    },
+    {
+     "text": "Clubs and fests: Saarang (cultural), Shaastra (tech) and E-Summit (entrepreneurship), plus technical and sports clubs.",
+     "sources": []
+    },
+    {
+     "text": "Medical: campus hospital/medical facility and student wellness/insurance covered under fees.",
+     "sources": []
+    },
+    {
+     "text": "Sports, safety and accessibility: detailed metrics not verified in search results.",
+     "sources": []
+    }
+   ]
+  },
+  {
+   "title": "Location",
+   "points": [
+    {
+     "text": "Nearest railway station: Kasturba Nagar MRTS/suburban station (about 750 m by road in a secondary guide).",
+     "sources": []
+    },
+    {
+     "text": "Guindy station: about 4.8 km.",
+     "sources": []
+    },
+    {
+     "text": "Long-distance hubs: Chennai Egmore (about 10.6 km) and Chennai Central (about 13.1 km).",
+     "sources": []
+    },
+    {
+     "text": "Airport: Chennai International Airport (MAA), about 12-15 km depending on route.",
+     "sources": []
+    },
+    {
+     "text": "Metro (Chennai Metro Blue Line): Little Mount about 3.4 km; Guindy about 6.9 km.",
+     "sources": []
+    },
+    {
+     "text": "Climate: tropical coastal, hot and humid for most of the year; detailed normals not in snippets.",
+     "sources": []
+    }
+   ]
+  },
+  {
+   "title": "Verdict",
+   "points": [
+    {
+     "text": "Opinion - strengths: consistent #1 NIRF Engineering standing in available editions, broad B.Tech/B.S./Dual Degree offerings, strong research and entrepreneurship ecosystem, and structured fee remissions.",
+     "sources": []
+    },
+    {
+     "text": "Opinion - watch-outs: branch change is discontinued for recent batches, so applicants should rank branches by genuine interest; verify semester fee revisions and CTC components.",
+     "sources": []
+    },
+    {
+     "text": "Opinion - who it suits: candidates seeking a top-tier central IIT with deep research, core engineering and interdisciplinary flexibility.",
+     "sources": []
+    },
+    {
+     "text": "Opinion - similar institutes: IIT Bombay, IIT Delhi, IIT Kanpur and IIT Kharagpur.",
+     "sources": []
+    }
+   ]
+  },
+  {
+   "title": "Data gaps and conflicts",
+   "points": [
+    {
+     "text": "NIRF 2026 was not verified directly from nirfindia.org; 2025 is used.",
+     "sources": []
+    },
+    {
+     "text": "Campus size conflicts slightly across sources (630 acres on the IITM history page vs 620 acres in secondary summaries).",
+     "sources": [
+      "https://www.iitm.ac.in/the-institute/about-iit-madras/history"
+     ]
+    },
+    {
+     "text": "Highest package and branch-wise CTC figures vary across secondary CPC/media summaries and must be distinguished from NIRF median salaries.",
+     "sources": []
+    },
+    {
+     "text": "Complete 2026 JoSAA seat matrix totals, medical restrictions and formal accessibility audits were not fully retrieved.",
+     "sources": []
+    },
+    {
+     "text": "Earlier report version: fee totals vary across secondary portals depending on whether refundable deposits, hostel, mess or annual insurance rounding are included.",
+     "sources": []
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "IIT Madras Official Website",
+   "url": "https://www.iitm.ac.in"
+  },
+  {
+   "title": "IIT Madras History (official)",
+   "url": "https://www.iitm.ac.in/the-institute/about-iit-madras/history"
+  },
+  {
+   "title": "IIT Madras 2026 Fees Circular (official)",
+   "url": "https://fees.iitm.ac.in/assets/circular/fees_structure_2026_admission_ug_pg.pdf"
+  },
+  {
+   "title": "IIT Madras Hostel Fee Circular Jul-Nov 2026 (official)",
+   "url": "https://fees.iitm.ac.in/assets/circular/Hostel_fee_circular_for_jul_nov_2026.pdf"
+  },
+  {
+   "title": "JoSAA 2026 IIT Madras Profile (official)",
+   "url": "https://josaa.admissions.nic.in/applicant/seatmatrix/InstProfile.aspx?instcd=110"
+  },
+  {
+   "title": "PIB Release on NIRF & QS WUR (official)",
+   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2163823"
+  },
+  {
+   "title": "NIRF 2025 Engineering Ranking",
+   "url": "https://www.nirfindia.org/Rankings/2025/EngineeringRanking.html"
+  },
+  {
+   "title": "IIT Madras UG Admissions Seat Matrix",
+   "url": "https://ugadmissions.iitm.ac.in/sea/seatmatrix.html"
+  },
+  {
+   "title": "IIT Madras B.S. IAT Admissions",
+   "url": "https://ugadmissions.iitm.ac.in/bsiat"
+  },
+  {
+   "title": "IIT Madras Press Release (NIRF & QS WUR 2026)",
+   "url": "https://www.iitm.ac.in/happenings/press-releases-and-coverages/celebrating-decade-excellence-iit-madras-tops-nirf-once"
+  },
+  {
+   "title": "IIT Madras - Wikipedia (secondary)",
+   "url": "https://en.wikipedia.org/wiki/IIT_Madras"
+  },
+  {
+   "title": "IITian Vibes Placements 2026-27 (secondary)",
+   "url": "https://iitianvibes.com/blog/iit-madras-placements-2026/"
+  },
+  {
+   "title": "MSM Unify Ranking 2026 (secondary)",
+   "url": "https://www.msmunify.com/in/college/iit-madras/ranking"
+  },
+  {
+   "title": "MSM Unify How to Reach (secondary)",
+   "url": "https://www.msmunify.com/in/college/iit-madras/how-to-reach"
+  },
+  {
+   "title": "AskIITM Branch Change Guide (secondary)",
+   "url": "https://askiitm.com/insightful-reads/is-there-branch-change-at-iit-madras/"
+  },
+  {
+   "title": "NIRFRank Profile (secondary)",
+   "url": "https://www.nirfrank.in/college/iit-madras-nirf-ranking"
+  },
+  {
+   "title": "Careers360 Seat Matrix (secondary)",
+   "url": "https://engineering.careers360.com/"
+  },
+  {
+   "title": "Vidyamandir Classes - Top IIT List, NIRF 2025 (secondary)",
+   "url": "https://vidyamandir.com/blog/iit-list/"
+  },
+  {
+   "title": "Shiksha - NIRF Government Engineering Colleges Ranking 2026 (secondary)",
+   "url": "https://www.shiksha.com/engineering/articles/nirf-government-engineering-colleges-rankings-2026-blogId-241609"
+  },
+  {
+   "title": "TalentGro - IIT Madras Profile (secondary)",
+   "url": "https://talentg.io/college-finder/indian-institute-of-technology-madras"
+  },
+  {
+   "title": "Polaris Campus - NIRF Engineering Ranking 2026 (secondary)",
+   "url": "https://polariscampus.com/blogs/nirf-engineering-ranking-2026/"
+  },
+  {
+   "title": "JEEInfo - IIT Madras (secondary)",
+   "url": "https://www.jeeinfo.in/colleges/iit-madras/"
+  },
+  {
+   "title": "IITian Vibes - Hostel Guide (secondary)",
+   "url": "https://iitianvibes.com/blog/iit-hostel-survival-fresher-guide-campus-life-tips/"
+  },
+  {
+   "title": "Cracku - IIT Madras Placements 2026 (secondary)",
+   "url": "https://cracku.in/iit-madras-placements-2026/"
+  },
+  {
+   "title": "Cracku - IIT Madras Average Package 2026 (secondary)",
+   "url": "https://cracku.in/iit-madras-average-package-2026/"
+  }
+ ]
+}
