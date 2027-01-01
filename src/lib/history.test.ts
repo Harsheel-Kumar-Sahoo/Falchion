@@ -36,6 +36,19 @@ describe('closing rank history', () => {
   });
 });
 
+describe('JoSAA and CSAB together', () => {
+  const both: Cutoffs = { ...data, rows: [...data.rows, [0, 0, 'AI', 'OPEN', 'Gender-Neutral', 'CSAB', 2026, 1, 900]] };
+
+  it('lists CSAB rounds after JoSAA rounds', () => {
+    const { years } = history(both, choice('SAMPLE A'), profile, {});
+    expect(years[0].rounds.map((r) => `${r.counselling} ${r.round}`)).toEqual(['JoSAA 1', 'JoSAA 2', 'CSAB 1']);
+  });
+
+  it('keeps CSAB ranks out of a JoSAA mock round', () => {
+    expect(mockRound(both, [choice('SAMPLE A')], profile, {}, 2026, 1)[0].outcome).toBe('past');
+  });
+});
+
 describe('mock round', () => {
   const list = [choice('SAMPLE A'), choice('SAMPLE B')];
 

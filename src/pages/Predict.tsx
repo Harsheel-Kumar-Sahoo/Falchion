@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react';
 import { Link } from 'react-router';
 import OptionCard from '../components/OptionCard';
 import RankFields from '../components/RankFields';
+import RoundPicker, { type Round } from '../components/RoundPicker';
 import { FINAL_ROUND } from '../config/prediction';
 import extraBranches from '../data/programme_branches_extra.json';
 import infoData from '../data/institute_info.json';
@@ -30,6 +31,8 @@ export default function Predict() {
   const [submitted, setSubmitted] = useState(() => Boolean(saved.profile.homeState && saved.profile.main.common));
   const [onlyMine, setOnlyMine] = useState(saved.ranking[0] === 'interest');
   const [limit, setLimit] = useState(PAGE);
+  const [when, setWhen] = useState<Round | null>(null); // null = latest ranks
+  const [picking, setPicking] = useState(false);
   const profile = saved.profile;
 
   useEffect(() => {
@@ -49,7 +52,10 @@ export default function Predict() {
     setSubmitted(false);
   };
 
-  const result = submitted && data ? predict(data, profile, STATES_BY_INSTITUTE) : null;
+  const inRound = (r: Cutoffs['rows'][number]) =>
+    !when || (r[5] === when.counselling && r[6] === when.year && r[7] === when.round);
+  const result =
+    submitted && data ? predict(when ? { ...data, rows: data.rows.filter(inRound) } : data, profile, STATES_BY_INSTITUTE) : null;
   const branch = (o: Option) => branchOf.get(o.programme) ?? '';
   const eligible = result?.options.filter((o) => !onlyMine || !mine.length || mine.includes(branch(o)));
   const shown = eligible && rankOptions(eligible.map((o) => ({ ...o, branchId: branch(o) })), saved.ranking, mine, INFO, saved);
@@ -64,7 +70,10 @@ export default function Predict() {
   const inList = new Set(saved.choices.map((c) => c.id));
   const toggle = (o: Option) => {
     const id = choiceId(o);
-    const { institute, programme, counselling, band, median, seat, quota } = o;
+    // Save the latest rank and chance, even while an earlier round is on screen
+    const current =
+      when && data ? predict(data, profile, STATES_BY_INSTITUTE).options.find((x) => choiceId(x) === id) ?? o : o;
+    const { institute, programme, counselling, band, median, seat, quota } = current;
     setChoices(
       inList.has(id)
         ? saved.choices.filter((c) => c.id !== id)
@@ -147,12 +156,26 @@ export default function Predict() {
             <div className="flex flex-wrap gap-3">
               <Link to="/priorities" className="btn btn-secondary">Change priorities</Link>
               {!mine.length && <Link to="/quiz" className="btn btn-secondary">Take the quiz</Link>}
+              <button
+                type="button"
+                aria-expanded={picking}
+                className={`btn ${when ? 'btn-primary' : 'btn-secondary'}`}
+                onClick={() => setPicking(!picking)}
+              >
+                Closing rank by year
+              </button>
             </div>
+            {picking && data && (
+              <RoundPicker rows={data.rows} value={when} onChange={(r) => { setWhen(r); setLimit(PAGE); }} />
+            )}
           </div>
           <p className="border-l-2 border-gold pl-4">
-            Based on closing ranks up to {latestYear} round {latestRound}. Past cutoffs do not guarantee admission.
+            {when
+              ? `Showing ${when.counselling} ${when.year} Round ${when.round} closing ranks. The list and seat chance follow this round.`
+              : `Based on closing ranks up to ${latestYear} round ${latestRound}.`}{' '}
+            Past cutoffs do not guarantee admission.
           </p>
-          {early && (
+          {early && !when && (
             <p role="alert" className="card">
               {latestYear} had {FINAL_ROUND[latestYear]} rounds and this data stops at round {latestRound}. Closing ranks
               often move in later rounds, so some colleges may be missing or look harder to get than they were.

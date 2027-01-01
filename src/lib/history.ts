@@ -1,4 +1,4 @@
-/** Closing ranks of one saved choice, round by round, and a practice allotment round. */
+/** Closing ranks of one saved choice, by year, counselling and round, and a practice allotment round. */
 import { quotaAllows, rankFor, type Cutoffs, type Profile, type Row } from './predict';
 import type { Choice } from './preferences';
 
@@ -15,13 +15,14 @@ export interface SeatRank {
 
 export interface YearRanks {
   year: number;
-  rounds: { round: number; seats: SeatRank[] }[];
+  rounds: { counselling: Choice['counselling']; round: number; seats: SeatRank[] }[];
 }
 
+/** Rows for this institute and programme, in both JoSAA and CSAB. */
 function rowsOf(data: Cutoffs, c: Wanted) {
   const i = data.institutes.indexOf(c.institute);
   const p = data.programmes.indexOf(c.programme);
-  const rows = data.rows.filter((r) => r[0] === i && r[1] === p && r[5] === c.counselling);
+  const rows = data.rows.filter((r) => r[0] === i && r[1] === p);
   return { rows, hasGoa: data.rows.some((r) => r[0] === i && r[2] === 'GO') };
 }
 
@@ -35,6 +36,9 @@ function myRank(row: Row, institute: string, profile: Profile, states: States, h
 const order = (s: SeatRank) => (s.seat.startsWith('OPEN') ? 0 : 2) + (/female/i.test(s.gender) ? 1 : 0);
 
 const seatOf = (row: Row, rank?: number): SeatRank => ({ quota: row[2], seat: row[3], gender: row[4], closing: row[8], rank });
+
+/** JoSAA comes before CSAB, which runs after it. */
+const byTime = (a: Row, b: Row) => a[6] - b[6] || (a[5] === b[5] ? a[7] - b[7] : a[5] === 'JoSAA' ? -1 : 1);
 
 /**
  * Every seat you can take. If your rank details are not filled in (or none fits),
@@ -51,11 +55,11 @@ export function history(data: Cutoffs, choice: Wanted, profile: Profile, states:
   }
 
   const years: YearRanks[] = [];
-  for (const { row, rank } of [...picked].sort((a, b) => a.row[6] - b.row[6] || a.row[7] - b.row[7])) {
+  for (const { row, rank } of [...picked].sort((a, b) => byTime(a.row, b.row))) {
     let year = years.find((y) => y.year === row[6]);
     if (!year) years.push((year = { year: row[6], rounds: [] }));
-    let round = year.rounds.find((r) => r.round === row[7]);
-    if (!round) year.rounds.push((round = { round: row[7], seats: [] }));
+    let round = year.rounds.find((r) => r.counselling === row[5] && r.round === row[7]);
+    if (!round) year.rounds.push((round = { counselling: row[5], round: row[7], seats: [] }));
     round.seats.push(seatOf(row, rank));
   }
   for (const y of years) for (const r of y.rounds) r.seats.sort((a, b) => order(a) - order(b));
@@ -86,7 +90,7 @@ export function mockRound(data: Cutoffs, choices: Choice[], profile: Profile, st
     if (done) return { choice, outcome: 'not-reached' };
     const { rows, hasGoa } = rowsOf(data, choice);
     const seats = rows
-      .filter((r) => r[6] === year && r[7] === round)
+      .filter((r) => r[5] === choice.counselling && r[6] === year && r[7] === round)
       .map((r) => seatOf(r, myRank(r, choice.institute, profile, states, hasGoa)))
       .filter((s) => s.rank !== undefined)
       .sort((a, b) => order(a) - order(b));
