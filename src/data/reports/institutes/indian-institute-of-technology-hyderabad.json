@@ -1,0 +1,629 @@
+{
+ "slug": "indian-institute-of-technology-hyderabad",
+ "updated": "2027-01-01",
+ "summary": "Indian Institute of Technology Hyderabad is a public technical university and Institute of National Importance, a second-generation IIT established in 2008. Its permanent campus is at Kandi, Sangareddy district, in Telangana, west of central Hyderabad. It ranked 7th in NIRF 2025 Engineering with a score of 72.31.",
+ "image": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/IIT_Hyderabad.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+  "page": "https://commons.wikimedia.org/wiki/File:IIT_Hyderabad.png",
+  "alt": "IIT Hyderabad new block building with lawns and lamp posts, February 2020",
+  "author": "Branstarx3",
+  "license": "CC BY-SA 4.0"
+ },
+ "sections": [
+  {
+   "title": "Summary",
+   "points": [
+    {
+     "text": "Type: Public technical university (Institute of National Importance under the Institutes of Technology Act).",
+     "sources": []
+    },
+    {
+     "text": "City: Kandi (near Sangareddy), Hyderabad metropolitan area.",
+     "sources": []
+    },
+    {
+     "text": "State: Telangana.",
+     "sources": []
+    },
+    {
+     "text": "Founding year: 2008.",
+     "sources": []
+    },
+    {
+     "text": "Campus size: 576 acres land area (599.16 acres total campus area in sustainability disclosure; 270 acres green area reported for 2024-25; secondary).",
+     "sources": []
+    },
+    {
+     "text": "Earlier report version: campus size was given as Not found in verified official snippets (check https://iith.ac.in/ and annual reports at https://iith.ac.in/reports/).",
+     "sources": [
+      "https://iith.ac.in/",
+      "https://iith.ac.in/reports/"
+     ]
+    },
+    {
+     "text": "Official website: https://iith.ac.in/",
+     "sources": [
+      "https://iith.ac.in/"
+     ]
+    },
+    {
+     "text": "NIRF Engineering rank: 7 with score 72.31 (NIRF 2025; NIRF 2026 official listing not confirmed in retrieved snippets).",
+     "sources": []
+    },
+    {
+     "text": "Tuition: Rs. 1,00,000 per semester for General/EWS/OBC-NCL (UG, July-December 2026 fee schedule; SC/ST/PwD tuition fee Rs. 0).",
+     "sources": [
+      "https://iith.ac.in/academics/assets/files/fee/2026/jan-jun-2026/Fee_Structure_Jul-Dec2026Semester_15.05-1.pdf"
+     ]
+    },
+    {
+     "text": "Median salary: Rs. 21,00,000 per annum (UG 4-year NIRF 2025 report for the 2023-24 graduating batch); Rs. 18,87,000 cited in secondary NIRF 2026 cycle notes for 2024-25.",
+     "sources": []
+    }
+   ]
+  },
+  {
+   "title": "Overview",
+   "points": [
+    {
+     "text": "History: began functioning on August 18, 2008 from a temporary campus at Ordnance Factory Medak, with Prof. U. B. Desai as founding director.",
+     "sources": []
+    },
+    {
+     "text": "Formally recognised under the Institutes of Technology Act amendments (2011/2012).",
+     "sources": []
+    },
+    {
+     "text": "Established with technical and financial assistance from the Government of Japan.",
+     "sources": []
+    },
+    {
+     "text": "Moved in July 2015 to its permanent campus at Kandi, Sangareddy (PIN 502284/502285).",
+     "sources": []
+    },
+    {
+     "text": "Setting: semi-rural/peri-urban corridor west of Hyderabad.",
+     "sources": []
+    },
+    {
+     "text": "Size: planned long-term capacity of 20,000 students and 6,140+ students on roll (secondary brochure reference).",
+     "sources": []
+    },
+    {
+     "text": "Earlier report version: academic disclosures highlight interdisciplinary teaching, fractal academics and Japanese collaboration heritage alongside a growing research and startup ecosystem.",
+     "sources": []
+    }
+   ]
+  },
+  {
+   "title": "Rankings",
+   "points": [
+    {
+     "text": "NIRF Engineering 2025: rank 7, score 72.31 (TLR 88.02, RPC 61.39, GO 79.20, OI 54.39; secondary compilation). NIRF 2026 not confirmed as published, so 2025 is used as latest.",
+     "sources": []
+    },
+    {
+     "text": "NIRF Engineering 2024: rank 8, score 71.55 (secondary compilation).",
+     "sources": []
+    },
+    {
+     "text": "NIRF Engineering 2023: rank 8, score 70.28 (secondary compilation).",
+     "sources": []
+    },
+    {
+     "text": "NIRF Engineering 2022: rank 9, score 68.03 (secondary compilation).",
+     "sources": []
+    },
+    {
+     "text": "NIRF Engineering 2021: rank 8, score 68.69 (secondary compilation).",
+     "sources": []
+    },
+    {
+     "text": "NIRF 2025 Overall (secondary): rank 12, score 67.04.",
+     "sources": []
+    },
+    {
+     "text": "NIRF 2025 Research (secondary): rank 15, score 60.15.",
+     "sources": []
+    },
+    {
+     "text": "NIRF 2025 Innovation (secondary): rank 6.",
+     "sources": []
+    },
+    {
+     "text": "QS World University Rankings 2026: 664 (Asia 320 in 2025; India 17 in 2025-2026) (secondary).",
+     "sources": []
+    },
+    {
+     "text": "Accreditations: statutory Institute of National Importance; AIU member.",
+     "sources": []
+    },
+    {
+     "text": "No NAAC result listed on the NAAC dashboard as of November 15, 2026 (secondary).",
+     "sources": []
+    },
+    {
+     "text": "NBA cycle details: Not found in retrieved snippets (check https://iith.ac.in/reports/).",
+     "sources": [
+      "https://iith.ac.in/reports/"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Programmes",
+   "points": [
+    {
+     "text": "Official academic listings cover B.Tech and B.Des undergraduate programmes, plus M.Sc., M.Tech, M.A., M.Des, MBA and Ph.D. programmes.",
+     "sources": [
+      "https://iith.ac.in/academics/"
+     ]
+    },
+    {
+     "text": "Programmes run across 18 departments, 1 Centre for Interdisciplinary Programs and the Greenko School of Sustainability.",
+     "sources": []
+    },
+    {
+     "text": "B.S. and B.Arch intakes are not confirmed in retrieved snippets.",
+     "sources": []
+    },
+    {
+     "text": "2026 JoSAA total seat matrix (secondary compilation): 705 seats across 15 four-year B.Tech programmes (564 Gender-Neutral, 141 Female-only including 101 supernumerary).",
+     "sources": []
+    },
+    {
+     "text": "B.Des uses a separate route.",
+     "sources": []
+    },
+    {
+     "text": "Artificial Intelligence: 30 seats in 2026 (secondary portal table; verify exact JoSAA 2026 PDF/profile).",
+     "sources": []
+    },
+    {
+     "text": "Biomedical Engineering: 25 seats in 2026 (secondary portal table; verify exact JoSAA 2026 PDF/profile).",
+     "sources": []
+    },
+    {
+     "text": "Chemical Engineering: 40 seats in 2026 (secondary portal table; verify exact JoSAA 2026 PDF/profile).",
+     "sources": []
+    },
+    {
+     "text": "Civil Engineering: 35 seats in 2026 (secondary portal table; verify exact JoSAA 2026 PDF/profile).",
+     "sources": []
+    },
+    {
+     "text": "Computer Science and Engineering: 100 seats in 2026 (secondary portal table; verify exact JoSAA 2026 PDF/profile).",
+     "sources": []
+    },
+    {
+     "text": "Electrical Engineering: 80 seats in 2026 (secondary portal table; verify exact JoSAA 2026 PDF/profile).",
+     "sources": []
+    },
+    {
+     "text": "Mechanical Engineering: 70 seats in 2026 (secondary portal table; verify exact JoSAA 2026 PDF/profile).",
+     "sources": []
+    },
+    {
+     "text": "Materials Science and Metallurgical Engineering: 30 seats in 2026 (secondary portal table; verify exact JoSAA 2026 PDF/profile).",
+     "sources": []
+    },
+    {
+     "text": "Mathematics and Computing: 40 seats in 2026 (secondary portal table; verify exact JoSAA 2026 PDF/profile).",
+     "sources": []
+    },
+    {
+     "text": "Biotechnology and Bioinformatics: 30 seats in 2026 (secondary portal table; verify exact JoSAA 2026 PDF/profile).",
+     "sources": []
+    },
+    {
+     "text": "Engineering Science: 25 seats in 2026 (secondary portal table; verify exact JoSAA 2026 PDF/profile).",
+     "sources": []
+    },
+    {
+     "text": "Integrated M.Tech in ECE: 40 seats in 2026 (secondary portal table; verify exact JoSAA 2026 PDF/profile).",
+     "sources": []
+    },
+    {
+     "text": "Sum of listed branch rows: 565 seats, which does not reconcile to 705 without the remaining 3 programmes and supernumerary/pool splits.",
+     "sources": [
+      "https://josaa.admissions.nic.in/applicant/seatmatrix/InstProfile.aspx?instcd=107"
+     ]
+    },
+    {
+     "text": "Duration: 4 years for B.Tech and B.Des; 5 years for Integrated M.Tech in ECE.",
+     "sources": []
+    },
+    {
+     "text": "Medical restrictions: the JoSAA institute profile states no gender-based or physical/neurological handicap restrictions for listed engineering departments; standard JoSAA medical fitness verification still applies.",
+     "sources": [
+      "https://josaa.admissions.nic.in/applicant/seatmatrix/InstProfile.aspx?instcd=107"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Admissions",
+   "points": [
+    {
+     "text": "Exam: JEE (Advanced) for B.Tech via JoSAA; design admission uses UCEED/institute design rules.",
+     "sources": []
+    },
+    {
+     "text": "Counselling: JoSAA (CSAB applies to the NIT+ system, not IIT seat allocation).",
+     "sources": []
+    },
+    {
+     "text": "Quotas and reservation: All-India seat allocation with GEN, GEN-EWS, OBC-NCL, SC, ST and PwD reservations and female-only/supernumerary pools.",
+     "sources": []
+    },
+    {
+     "text": "Documents and reporting: JoSAA online document upload, seat acceptance fee payment, category/PwD certificates in prescribed format, medical fitness certificate, Class X/XII marksheets and certificates, and institute registration/physical reporting.",
+     "sources": []
+    }
+   ]
+  },
+  {
+   "title": "Fees",
+   "points": [
+    {
+     "text": "One-time fee: Rs. 19,000 (Joining fee Rs. 7,000; Student Activity Funds Rs. 6,000; refundable Security Deposit Rs. 6,000).",
+     "sources": [
+      "https://iith.ac.in/academics/assets/files/fee/2026/jan-jun-2026/Fee_Structure_Jul-Dec2026Semester_15.05-1.pdf"
+     ]
+    },
+    {
+     "text": "Semester tuition: Rs. 1,00,000 (General/EWS/OBC-NCL); Rs. 0 (SC/ST/PwD).",
+     "sources": [
+      "https://iith.ac.in/academics/assets/files/fee/2026/jan-jun-2026/Fee_Structure_Jul-Dec2026Semester_15.05-1.pdf"
+     ]
+    },
+    {
+     "text": "Other semester charges (July-December 2026): registration/exam/gymkhana/medical/IT/sports/lab/transport/health check-up Rs. 14,675; Student Welfare Fund Rs. 1,000.",
+     "sources": [
+      "https://iith.ac.in/academics/assets/files/fee/2026/jan-jun-2026/Fee_Structure_Jul-Dec2026Semester_15.05-1.pdf"
+     ]
+    },
+    {
+     "text": "Hostel: Rs. 18,000 per semester.",
+     "sources": [
+      "https://iith.ac.in/academics/assets/files/fee/2026/jan-jun-2026/Fee_Structure_Jul-Dec2026Semester_15.05-1.pdf"
+     ]
+    },
+    {
+     "text": "Mess: Rs. 130 per day for 111 days in July-December 2026 (Rs. 14,430; mid-semester break days billed separately).",
+     "sources": [
+      "https://iith.ac.in/academics/assets/files/fee/2026/jan-jun-2026/Fee_Structure_Jul-Dec2026Semester_15.05-1.pdf"
+     ]
+    },
+    {
+     "text": "Medical insurance: Rs. 1,888 per annum.",
+     "sources": [
+      "https://iith.ac.in/academics/assets/files/fee/2026/jan-jun-2026/Fee_Structure_Jul-Dec2026Semester_15.05-1.pdf"
+     ]
+    },
+    {
+     "text": "SC/ST assistance (JoSAA institute profile): pocket money Rs. 250/month and licence/dining refunds per eligibility.",
+     "sources": [
+      "https://josaa.admissions.nic.in/applicant/seatmatrix/InstProfile.aspx?instcd=107"
+     ]
+    },
+    {
+     "text": "GEN/GEN-EWS/OBC assistance (JoSAA institute profile): pocket money Rs. 1,000/month under listed assistance.",
+     "sources": [
+      "https://josaa.admissions.nic.in/applicant/seatmatrix/InstProfile.aspx?instcd=107"
+     ]
+    },
+    {
+     "text": "Scholarships and loans: MCM/institute scholarships and bank/Vidyalakshmi loans apply (check https://iith.ac.in/academics/).",
+     "sources": [
+      "https://iith.ac.in/academics/"
+     ]
+    },
+    {
+     "text": "Earlier report version: tuition waivers for SC/ST/PwD and income-linked remission per MoE/IIT norms; exact current remission slabs not confirmed in retrieved snippets.",
+     "sources": [
+      "https://iith.ac.in/academics/"
+     ]
+    },
+    {
+     "text": "4-year estimate (General/EWS/OBC-NCL hostel resident, July-December 2026 rates held constant): one-time fee Rs. 19,000.",
+     "sources": []
+    },
+    {
+     "text": "Recurring semester non-mess items: 1,00,000 + 14,675 + 1,000 + 18,000 = 1,33,675 x 8 = Rs. 10,69,400.",
+     "sources": []
+    },
+    {
+     "text": "Mess estimate: 14,430 x 8 = Rs. 1,15,440.",
+     "sources": []
+    },
+    {
+     "text": "Medical insurance: 1,888 x 4 = Rs. 7,552.",
+     "sources": []
+    },
+    {
+     "text": "Total: 19,000 + 10,69,400 + 1,15,440 + 7,552 = Rs. 12,11,392 (excludes future fee revisions, break dining, travel and personal expenses).",
+     "sources": []
+    }
+   ]
+  },
+  {
+   "title": "Placements",
+   "points": [
+    {
+     "text": "NIRF UG 4-year figures are secondary compilations; do not mix them with placement-cell averages.",
+     "sources": []
+    },
+    {
+     "text": "2021-22: median Rs. 20,00,000; 237 placed of 268 graduated in minimum time (88.4%); 21 higher studies.",
+     "sources": []
+    },
+    {
+     "text": "2022-23: median Rs. 21,00,000; 274 placed of 300 graduated in minimum time (91.3%); 22 higher studies.",
+     "sources": []
+    },
+    {
+     "text": "2023-24: median Rs. 21,00,000; 314 placed of 413 graduated in minimum time (76.0%); 37 higher studies.",
+     "sources": []
+    },
+    {
+     "text": "2024-25 (secondary NIRF 2026 cycle notes): median Rs. 18,87,000; 376 placed; 48 higher studies.",
+     "sources": []
+    },
+    {
+     "text": "2025-26 drive (placement-cell/secondary, average/CTC basis): 639 placed of 910 registered; 659 offers; 120 PPOs; 46 international offers.",
+     "sources": []
+    },
+    {
+     "text": "2025-26 highest package: Rs. 2.62 crore per annum; reported overall average Rs. 24.06 LPA.",
+     "sources": []
+    },
+    {
+     "text": "Branch-wise figures: department-audited branch medians are not consistently published; secondary portals report varying averages by branch.",
+     "sources": []
+    },
+    {
+     "text": "Earlier report version: secondary portals reported varying averages across CSE, AI, EE, Civil and Bioengineering.",
+     "sources": []
+    },
+    {
+     "text": "Internships (secondary 2025-26 summary): 375 placed of 627 registered; average monthly stipend Rs. 95,000.",
+     "sources": []
+    },
+    {
+     "text": "Startups: 323 startups initiated through incubation centres as of March 31, 2025 (annual report reference).",
+     "sources": [
+      "https://iith.ac.in/assets/files/Annual-Reports/Annual_Report_2024_25_English_Version.pdf"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Academics and Research",
+   "points": [
+    {
+     "text": "Office of Career Services 2026-27 brochure: 330+ faculty, 1:17 student ratio, 500+ labs and 5,040+ projects.",
+     "sources": [
+      "https://ocs.iith.ac.in/IITH_IB_26-27.pdf"
+     ]
+    },
+    {
+     "text": "NIRF 2025 overall report compilation: 321 faculty and 13.3:1 student-faculty ratio (4,271 students / 321 faculty).",
+     "sources": []
+    },
+    {
+     "text": "Branch change: discontinued from academic year 2021 (JoSAA institute profile).",
+     "sources": [
+      "https://josaa.admissions.nic.in/applicant/seatmatrix/InstProfile.aspx?instcd=107"
+     ]
+    },
+    {
+     "text": "Calendar: semester system (July-April, two semesters of about 16 weeks).",
+     "sources": []
+    },
+    {
+     "text": "Fractal academics, minors/honours/double majors (e.g., Civil Engineering) and external minors (12 credits in Electrical Engineering).",
+     "sources": []
+    },
+    {
+     "text": "International exchanges, Technology Research Park (19,560 sq. m.), Tinkerer's Lab and Knowledge Resource Centre.",
+     "sources": []
+    },
+    {
+     "text": "Earlier report version: interdisciplinary electives, research centres and central library facilities are active; exact current course caps require checking https://iith.ac.in/academics/.",
+     "sources": [
+      "https://iith.ac.in/academics/"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Campus Life",
+   "points": [
+    {
+     "text": "Hostels: 23 hostel blocks reported (secondary guide).",
+     "sources": []
+    },
+    {
+     "text": "Facilities: dining halls, solar water heating/lighting, recreation/TV rooms, indoor activity spaces and banking services.",
+     "sources": []
+    },
+    {
+     "text": "Events: ELAN & etaVision (techno-cultural fest), MILAN (inter-hostel competition), DIESTA and Inter-IIT meets.",
+     "sources": []
+    },
+    {
+     "text": "Earlier report version: student gymkhana, technical/cultural clubs and sports facilities.",
+     "sources": []
+    },
+    {
+     "text": "Medical: 24x7 medical support with ACLS ambulance and an exclusive vehicle for PwD students (JoSAA institute profile).",
+     "sources": [
+      "https://josaa.admissions.nic.in/applicant/seatmatrix/InstProfile.aspx?instcd=107"
+     ]
+    },
+    {
+     "text": "Earlier report version: 24x7 pharmacy support, visiting specialists and nearby Sangareddy care.",
+     "sources": []
+    },
+    {
+     "text": "Earlier report version: campus security and accessibility specifics should be verified on https://iith.ac.in/.",
+     "sources": [
+      "https://iith.ac.in/"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Location",
+   "points": [
+    {
+     "text": "Railway and metro: Hyderabad rail/MMTS and metro nodes require onward road/bus travel to Kandi.",
+     "sources": []
+    },
+    {
+     "text": "Earlier report version: connections such as Miyapur/Lingampally.",
+     "sources": []
+    },
+    {
+     "text": "Airport: Rajiv Gandhi International Airport (Hyderabad), about 64 km from campus (secondary).",
+     "sources": []
+    },
+    {
+     "text": "Earlier report version: the airport connects via Outer Ring Road and NH-65 corridors.",
+     "sources": []
+    },
+    {
+     "text": "Climate: semi-arid Deccan with hot summers, monsoon rains and mild winters.",
+     "sources": []
+    }
+   ]
+  },
+  {
+   "title": "Verdict",
+   "points": [
+    {
+     "text": "Opinion - strengths: strong NIRF Engineering standing (rank 7 in 2025), modern Kandi campus with Japanese collaboration heritage, active incubation/research ecosystem and competitive computing/AI outcomes.",
+     "sources": []
+    },
+    {
+     "text": "Opinion - watch-outs: distance from central Hyderabad hubs, discontinued branch change, and differences between secondary placement averages and NIRF median disclosures.",
+     "sources": []
+    },
+    {
+     "text": "Opinion - who it suits: applicants focused on engineering, AI/computing or research-oriented interdisciplinary study who accept fixed branch allocation.",
+     "sources": []
+    },
+    {
+     "text": "Opinion - similar institutes: IIT Guwahati, IIT Indore and IIT Gandhinagar (based on peer positioning, not verified parity).",
+     "sources": []
+    }
+   ]
+  },
+  {
+   "title": "Data gaps and conflicts",
+   "points": [
+    {
+     "text": "NIRF 2026 official PDFs were not directly confirmed on nirfindia.org; NIRF 2025 is used as latest.",
+     "sources": []
+    },
+    {
+     "text": "Faculty count and ratio conflict: 330+ faculty and 1:17 (OCS 2026-27 brochure) vs 321 faculty and 13.3:1 (NIRF 2025 report compilation).",
+     "sources": [
+      "https://ocs.iith.ac.in/IITH_IB_26-27.pdf"
+     ]
+    },
+    {
+     "text": "Branch-wise 2026 seat table rows sum to 565 vs the 705 total JoSAA 2026 headline (secondary).",
+     "sources": []
+    },
+    {
+     "text": "Branch change conflict: a secondary portal mentions above 8.0 CPI after semester 2, whereas the JoSAA 2026 profile states it was discontinued from academic year 2021.",
+     "sources": [
+      "https://josaa.admissions.nic.in/applicant/seatmatrix/InstProfile.aspx?instcd=107"
+     ]
+    },
+    {
+     "text": "Campus size (576 acres land vs 599.16 acres total in sustainability data) and exact B.S./B.Arch status require verification on https://iith.ac.in/.",
+     "sources": [
+      "https://iith.ac.in/"
+     ]
+    },
+    {
+     "text": "Earlier report version: secondary placement portals conflict on branch averages and mix CTC averages with NIRF median salaries; rely on official NIRF disclosures for cross-institute medians.",
+     "sources": []
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "IIT Hyderabad Academic Office",
+   "url": "https://iith.ac.in/academics/"
+  },
+  {
+   "title": "IIT Hyderabad Rankings and Reports",
+   "url": "https://iith.ac.in/reports/"
+  },
+  {
+   "title": "Office of Career Services, IIT Hyderabad 2026-27 Brochure",
+   "url": "https://ocs.iith.ac.in/IITH_IB_26-27.pdf"
+  },
+  {
+   "title": "IIT Hyderabad Fee Structure (July-December 2026 PDF)",
+   "url": "https://iith.ac.in/academics/assets/files/fee/2026/jan-jun-2026/Fee_Structure_Jul-Dec2026Semester_15.05-1.pdf"
+  },
+  {
+   "title": "IIT Hyderabad Annual Report 2024-25 PDF",
+   "url": "https://iith.ac.in/assets/files/Annual-Reports/Annual_Report_2024_25_English_Version.pdf"
+  },
+  {
+   "title": "IIT Hyderabad Faculty Orientation Document 2025 PDF",
+   "url": "https://iith.ac.in/dofa/assets/files/Faculty-Orientation-Document-2025.pdf"
+  },
+  {
+   "title": "JoSAA Institute Profile (IIT Hyderabad)",
+   "url": "https://josaa.admissions.nic.in/applicant/seatmatrix/InstProfile.aspx?instcd=107"
+  },
+  {
+   "title": "Careers360 JoSAA Seat Matrix 2026 (secondary)",
+   "url": "https://engineering.careers360.com/articles/josaa-seat-matrix"
+  },
+  {
+   "title": "ConfirmCollege IIT Hyderabad Courses (secondary)",
+   "url": "https://www.confirmcollege.in/engineering/colleges/iit-hyderabad/courses"
+  },
+  {
+   "title": "Jagran Josh NIRF Ranking 2026 (secondary)",
+   "url": "https://www.jagranjosh.com/articles/iit-hyderabad-nirf-ranking-2026-year-wise-trend-analysis-parameter-scores-top-10-college-comparison-1800019997-1"
+  },
+  {
+   "title": "NIRFRank IIT Hyderabad Profile (secondary)",
+   "url": "https://www.nirfrank.in/college/indian-institute-of-technology-hyderabad-nirf-ranking"
+  },
+  {
+   "title": "Expertie IIT Hyderabad Profile (secondary)",
+   "url": "https://expertie.com/university/indian-institute-of-technology-hyderabad/"
+  },
+  {
+   "title": "IITian Vibes Campus Guide (secondary)",
+   "url": "https://iitianvibes.com/blog/iit-hyderabad-campus-guide/"
+  },
+  {
+   "title": "Wikipedia IIT Hyderabad (secondary)",
+   "url": "https://en.wikipedia.org/wiki/IIT_Hyderabad"
+  },
+  {
+   "title": "Matrix Education JoSAA 2026 Seat Matrix (secondary)",
+   "url": "https://www.matrixedu.in/blog/jee-advanced-iit-seat-matrix/"
+  },
+  {
+   "title": "Careers360 IIT Hyderabad Placements (secondary)",
+   "url": "https://www.careers360.com/university/indian-institute-of-technology-hyderabad/placement"
+  },
+  {
+   "title": "Shiksha IIT Hyderabad Placements (secondary)",
+   "url": "https://www.shiksha.com/college/iit-hyderabad-indian-institute-of-technology-32726/placement"
+  }
+ ]
+}
