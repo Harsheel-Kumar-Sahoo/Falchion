@@ -2,7 +2,7 @@
 import { createContext, useContext, useEffect, useState, type ReactNode } from 'react';
 import { EMPTY_PROFILE, type Profile } from './predict';
 import type { Choice } from './preferences';
-import { completeOrder, DEFAULT_ORDER, type Criterion, type InstituteType } from './ranking';
+import { completeOrder, DEFAULT_ORDER, type Criterion } from './ranking';
 import type { Answers, Mode } from './scoring';
 import type { StreamId } from './streams';
 
@@ -18,12 +18,11 @@ export interface Saved {
   choices: Choice[];    // preference list, in the student's order
   ranking: Criterion[];  // what matters most, first to last
   onboarded: boolean;    // first-visit steps finished or skipped
-  instituteType: InstituteType | ''; // preferred type, if any
 }
 
 const KEY = 'falchion.v1';
 const OLD_KEY = 'qunivo.mvp.v1'; // data saved before the rename is carried over
-const EMPTY: Saved = { name: '', stream: '', counselling: '', signedOut: false, quiz: { mode: 'quick', index: 0, answers: {} }, branches: [], programmes: [], profile: EMPTY_PROFILE, choices: [], ranking: DEFAULT_ORDER, onboarded: false, instituteType: '' };
+const EMPTY: Saved = { name: '', stream: '', counselling: '', signedOut: false, quiz: { mode: 'quick', index: 0, answers: {} }, branches: [], programmes: [], profile: EMPTY_PROFILE, choices: [], ranking: DEFAULT_ORDER, onboarded: false };
 
 function read(): Saved {
   try {
@@ -57,7 +56,6 @@ function useSavedState() {
     setProfile: (profile: Profile) => setSaved((s) => ({ ...s, profile })),
     setChoices: (choices: Choice[]) => setSaved((s) => ({ ...s, choices })),
     setRanking: (ranking: Criterion[]) => setSaved((s) => ({ ...s, ranking })),
-    setInstituteType: (instituteType: Saved['instituteType']) => setSaved((s) => ({ ...s, instituteType })),
     setOnboarded: (onboarded: boolean) => setSaved((s) => ({ ...s, onboarded })),
     toggle: (list: 'branches' | 'programmes', id: string) =>
       setSaved((s) => ({
