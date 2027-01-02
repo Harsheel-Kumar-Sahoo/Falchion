@@ -1,6 +1,6 @@
 import { LogOut, Settings as SettingsIcon } from 'lucide-react';
 import { Link, useNavigate } from 'react-router';
-import { findCounselling } from '../data/counselling';
+import { chosenCounsellings } from '../data/counselling';
 import { useSaved } from '../lib/storage';
 import { streamName } from '../lib/streams';
 
@@ -9,10 +9,12 @@ export default function Profile() {
   const navigate = useNavigate();
   const stats = [
     ['Stream', streamName(saved.stream)],
-    ['Counselling', findCounselling(saved.stream, saved.counselling)?.name ?? 'Not selected'],
+    ['Counsellings', chosenCounsellings(saved).map((c) => c.name).join(', ') || 'Not selected'],
+    ['Category', `${saved.profile.category}${saved.profile.pwd ? ', PwD' : ''}`],
+    ['Gender', saved.profile.female ? 'Female' : 'Male or other'],
     ['Home state', saved.profile.homeState || 'Not added'],
-    ['Preference list', `${saved.choices.length} saved`],
-    ['Shortlist', `${saved.branches.length + saved.programmes.length} saved`],
+    ['My list', `${saved.stream === 'engineering' ? saved.choices.length : saved.colleges.length} saved`],
+    ['Shortlist', `${saved.stream === 'engineering' ? saved.branches.length + saved.programmes.length : saved.liked.length} saved`],
   ];
 
   return (

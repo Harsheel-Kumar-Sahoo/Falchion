@@ -1,91 +1,41 @@
-/** First-timers see the fields we cover. Once the quiz is done, this becomes the dashboard. */
-import { ArrowRight, Bookmark, Compass, Landmark, ListOrdered, School, Zap } from 'lucide-react';
+/** The dashboard. Anyone with a profile lands here. */
+import { Bookmark, Compass, Landmark, ListOrdered, School, Zap } from 'lucide-react';
 import { Link } from 'react-router';
+import { chosenCounsellings } from '../data/counselling';
+import { sampleQuiz } from '../data/sample_quizzes';
 import { questions } from '../lib/catalog';
-import { hasFinishedQuiz, questionsFor } from '../lib/scoring';
-import { findCounselling } from '../data/counselling';
+import { hasFinishedQuiz } from '../lib/scoring';
 import { useSaved } from '../lib/storage';
-import { isLive, STREAMS, streamName } from '../lib/streams';
-
-function Fields() {
-  return (
-    <ul className="grid gap-4 sm:grid-cols-2">
-      {STREAMS.map(({ name, exams, icon: Icon, colour, live }) => (
-        <li key={name} className={`card ${colour} text-ink`}>
-          <Icon size={28} aria-hidden />
-          <h3 className="mt-2 text-2xl">{name}</h3>
-          <p className="text-sm font-semibold">{exams}</p>
-          {live ? (
-            <Link to="/quiz" className="mt-3 inline-flex min-h-11 items-center gap-2 font-semibold">
-              Let’s go <ArrowRight size={18} aria-hidden />
-            </Link>
-          ) : (
-            <p className="mt-3 flex min-h-11 items-center font-semibold">Coming soon</p>
-          )}
-        </li>
-      ))}
-    </ul>
-  );
-}
+import { streamName } from '../lib/streams';
 
 export default function Home() {
   const { saved } = useSaved();
-
-  const mine = findCounselling(saved.stream, saved.counselling);
-
-  if (!isLive(saved.stream)) {
-    return (
-      <section className="space-y-4">
-        <h1 className="break-words">Welcome, {saved.name}.</h1>
-        <p>{streamName(saved.stream)} is still being built. Counselling links are ready.</p>
-        {saved.stream === 'medical' && (
-          <Link to="/medical" className="btn btn-primary">See medical colleges</Link>
-        )}
-        <Link to="/counselling" className="btn btn-secondary">
-          {mine?.name} counselling <ArrowRight size={18} aria-hidden />
-        </Link>
-      </section>
-    );
-  }
-
-  if (!hasFinishedQuiz(questions, saved.quiz.answers)) {
-    return (
-      <section className="space-y-6">
-        <h1 className="max-w-xl">Figure out your thing.</h1>
-        <p className="max-w-xl text-lg">
-          Not sure what to pick? Same. Take a quick quiz and see what actually fits you, not what the neighbours think.
-        </p>
-        <p className="text-muted">No login, no OTP. Your answers stay on this device.</p>
-        <Fields />
-      </section>
-    );
-  }
-
-  const detailedDone = questionsFor(questions, 'detailed').every((q) => saved.quiz.answers[q.id] !== undefined);
+  const engineering = saved.stream === 'engineering';
+  const sample = sampleQuiz(saved.stream);
+  const done = engineering
+    ? hasFinishedQuiz(questions, saved.quiz.answers)
+    : Boolean(sample?.questions.every((q) => saved.sample[q.id] !== undefined));
   const count = (n: number) => (n ? `${n} saved` : 'Nothing yet');
+  const mine = chosenCounsellings(saved);
+
   const tiles = [
-    {
-      to: '/quiz', icon: Zap, colour: 'bg-lime',
-      title: detailedDone ? 'Redo the quiz' : 'Go deeper',
-      text: detailedDone ? 'Changed your mind? Run it again.' : 'Take the detailed quiz for a sharper match.',
-    },
-    { to: '/preferences', icon: ListOrdered, colour: 'bg-lilac', title: 'My list', text: count(saved.choices.length) },
-    { to: '/shortlist', icon: Bookmark, colour: 'bg-sky', title: 'Shortlist', text: count(saved.branches.length + saved.programmes.length) },
-    { to: '/explore', icon: Compass, colour: 'bg-coral', title: 'Explore', text: 'Browse and compare branches and colleges.' },
-    { to: '/counselling', icon: Landmark, colour: 'bg-lime', title: 'Counselling', text: `Yours: ${mine?.name}.` },
+    { to: '/quiz', icon: Zap, colour: 'bg-lime', title: 'Quiz', text: done ? 'Done. Retake it or see your result.' : 'Find what fits your interests.' },
+    { to: '/predict', icon: School, colour: 'bg-coral', title: 'See my colleges', text: 'The colleges you could get with your scores.' },
+    { to: '/preferences', icon: ListOrdered, colour: 'bg-lilac', title: 'My list', text: count(engineering ? saved.choices.length : saved.colleges.length) },
+    { to: '/shortlist', icon: Bookmark, colour: 'bg-sky', title: 'Shortlist', text: count(engineering ? saved.branches.length + saved.programmes.length : saved.liked.length) },
+    { to: '/explore', icon: Compass, colour: 'bg-beige text-navy!', title: 'Explore', text: `All ${streamName(saved.stream).toLowerCase()} courses and colleges.` },
+    { to: '/counselling', icon: Landmark, colour: 'bg-lime', title: 'Counselling', text: `Help for ${mine.map((c) => c.name).join(', ')}.` },
   ];
 
   return (
     <section className="space-y-6">
-      <h1 className="break-words">Welcome back, {saved.name}.</h1>
-      <div className="flex flex-wrap gap-3">
-        <Link to="/predict" className="btn btn-primary">
-          <School size={18} aria-hidden /> See my colleges
-        </Link>
-        <Link to="/results" className="btn btn-secondary">
-          My quiz results
-        </Link>
-      </div>
+      <h1 className="break-words">Hi, {saved.name}.</h1>
+      <p className="flex flex-wrap gap-2">
+        <span className="tag">{streamName(saved.stream)}</span>
+        {mine.map((c) => (
+          <span key={c.id} className="tag">{c.name}</span>
+        ))}
+      </p>
       <ul className="grid gap-4 sm:grid-cols-2">
         {tiles.map(({ to, icon: Icon, colour, title, text }) => (
           <li key={to}>
@@ -99,8 +49,6 @@ export default function Home() {
           </li>
         ))}
       </ul>
-      <h2 className="pt-4">All streams</h2>
-      <Fields />
     </section>
   );
 }

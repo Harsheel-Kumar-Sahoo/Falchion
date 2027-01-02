@@ -1,21 +1,21 @@
 import { ChevronRight, ExternalLink } from 'lucide-react';
 import { Link } from 'react-router';
-import { COUNSELLINGS, findCounselling } from '../data/counselling';
+import { chosenCounsellings, COUNSELLINGS } from '../data/counselling';
 import { useSaved } from '../lib/storage';
 
 export default function Counselling() {
   const { saved } = useSaved();
 
   if (!saved.stream) return null;
-  const mine = findCounselling(saved.stream, saved.counselling);
-  // The chosen counselling comes first
-  const list = [...COUNSELLINGS[saved.stream]].sort((x, y) => Number(y === mine) - Number(x === mine));
+  const mine = chosenCounsellings(saved);
+  // Your counsellings come first
+  const list = [...COUNSELLINGS[saved.stream]].sort((x, y) => Number(mine.includes(y)) - Number(mine.includes(x)));
 
   return (
     <section className="max-w-3xl space-y-6">
       <h1>Counselling support</h1>
       <p>
-        Your counselling is <strong>{mine?.name}</strong>. <Link to="/settings">Change it in Settings</Link>.
+        Yours: <strong>{mine.map((c) => c.name).join(', ')}</strong>. <Link to="/settings">Change in Settings</Link>.
       </p>
       <ul className="grid gap-4 sm:grid-cols-2">
         {list.map((c) => {
@@ -24,7 +24,7 @@ export default function Counselling() {
             <>
               <span className="flex flex-wrap gap-2">
                 <span className="tag">{c.where}</span>
-                {c === mine && <span className="chip bg-lilac">Yours</span>}
+                {mine.includes(c) && <span className="chip bg-lilac">Yours</span>}
                 {full && <span className="chip bg-lime">Mock round</span>}
               </span>
               <strong className="flex items-center gap-1 font-serif text-2xl font-extrabold leading-tight">

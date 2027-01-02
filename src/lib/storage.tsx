@@ -9,7 +9,7 @@ import type { StreamId } from './streams';
 export interface Saved {
   name: string;          // local profile name
   stream: StreamId | '';
-  counselling: string;   // id from COUNSELLINGS for the chosen stream
+  counsellings: string[]; // ids from COUNSELLINGS for the chosen stream
   signedOut: boolean;    // data is kept, but the app waits at the welcome screen
   quiz: { mode: Mode; index: number; answers: Answers };
   branches: string[];   // shortlisted branchIds
@@ -18,16 +18,22 @@ export interface Saved {
   choices: Choice[];    // preference list, in the student's order
   ranking: Criterion[];  // what matters most, first to last
   onboarded: boolean;    // first-visit steps finished or skipped
+  sample: Answers;       // sample quiz answers, for streams other than engineering
+  colleges: string[];    // my list for those streams, in order ("institute|course")
+  liked: string[];       // shortlisted institutes for those streams
 }
 
 const KEY = 'falchion.v1';
 const OLD_KEY = 'qunivo.mvp.v1'; // data saved before the rename is carried over
-const EMPTY: Saved = { name: '', stream: '', counselling: '', signedOut: false, quiz: { mode: 'quick', index: 0, answers: {} }, branches: [], programmes: [], profile: EMPTY_PROFILE, choices: [], ranking: DEFAULT_ORDER, onboarded: false };
+const EMPTY: Saved = { name: '', stream: '', counsellings: [], signedOut: false, quiz: { mode: 'quick', index: 0, answers: {} }, branches: [], programmes: [], profile: EMPTY_PROFILE, choices: [], ranking: DEFAULT_ORDER, onboarded: false, sample: {}, colleges: [], liked: [] };
 
 function read(): Saved {
   try {
-    const stored: Saved = { ...EMPTY, ...JSON.parse(localStorage.getItem(KEY) ?? localStorage.getItem(OLD_KEY) ?? '{}') };
-    return { ...stored, ranking: completeOrder(stored.ranking) };
+    const { counselling, ...rest } = JSON.parse(localStorage.getItem(KEY) ?? localStorage.getItem(OLD_KEY) ?? '{}');
+    const stored: Saved = { ...EMPTY, ...rest };
+    // Profiles saved when only one counselling could be picked
+    if (!stored.counsellings.length && counselling) stored.counsellings = [counselling];
+    return { ...stored, profile: { ...EMPTY_PROFILE, ...stored.profile }, ranking: completeOrder(stored.ranking) };
   } catch {
     return EMPTY;
   }
@@ -46,12 +52,15 @@ function useSavedState() {
 
   return {
     saved,
-    createProfile: (name: string, stream: StreamId, counselling: string) =>
-      setSaved((s) => ({ ...s, name, stream, counselling, signedOut: false })),
+    createProfile: (name: string, stream: StreamId, counsellings: string[], profile: Profile) =>
+      setSaved((s) => ({ ...s, name, stream, counsellings, profile, signedOut: false, onboarded: false })),
     signIn: () => setSaved((s) => ({ ...s, signedOut: false })),
     signOut: () => setSaved((s) => ({ ...s, signedOut: true })),
     setName: (name: string) => setSaved((s) => ({ ...s, name })),
-    setCounselling: (stream: StreamId, counselling: string) => setSaved((s) => ({ ...s, stream, counselling })),
+    setCounsellings: (stream: StreamId, counsellings: string[]) => setSaved((s) => ({ ...s, stream, counsellings })),
+    setSample: (sample: Answers) => setSaved((s) => ({ ...s, sample })),
+    setColleges: (colleges: string[]) => setSaved((s) => ({ ...s, colleges })),
+    setLiked: (liked: string[]) => setSaved((s) => ({ ...s, liked })),
     setQuiz: (quiz: Partial<Saved['quiz']>) => setSaved((s) => ({ ...s, quiz: { ...s.quiz, ...quiz } })),
     setProfile: (profile: Profile) => setSaved((s) => ({ ...s, profile })),
     setChoices: (choices: Choice[]) => setSaved((s) => ({ ...s, choices })),

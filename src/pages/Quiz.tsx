@@ -1,6 +1,6 @@
 import { ArrowLeft, ArrowRight } from 'lucide-react';
 import { useEffect, useRef, useState } from 'react';
-import { useNavigate, useSearchParams } from 'react-router';
+import { Link, useNavigate, useSearchParams } from 'react-router';
 import { questions } from '../lib/catalog';
 import { questionsFor, type Answer, type Mode } from '../lib/scoring';
 import { useSaved } from '../lib/storage';
@@ -15,9 +15,7 @@ const CHOICES: [Answer, string][] = [
 ];
 
 export default function Quiz() {
-  const { saved, setQuiz } = useSaved();
-  // First-time visitors go on to the priorities step
-  const after = saved.onboarded ? '/results' : '/priorities';
+  const { saved, setQuiz, setOnboarded } = useSaved();
   const { mode, index, answers } = saved.quiz;
   const [params] = useSearchParams();
   const [started, setStarted] = useState(params.has('review'));
@@ -26,6 +24,10 @@ export default function Quiz() {
   const list = questionsFor(questions, mode);
   const question = list[index] ?? list[0];
   const answer = answers[question.id];
+  const finish = () => {
+    setOnboarded(true);
+    navigate('/results');
+  };
 
   useEffect(() => {
     heading.current?.focus();
@@ -35,7 +37,7 @@ export default function Quiz() {
   function start(next: Mode) {
     const first = questionsFor(questions, next).findIndex((q) => answers[q.id] === undefined);
     setQuiz({ mode: next, index: Math.max(first, 0) });
-    if (first === -1) navigate(after);
+    if (first === -1) finish();
     else setStarted(true);
   }
 
@@ -43,7 +45,7 @@ export default function Quiz() {
     const count = Object.keys(answers).length;
     return (
       <section className="max-w-2xl space-y-5">
-        {!saved.onboarded && <p className="eyebrow">Step 2 of 3</p>}
+        {!saved.onboarded && <p className="eyebrow">Step 3 of 3</p>}
         <h1>Interest quiz</h1>
         <p>
           Rate how much you would enjoy each activity. It takes no special knowledge. This is an exploration guide, not a
@@ -57,6 +59,11 @@ export default function Quiz() {
             Detailed quiz (55 questions, about 15 min)
           </button>
         </div>
+        {!saved.onboarded && (
+          <Link to="/" className="inline-block min-h-11" onClick={() => setOnboarded(true)}>
+            Skip for now and go to my dashboard
+          </Link>
+        )}
         {count > 0 && (
           <div className="rule space-y-3 pt-4">
             <p className="text-muted">Saved answers: {count}. You continue from where you stopped.</p>
@@ -76,7 +83,7 @@ export default function Quiz() {
       onSubmit={(e) => {
         e.preventDefault();
         if (answer === undefined) return;
-        if (last) navigate(after);
+        if (last) finish();
         else setQuiz({ index: index + 1 });
       }}
     >

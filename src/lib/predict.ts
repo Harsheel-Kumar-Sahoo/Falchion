@@ -15,6 +15,7 @@ export interface Profile {
   pwd: boolean;
   female: boolean;
   homeState: string;
+  scores?: Record<string, number>; // other exams, keyed as in data/counselling.ts
 }
 
 export const EMPTY_PROFILE: Profile = { main: {}, advanced: {}, category: 'OPEN', pwd: false, female: false, homeState: '' };

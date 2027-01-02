@@ -1,6 +1,7 @@
 import { ExternalLink } from 'lucide-react';
 import { Link, Navigate, useParams, useSearchParams } from 'react-router';
 import MockRound from '../components/MockRound';
+import { useSaved } from '../lib/storage';
 import { JOSAA_2026, JOSAA_2027, JOSAA_LINKS } from '../data/counselling';
 
 const TABS = [
@@ -35,7 +36,8 @@ function Dates({ rows }: { rows: [string, string][] }) {
 export default function CounsellingDetail() {
   const { id } = useParams();
   const [params, setParams] = useSearchParams();
-  if (id !== 'josaa') return <Navigate to="/counselling" replace />;
+  const { saved } = useSaved();
+  if (id !== 'josaa' || saved.stream !== 'engineering') return <Navigate to="/counselling" replace />;
   const tab = TABS.find(([t]) => t === params.get('tab'))?.[0] ?? 'schedule';
 
   return (

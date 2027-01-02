@@ -95,8 +95,9 @@ export default function Results() {
       )}
 
       <div className="flex flex-wrap gap-3">
+        <Link to="/" className="btn btn-primary">Go to dashboard</Link>
         {mode === 'quick' && (
-          <Link to="/quiz" className="btn btn-primary">
+          <Link to="/quiz" className="btn btn-secondary">
             Continue to the detailed quiz
           </Link>
         )}

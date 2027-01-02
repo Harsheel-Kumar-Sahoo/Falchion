@@ -1,19 +1,27 @@
-/** First run: stream, counselling, then name. Also the screen shown after signing out. */
+/** First run: stream, then your profile, counsellings and scores. Also the signed-out screen. */
 import { ArrowLeft, ArrowRight } from 'lucide-react';
 import { useState } from 'react';
+import { useNavigate } from 'react-router';
 import CounsellingPicker from '../components/CounsellingPicker';
+import { PersonalFields, ScoreFields } from '../components/ProfileFields';
 import StreamPicker from '../components/StreamPicker';
 import { ThemeToggle } from '../components/ui';
-import { findCounselling } from '../data/counselling';
+import { COUNSELLINGS } from '../data/counselling';
 import { useSaved } from '../lib/storage';
+import { streamName, type StreamId } from '../lib/streams';
+
+const off = 'disabled:cursor-not-allowed disabled:opacity-50';
 
 export default function Welcome() {
   const { saved, createProfile, signIn, clear } = useSaved();
-  const [step, setStep] = useState<'stream' | 'counselling' | 'name'>(saved.stream && !saved.counselling ? 'counselling' : 'stream');
-  const [stream, setStream] = useState(saved.stream);
+  const navigate = useNavigate();
+  const [step, setStep] = useState<'stream' | 'profile'>('stream');
+  const [stream, setStream] = useState<StreamId | ''>(saved.stream);
   const [name, setName] = useState(saved.name);
-  const [counselling, setCounselling] = useState(saved.counselling);
-  const picked = findCounselling(stream, counselling);
+  const [picked, setPicked] = useState(saved.counsellings);
+  const [profile, setProfile] = useState(saved.profile);
+  // Only ticks that belong to the stream on screen count
+  const valid = stream ? picked.filter((id) => COUNSELLINGS[stream].some((c) => c.id === id)) : [];
 
   return (
     <div className="mx-auto max-w-2xl px-5 pb-10">
@@ -34,10 +42,7 @@ export default function Welcome() {
                 onClick={() => {
                   if (!window.confirm('Delete the saved profile and start a new one?')) return;
                   clear();
-                  setStep('stream');
-                  setStream('');
-                  setCounselling('');
-                  setName('');
+                  window.location.reload();
                 }}
               >
                 Start a new profile
@@ -45,59 +50,58 @@ export default function Welcome() {
             </div>
           </section>
         ) : (
-        <form
-          className="space-y-6 pt-4"
-          onSubmit={(e) => {
-            e.preventDefault();
-            if (!stream) return;
-            if (step === 'stream') setStep('counselling');
-            else if (!picked) return;
-            else if (step === 'counselling') setStep('name');
-            else if (name.trim()) createProfile(name.trim(), stream, picked.id);
-          }}
-        >
-          {step === 'stream' ? (
-            <>
-              <h1>Choose your stream</h1>
-              <p>Engineering has every feature. The others offer counselling links for now.</p>
-              <StreamPicker value={stream} onChange={setStream} />
-              <button type="submit" className="btn btn-primary disabled:cursor-not-allowed disabled:opacity-50" disabled={!stream}>
-                Continue <ArrowRight size={18} aria-hidden />
-              </button>
-            </>
-          ) : step === 'counselling' && stream ? (
-            <>
-              <h1>Choose your counselling</h1>
-              <p>You can change this later in Settings.</p>
-              <CounsellingPicker stream={stream} value={counselling} onChange={setCounselling} />
-              <div className="flex flex-wrap gap-3">
-                <button type="button" className="btn btn-secondary" onClick={() => setStep('stream')}>
-                  <ArrowLeft size={18} aria-hidden /> Back
-                </button>
-                <button type="submit" className="btn btn-primary disabled:cursor-not-allowed disabled:opacity-50" disabled={!picked}>
+          <form
+            className="space-y-6 pt-4"
+            onSubmit={(e) => {
+              e.preventDefault();
+              if (!stream) return;
+              if (step === 'stream') return setStep('profile');
+              if (!name.trim() || !valid.length) return;
+              createProfile(name.trim(), stream, valid, profile);
+              navigate('/quiz');
+            }}
+          >
+            {step === 'stream' || !stream ? (
+              <>
+                <p className="eyebrow">Step 1 of 3</p>
+                <h1>Choose your stream</h1>
+                <p>Engineering has every feature. The other streams are still being built.</p>
+                <StreamPicker value={stream} onChange={setStream} />
+                <button type="submit" className={`btn btn-primary ${off}`} disabled={!stream}>
                   Continue <ArrowRight size={18} aria-hidden />
                 </button>
-              </div>
-            </>
-          ) : (
-            <>
-              <h1>Create your profile</h1>
-              <p>What should we call you? Your profile stays in this browser.</p>
-              <label className="block text-sm font-semibold">
-                Your name
-                <input type="text" autoFocus required maxLength={40} autoComplete="name" value={name} onChange={(e) => setName(e.target.value)} className="font-normal" />
-              </label>
-              <div className="flex flex-wrap gap-3">
-                <button type="button" className="btn btn-secondary" onClick={() => setStep('counselling')}>
-                  <ArrowLeft size={18} aria-hidden /> Back
-                </button>
-                <button type="submit" className="btn btn-primary disabled:cursor-not-allowed disabled:opacity-50" disabled={!name.trim()}>
-                  Create profile <ArrowRight size={18} aria-hidden />
-                </button>
-              </div>
-            </>
-          )}
-        </form>
+              </>
+            ) : (
+              <>
+                <p className="eyebrow">Step 2 of 3</p>
+                <h1>Create your profile</h1>
+                <p>{streamName(stream)}. Everything stays in this browser.</p>
+                <label className="block text-sm font-semibold">
+                  Your name
+                  <input type="text" required maxLength={40} autoComplete="name" value={name} onChange={(e) => setName(e.target.value)} className="font-normal" />
+                </label>
+                <PersonalFields profile={profile} onChange={setProfile} />
+                <h2>Your counsellings</h2>
+                <p>Tick every one you plan to take part in.</p>
+                <CounsellingPicker stream={stream} value={valid} onChange={setPicked} />
+                {valid.length > 0 && (
+                  <>
+                    <h2>Your scores</h2>
+                    <p>Leave a box empty if you don’t have that result yet. You can add it later in Settings.</p>
+                    <ScoreFields stream={stream} picked={valid} profile={profile} onChange={setProfile} />
+                  </>
+                )}
+                <div className="flex flex-wrap gap-3">
+                  <button type="button" className="btn btn-secondary" onClick={() => setStep('stream')}>
+                    <ArrowLeft size={18} aria-hidden /> Back
+                  </button>
+                  <button type="submit" className={`btn btn-primary ${off}`} disabled={!name.trim() || !valid.length}>
+                    Continue to the quiz <ArrowRight size={18} aria-hidden />
+                  </button>
+                </div>
+              </>
+            )}
+          </form>
         )}
       </main>
     </div>

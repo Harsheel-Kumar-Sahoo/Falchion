@@ -5,9 +5,6 @@ import Footer from './components/Footer';
 import Splash from './components/Splash';
 import { ThemeToggle } from './components/ui';
 import { BranchDataProvider, useBranchData } from './lib/branchData';
-import { questions } from './lib/catalog';
-import { hasFinishedQuiz } from './lib/scoring';
-import { isLive } from './lib/streams';
 import { SavedProvider, useSaved } from './lib/storage';
 import About from './pages/About';
 import BranchPage from './pages/BranchPage';
@@ -15,7 +12,8 @@ import Counselling from './pages/Counselling';
 import CounsellingDetail from './pages/CounsellingDetail';
 import Explore from './pages/Explore';
 import Home from './pages/Home';
-import Medical from './pages/Medical';
+import SampleQuiz from './pages/SampleQuiz';
+import StreamColleges from './pages/StreamColleges';
 import Predict from './pages/Predict';
 import Preferences from './pages/Preferences';
 import Priorities from './pages/Priorities';
@@ -24,7 +22,6 @@ import Quiz from './pages/Quiz';
 import Results from './pages/Results';
 import Settings from './pages/Settings';
 import Shortlist from './pages/Shortlist';
-import Start from './pages/Start';
 import Welcome from './pages/Welcome';
 import InstitutePage from './pages/InstitutePage';
 
@@ -45,14 +42,8 @@ function CompareMoved() {
   return <Navigate to={`/explore?${next}`} replace />;
 }
 
-/** Pages that work for streams that are not live yet. */
-const OPEN_PATHS = ['/', '/counselling', '/medical', '/settings', '/profile', '/about'];
-
 /** A sidebar on wide screens, a bottom bar on phones. */
 function Sidebar() {
-  const { saved } = useSaved();
-  const nav = isLive(saved.stream) ? NAV : NAV.filter(({ to }) => OPEN_PATHS.includes(to) && to !== '/medical');
-  if (saved.stream === 'medical') nav.splice(1, 0, { to: '/medical', label: 'Colleges', icon: Compass });
   return (
     <aside className="fixed inset-x-0 bottom-0 z-40 border-t-2 border-navy bg-surface md:sticky md:top-0 md:h-screen md:w-56 md:shrink-0 md:border-r-2 md:border-t-0 md:p-4">
       <Link to="/" className="mb-6 hidden font-serif text-3xl font-extrabold no-underline md:block">
@@ -60,7 +51,7 @@ function Sidebar() {
       </Link>
       <nav aria-label="Main">
         <ul className="grid grid-cols-6 md:block md:space-y-2">
-          {nav.map(({ to, label, icon: Icon }) => (
+          {NAV.map(({ to, label, icon: Icon }) => (
             <li key={to}>
               <NavLink
                 to={to}
@@ -81,15 +72,12 @@ function Layout() {
   const { pathname } = useLocation();
   const { problems } = useBranchData();
   const { saved } = useSaved();
-  // A first-time visitor begins with their details, then the quiz, then priorities
-  const locked = !isLive(saved.stream) && !OPEN_PATHS.includes(pathname);
-  const firstVisit =
-    isLive(saved.stream) &&    !saved.onboarded && !hasFinishedQuiz(questions, saved.quiz.answers) && !['/start', '/quiz', '/priorities', '/about', '/settings', '/profile'].includes(pathname);
+  const engineering = saved.stream === 'engineering';
   useEffect(() => {
     window.scrollTo(0, 0);
   }, [pathname]);
 
-  if (!saved.name || !saved.stream || !saved.counselling || saved.signedOut) return <Welcome />;
+  if (!saved.name || !saved.stream || !saved.counsellings.length || saved.signedOut) return <Welcome />;
 
   return (
     <div className="md:flex">
@@ -116,32 +104,37 @@ function Layout() {
             {p}
           </p>
         ))}
-        {firstVisit && <Navigate to="/start" replace />}
-        {locked ? (
-          <p className="card">This page is coming soon for your stream.</p>
-        ) : (
         <Routes>
-          <Route path="/start" element={<Start />} />
-          <Route path="/priorities" element={<Priorities />} />
           <Route path="/" element={<Home />} />
-          <Route path="/explore" element={<Explore />} />
-          <Route path="/institutes/:id" element={<InstitutePage />} />
-          <Route path="/branches/:id" element={<BranchPage />} />
-          <Route path="/compare" element={<CompareMoved />} />
           <Route path="/counselling" element={<Counselling />} />
           <Route path="/counselling/:id" element={<CounsellingDetail />} />
-          <Route path="/quiz" element={<Quiz />} />
-          <Route path="/results" element={<Results />} />
-          <Route path="/medical" element={<Medical />} />
-          <Route path="/predict" element={<Predict />} />
-          <Route path="/preferences" element={<Preferences />} />
-          <Route path="/shortlist" element={<Shortlist />} />
           <Route path="/profile" element={<Profile />} />
           <Route path="/settings" element={<Settings />} />
           <Route path="/about" element={<About />} />
-          <Route path="*" element={<Home />} />
+          {engineering ? (
+            <>
+              <Route path="/quiz" element={<Quiz />} />
+              <Route path="/results" element={<Results />} />
+              <Route path="/predict" element={<Predict />} />
+              <Route path="/preferences" element={<Preferences />} />
+              <Route path="/shortlist" element={<Shortlist />} />
+              <Route path="/explore" element={<Explore />} />
+              <Route path="/priorities" element={<Priorities />} />
+              <Route path="/institutes/:id" element={<InstitutePage />} />
+              <Route path="/branches/:id" element={<BranchPage />} />
+              <Route path="/compare" element={<CompareMoved />} />
+            </>
+          ) : (
+            <>
+              <Route path="/quiz" element={<SampleQuiz />} />
+              <Route path="/predict" element={<StreamColleges view="mine" />} />
+              <Route path="/preferences" element={<StreamColleges view="list" />} />
+              <Route path="/shortlist" element={<StreamColleges view="shortlist" />} />
+              <Route path="/explore" element={<StreamColleges view="explore" />} />
+            </>
+          )}
+          <Route path="*" element={<Navigate to="/" replace />} />
         </Routes>
-        )}
       </main>
 
       <Footer />

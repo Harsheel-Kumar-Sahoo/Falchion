@@ -1,10 +1,10 @@
 import { useEffect, useState } from 'react';
 import { Link } from 'react-router';
 import OptionCard from '../components/OptionCard';
-import RankFields from '../components/RankFields';
+import { PersonalFields, ScoreFields } from '../components/ProfileFields';
 import RoundPicker, { type Round } from '../components/RoundPicker';
 import { FINAL_ROUND } from '../config/prediction';
-import { findCounselling } from '../data/counselling';
+import { chosenCounsellings } from '../data/counselling';
 import extraBranches from '../data/programme_branches_extra.json';
 import infoData from '../data/institute_info.json';
 import stateData from '../data/institute_states.json';
@@ -43,6 +43,22 @@ export default function Predict() {
   }, []);
 
   if (loading || data === undefined) return <p role="status">Loading…</p>;
+
+  const picked = chosenCounsellings(saved);
+  const has = (id: string) => picked.some((c) => c.id === id);
+  if (!has('josaa') && !has('csab')) {
+    return (
+      <section className="max-w-3xl space-y-4">
+        <h1>Your institutes and branches</h1>
+        <p className="card">
+          College lists use JoSAA and CSAB closing ranks. Closing ranks for {picked.map((c) => c.name).join(', ')} are not
+          added yet.
+        </p>
+        <Link to="/settings" className="btn btn-primary">Change counselling</Link>
+        <Link to="/counselling" className="btn btn-secondary">Open counselling</Link>
+      </section>
+    );
+  }
 
   const quiz = scoreQuiz(questionsFor(questions, saved.quiz.mode), saved.quiz.answers, dimensionIds, scores);
   const mine = quiz.top.map((r) => r.branchId);
@@ -121,7 +137,7 @@ export default function Predict() {
             <p role="alert" className="card font-semibold">SAMPLE data. These colleges and ranks are made up.</p>
           )}
           <details className="card" open={!submitted}>
-            <summary className="min-h-11 cursor-pointer font-semibold">My JEE details</summary>
+            <summary className="min-h-11 cursor-pointer font-semibold">My details and JEE ranks</summary>
             <form
               className="mt-3 space-y-4"
               onSubmit={(e) => {
@@ -130,7 +146,8 @@ export default function Predict() {
                 setLimit(PAGE);
               }}
             >
-              <RankFields profile={profile} onChange={update} />
+              <PersonalFields profile={profile} onChange={update} />
+              <ScoreFields stream="engineering" picked={saved.counsellings.filter((id) => id === 'josaa' || id === 'csab')} profile={profile} onChange={update} />
               <button type="submit" className="btn btn-primary">Show colleges</button>
             </form>
           </details>
@@ -191,14 +208,9 @@ export default function Predict() {
           {result.unknownState > 0 && (
             <p>{result.unknownState} institutes have home-state seats that are not shown, because their home state is not filled in.</p>
           )}
-          {shown?.length === 0 && <p>No options found within these ranks. Try unticking the quiz-branch filter.</p>}
-          {saved.counselling !== 'josaa' && saved.counselling !== 'csab' && (
-            <p className="card">
-              Cutoffs for {findCounselling(saved.stream, saved.counselling)?.name} are not added yet. These are JoSAA and CSAB options.
-            </p>
-          )}
-          {(when ? when.counselling === 'JoSAA' : saved.counselling !== 'csab') && listFor('JoSAA')}
-          {(when ? when.counselling === 'CSAB' : saved.counselling !== 'josaa') && listFor('CSAB')}
+          {shown?.length === 0 && <p>No options to show. Check that your JEE rank is filled in above, or untick the quiz-branch filter.</p>}
+          {(when ? when.counselling === 'JoSAA' : has('josaa')) && listFor('JoSAA')}
+          {(when ? when.counselling === 'CSAB' : has('csab')) && listFor('CSAB')}
         </>
       )}
     </section>
