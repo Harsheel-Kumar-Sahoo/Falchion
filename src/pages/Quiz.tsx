@@ -45,7 +45,7 @@ export default function Quiz() {
     const count = Object.keys(answers).length;
     return (
       <section className="max-w-2xl space-y-5">
-        {!saved.onboarded && <p className="eyebrow">Step 3 of 3</p>}
+        {!saved.name && <p className="eyebrow">Step 2 of 3</p>}
         <h1>Interest quiz</h1>
         <p>
           Rate how much you would enjoy each activity. It takes no special knowledge. This is an exploration guide, not a
@@ -59,9 +59,9 @@ export default function Quiz() {
             Detailed quiz (55 questions, about 15 min)
           </button>
         </div>
-        {!saved.onboarded && (
+        {!saved.name && (
           <Link to="/" className="inline-block min-h-11" onClick={() => setOnboarded(true)}>
-            Skip for now and go to my dashboard
+            Skip the quiz and sign up
           </Link>
         )}
         {count > 0 && (

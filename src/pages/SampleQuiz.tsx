@@ -25,7 +25,7 @@ export default function SampleQuiz() {
 
   return (
     <section className="max-w-2xl space-y-5">
-      {!saved.onboarded && <p className="eyebrow">Step 3 of 3</p>}
+      {!saved.name && <p className="eyebrow">Step 2 of 3</p>}
       <h1>{streamName(saved.stream)} interest quiz</h1>
       <p role="alert" className="card font-semibold">
         SAMPLE quiz. These questions are placeholders and have not been reviewed, so treat the result as a demo.
@@ -42,9 +42,9 @@ export default function SampleQuiz() {
               </button>
             ))}
           </div>
-          {!saved.onboarded && (
+          {!saved.name && (
             <Link to="/" className="inline-block min-h-11" onClick={() => setOnboarded(true)}>
-              Skip for now
+              Skip the quiz and sign up
             </Link>
           )}
         </>
@@ -61,7 +61,7 @@ export default function SampleQuiz() {
           </ol>
           <div className="flex flex-wrap gap-3">
             <Link to="/" className="btn btn-primary" onClick={() => setOnboarded(true)}>
-              Go to dashboard
+              {saved.name ? 'Go to dashboard' : 'Sign up to continue'}
             </Link>
             <button type="button" className="btn btn-secondary" onClick={() => setSample({})}>
               Start over

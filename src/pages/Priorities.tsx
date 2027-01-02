@@ -21,7 +21,6 @@ export default function Priorities() {
 
   return (
     <section className="max-w-2xl space-y-5">
-      {!forList && !saved.onboarded && <p className="eyebrow">Step 3 of 3</p>}
       <h1>What do you want most?</h1>
       <p>
         Put the most important at the top. The first one sorts your list; the next ones separate ties. Drag an item, or use

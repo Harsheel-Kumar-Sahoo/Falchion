@@ -1,4 +1,4 @@
-/** First run: stream, then your profile, counsellings and scores. Also the signed-out screen. */
+/** First run: stream, then the interest quiz, then sign up. Also the signed-out screen. */
 import { ArrowLeft, ArrowRight } from 'lucide-react';
 import { useState } from 'react';
 import { useNavigate } from 'react-router';
@@ -7,20 +7,30 @@ import { PersonalFields, ScoreFields } from '../components/ProfileFields';
 import StreamPicker from '../components/StreamPicker';
 import { ThemeToggle } from '../components/ui';
 import { COUNSELLINGS } from '../data/counselling';
+import { questions } from '../lib/catalog';
+import { hasFinishedQuiz } from '../lib/scoring';
 import { useSaved } from '../lib/storage';
 import { streamName, type StreamId } from '../lib/streams';
+import Quiz from './Quiz';
+import SampleQuiz from './SampleQuiz';
 
 const off = 'disabled:cursor-not-allowed disabled:opacity-50';
 
 export default function Welcome() {
-  const { saved, createProfile, signIn, clear } = useSaved();
+  const { saved, createProfile, setCounsellings, setOnboarded, signIn, clear } = useSaved();
   const navigate = useNavigate();
-  const [step, setStep] = useState<'stream' | 'profile'>('stream');
+  const [choosing, setChoosing] = useState(!saved.stream);
   const [stream, setStream] = useState<StreamId | ''>(saved.stream);
   const [name, setName] = useState(saved.name);
   const [picked, setPicked] = useState(saved.counsellings);
   const [profile, setProfile] = useState(saved.profile);
   // Only ticks that belong to the stream on screen count
+  // The quiz comes before sign up; finishing or skipping it sets "onboarded"
+  const step = choosing || !stream ? 'stream' : !saved.onboarded ? 'quiz' : 'profile';
+  const engineering = stream === 'engineering';
+  const quizTaken = engineering
+    ? hasFinishedQuiz(questions, saved.quiz.answers)
+    : Object.keys(saved.sample).length > 0;
   const valid = stream ? picked.filter((id) => COUNSELLINGS[stream].some((c) => c.id === id)) : [];
 
   const missing = [!name.trim() && 'enter your name', !valid.length && 'tick at least one counselling'].filter(Boolean);
@@ -51,16 +61,27 @@ export default function Welcome() {
               </button>
             </div>
           </section>
+        ) : step === 'quiz' ? (
+          <div className="space-y-4 pt-4">
+            {engineering ? <Quiz /> : <SampleQuiz />}
+            <button type="button" className="btn btn-secondary" onClick={() => setChoosing(true)}>
+              Change stream
+            </button>
+          </div>
         ) : (
           <form
             className="space-y-6 pt-4"
             onSubmit={(e) => {
               e.preventDefault();
               if (!stream) return;
-              if (step === 'stream') return setStep('profile');
+              if (step === 'stream') {
+                setCounsellings(stream, saved.counsellings);
+                setChoosing(false);
+                return;
+              }
               if (!name.trim() || !valid.length) return;
               createProfile(name.trim(), stream, valid, profile);
-              navigate('/quiz');
+              navigate(!quizTaken ? '/' : engineering ? '/results' : '/quiz');
             }}
           >
             {step === 'stream' || !stream ? (
@@ -75,8 +96,9 @@ export default function Welcome() {
               </>
             ) : (
               <>
-                <p className="eyebrow">Step 2 of 3</p>
-                <h1>Create your profile</h1>
+                <p className="eyebrow">Step 3 of 3</p>
+                <h1>Sign up</h1>
+                {quizTaken && <p className="card font-semibold">Your quiz answers are saved. Sign up to see your result.</p>}
                 <p>{streamName(stream)}. Everything stays in this browser.</p>
                 <label className="block text-sm font-semibold">
                   Your name
@@ -99,11 +121,11 @@ export default function Welcome() {
                   </p>
                 )}
                 <div className="flex flex-wrap gap-3">
-                  <button type="button" className="btn btn-secondary" onClick={() => setStep('stream')}>
+                  <button type="button" className="btn btn-secondary" onClick={() => setOnboarded(false)}>
                     <ArrowLeft size={18} aria-hidden /> Back
                   </button>
                   <button type="submit" className={`btn btn-primary ${off}`} disabled={missing.length > 0} aria-describedby={missing.length ? 'missing' : undefined}>
-                    Continue to the quiz <ArrowRight size={18} aria-hidden />
+                    {quizTaken ? 'Sign up and see my result' : 'Sign up'} <ArrowRight size={18} aria-hidden />
                   </button>
                 </div>
               </>

@@ -59,7 +59,7 @@ function useSavedState() {
   return {
     saved,
     createProfile: (name: string, stream: StreamId, counsellings: string[], profile: Profile) =>
-      setSaved((s) => ({ ...s, name, stream, counsellings, profile, signedOut: false, onboarded: false })),
+      setSaved((s) => ({ ...s, name, stream, counsellings, profile, signedOut: false, onboarded: true })),
     signIn: () => setSaved((s) => ({ ...s, signedOut: false })),
     signOut: () => setSaved((s) => ({ ...s, signedOut: true })),
     setName: (name: string) => setSaved((s) => ({ ...s, name })),
