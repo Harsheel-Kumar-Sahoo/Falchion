@@ -23,7 +23,7 @@ export default function StreamPicker({ value, onChange }: { value: StreamId | ''
             <Icon size={28} aria-hidden />
             <strong className="mt-2 block font-serif text-2xl font-extrabold">{name}</strong>
             <span className="block text-sm font-semibold">{exams}</span>
-            {!live && <span className="chip mt-2">Sample quiz for now</span>}
+            {!live && <span className={`chip mt-2 ${colour.includes('bg-beige') ? 'bg-lilac' : ''}`}>Sample quiz for now</span>}
             {value === id && <Check size={24} aria-hidden className="absolute right-4 top-4" />}
           </label>
         ))}

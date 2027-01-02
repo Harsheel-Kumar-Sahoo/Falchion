@@ -5,6 +5,7 @@ import Footer from './components/Footer';
 import Splash from './components/Splash';
 import { ThemeToggle } from './components/ui';
 import { BranchDataProvider, useBranchData } from './lib/branchData';
+import { pageTitle } from './lib/pageTitle';
 import { SavedProvider, useSaved } from './lib/storage';
 import About from './pages/About';
 import BranchPage from './pages/BranchPage';
@@ -69,15 +70,22 @@ function Sidebar() {
 }
 
 function Layout() {
-  const { pathname } = useLocation();
-  const { problems } = useBranchData();
+  const { pathname, search } = useLocation();
+  const { problems, name } = useBranchData();
   const { saved } = useSaved();
   const engineering = saved.stream === 'engineering';
   useEffect(() => {
     window.scrollTo(0, 0);
   }, [pathname]);
 
-  if (!saved.name || !saved.stream || !saved.counsellings.length || saved.signedOut) return <Welcome />;
+  const welcome = !saved.name || !saved.stream || !saved.counsellings.length || saved.signedOut;
+  // Institute pages set their own title once the institute is loaded
+  const title = welcome ? 'Welcome | Falchion' : pathname.startsWith('/institutes/') ? '' : pageTitle(pathname, search, name);
+  useEffect(() => {
+    if (title) document.title = title;
+  }, [title]);
+
+  if (welcome) return <Welcome />;
 
   return (
     <div className="md:flex">

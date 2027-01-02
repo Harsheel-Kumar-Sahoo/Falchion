@@ -5,6 +5,7 @@ import type { Branch } from '../data/schemas';
 import { useBranchData } from '../lib/branchData';
 import { branchIds, programmes } from '../lib/catalog';
 import { PAIRS } from '../lib/pairs';
+import { useOfferedAt } from '../lib/useOfferedAt';
 
 const LISTS: [keyof Branch, string][] = [
   ['whoMayEnjoy', 'Who may enjoy it'],
@@ -22,6 +23,7 @@ const LISTS: [keyof Branch, string][] = [
 export default function BranchPage() {
   const { id = '' } = useParams();
   const { loading, find, name } = useBranchData();
+  const { typesOf } = useOfferedAt();
   if (!branchIds.includes(id)) return <p>Branch not found. <Link to="/explore?view=branches">See all branches</Link></p>;
 
   const branch = find(id);
@@ -34,11 +36,10 @@ export default function BranchPage() {
         <SaveButton list="branches" id={id} label={name(id)} />
       </div>
 
-      {loading ? (
-        <p role="status">Loading branch profile…</p>
-      ) : branch ? (
+      {loading && <p role="status">Loading branch profile…</p>}
+      {branch && (
         <>
-          <p>{branch.summary || <span className="text-muted">A description has not been written yet.</span>}</p>
+          {branch.summary && <p>{branch.summary}</p>}
           {LISTS.map(([key, title]) => {
             const items = (branch[key] ?? []) as string[];
             return items.length ? (
@@ -53,10 +54,6 @@ export default function BranchPage() {
             ) : null;
           })}
         </>
-      ) : (
-        <p className="card border-dashed">
-          A description of this branch has not been added yet. The programmes below come from the JoSAA 2026 list.
-        </p>
       )}
 
       <ReportView kind="branches" id={id} />
@@ -71,7 +68,7 @@ export default function BranchPage() {
           {own.map((p) => (
             <li key={p.programmeId} className="rule py-3">
               {p.officialName}
-              <span className="block text-sm text-muted">Institutes: {p.instituteTypes.join(', ') || 'Not listed'}</span>
+              {typesOf(p).length > 0 && <span className="block text-sm text-muted">Institutes: {typesOf(p).join(', ')}</span>}
               {!p.includeInPredictions && <span className="tag">Not part of rank predictions</span>}
             </li>
           ))}

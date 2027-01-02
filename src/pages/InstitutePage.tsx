@@ -21,6 +21,11 @@ export default function InstitutePage() {
     else setData(null);
   }, []);
 
+  const title = data?.institutes.find((n) => slug(n) === id);
+  useEffect(() => {
+    document.title = `${title ?? 'Institute'} | Falchion`;
+  }, [title]);
+
   if (data === undefined) return <p role="status">Loading…</p>;
   const at = data?.institutes.findIndex((n) => slug(n) === id) ?? -1;
   if (!data || at < 0) return <p>Institute not found. <Link to="/explore?view=institutions">See all institutions</Link></p>;
@@ -72,7 +77,7 @@ export default function InstitutePage() {
       </dl>
 
       <section className="space-y-3">
-        <h2>Opening and Closing Ranks</h2>
+        <h2>Closing ranks</h2>
 
         <p className="text-sm text-muted">
           Showing {seats.filter((s, i) => seats.indexOf(s) === i).join(', ')} seats.
@@ -91,7 +96,6 @@ export default function InstitutePage() {
                   <th className="p-3">Quota</th>
                   <th className="p-3">Category</th>
                   <th className="p-3">Gender</th>
-                  <th className="p-3">Opening Rank</th>
                   <th className="p-3">Closing Rank</th>
                 </tr>
               </thead>
@@ -110,7 +114,6 @@ export default function InstitutePage() {
                         ? 'Female-only'
                         : 'Gender Neutral'}
                     </td>
-                    <td className="p-3">—</td>
                     <td className="p-3 font-semibold">
                       {r[8].toLocaleString('en-IN')}
                     </td>

@@ -23,6 +23,8 @@ export default function Welcome() {
   // Only ticks that belong to the stream on screen count
   const valid = stream ? picked.filter((id) => COUNSELLINGS[stream].some((c) => c.id === id)) : [];
 
+  const missing = [!name.trim() && 'enter your name', !valid.length && 'tick at least one counselling'].filter(Boolean);
+
   return (
     <div className="mx-auto max-w-2xl px-5 pb-10">
       <header className="flex items-center justify-between py-4">
@@ -91,11 +93,16 @@ export default function Welcome() {
                     <ScoreFields stream={stream} picked={valid} profile={profile} onChange={setProfile} />
                   </>
                 )}
+                {missing.length > 0 && (
+                  <p id="missing" role="status" className="text-sm font-semibold text-gold-ink">
+                    To continue, {missing.join(' and ')}.
+                  </p>
+                )}
                 <div className="flex flex-wrap gap-3">
                   <button type="button" className="btn btn-secondary" onClick={() => setStep('stream')}>
                     <ArrowLeft size={18} aria-hidden /> Back
                   </button>
-                  <button type="submit" className={`btn btn-primary ${off}`} disabled={!name.trim() || !valid.length}>
+                  <button type="submit" className={`btn btn-primary ${off}`} disabled={missing.length > 0} aria-describedby={missing.length ? 'missing' : undefined}>
                     Continue to the quiz <ArrowRight size={18} aria-hidden />
                   </button>
                 </div>

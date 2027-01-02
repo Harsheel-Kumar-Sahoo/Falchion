@@ -58,7 +58,7 @@ export default function ReportView({ kind, id }: { kind: 'institutes' | 'branche
 
   if (loaded?.path !== path) return <p role="status">Loading report…</p>;
   const { report } = loaded;
-  if (!report) return <p className="card">A detailed report has not been added yet.</p>;
+  if (!report) return null;
 
   return (
     <div className="space-y-4">

@@ -13,12 +13,17 @@ export const branchIds = [...new Set(programmes.map((p) => p.branchId))].sort();
 
 // Fallback names until branches.json supplies real ones
 const SPECIAL: Record<string, string> = {
+  'math-computing': 'Mathematics and Computing', 'cs-business': 'Computer Science and Business',
+  'chemical-science-tech': 'Chemical Science and Technology', 'textile-fashion-printing': 'Textile, Fashion and Printing',
+  'metallurgy-materials': 'Metallurgy and Materials', 'agricultural-food-dairy': 'Agricultural, Food and Dairy',
+  'production-industrial': 'Production and Industrial', 'energy-sustainability': 'Energy and Sustainability',
+  'ocean-maritime': 'Ocean and Maritime', 'robotics-automation': 'Robotics and Automation',
   cse: 'Computer Science (CSE)', ece: 'Electronics and Communication (ECE)', ee: 'Electrical (EE)',
   eee: 'Electrical and Electronics (EEE)', ai: 'Artificial Intelligence', 'ai-ml': 'AI and Machine Learning',
-  'ai-ds': 'AI and Data Science', 'iot-cps': 'IoT and Cyber-Physical Systems', 'hci-gaming': 'HCI and Gaming',
+  'ai-ds': 'AI and Data Science', 'iot-cps': 'IoT and Cyber-Physical Systems', 'hci-gaming': 'Human-Computer Interaction and Gaming',
   'arch-non-engg': 'Architecture', 'planning-non-engg': 'Planning', 'pure-sciences-non-engg': 'Pure Sciences',
   'earth-sciences-non-engg': 'Earth Sciences', 'economics-non-engg': 'Economics',
-  'dual-engg-mba': 'Engineering and MBA (Dual)', 'it-business-info': 'IT and Business Information',
+  'dual-engg-mba': 'Engineering and MBA (Dual)', 'it-business-info': 'IT and Business Informatics',
   'vlsi-microelectronics': 'VLSI and Microelectronics', 'computational-engg': 'Computational Engineering',
   'environmental-engg': 'Environmental Engineering', 'general-engg-science': 'General Engineering Science',
   'biotech-bioengg': 'Biotechnology and Bioengineering',

@@ -77,16 +77,13 @@ export default function Quiz() {
   }
 
   const last = index >= list.length - 1;
+  const advance = () => (last ? finish() : setQuiz({ index: index + 1 }));
+  const pick = (value: Answer) => {
+    setQuiz({ answers: { ...answers, [question.id]: value } });
+    advance();
+  };
   return (
-    <form
-      className="max-w-2xl space-y-6"
-      onSubmit={(e) => {
-        e.preventDefault();
-        if (answer === undefined) return;
-        if (last) finish();
-        else setQuiz({ index: index + 1 });
-      }}
-    >
+    <section className="max-w-2xl space-y-6">
       <div>
         <p className="eyebrow">
           Question {index + 1} of {list.length}
@@ -96,23 +93,19 @@ export default function Quiz() {
       <h2 ref={heading} tabIndex={-1} id="question">
         {question.text}
       </h2>
-      <div role="radiogroup" aria-labelledby="question" className="space-y-2">
+      <div role="group" aria-labelledby="question" className="space-y-2">
         {CHOICES.map(([value, label]) => (
-          <label
-            key={label}
-            className={`flex min-h-12 cursor-pointer items-center gap-3 rounded-sm border px-4 py-2 has-checked:border-navy has-checked:bg-beige ${
+          <button
+            key={`${question.id}-${label}`}
+            type="button"
+            aria-pressed={answer === value}
+            className={`flex min-h-12 w-full cursor-pointer items-center rounded-sm border px-4 py-2 text-left aria-pressed:border-navy aria-pressed:bg-beige ${
               value === 'not-sure' ? 'mt-5 border-dashed border-navy/60' : 'border-navy/25'
             }`}
+            onClick={() => pick(value)}
           >
-            <input
-              type="radio"
-              name={question.id}
-              className="size-4 accent-navy"
-              checked={answer === value}
-              onChange={() => setQuiz({ answers: { ...answers, [question.id]: value } })}
-            />
             {label}
-          </label>
+          </button>
         ))}
       </div>
       <div className="flex justify-between">
@@ -123,10 +116,13 @@ export default function Quiz() {
         >
           <ArrowLeft size={18} aria-hidden /> Back
         </button>
-        <button type="submit" className="btn btn-primary disabled:opacity-40" disabled={answer === undefined}>
-          {last ? 'See results' : 'Next'} <ArrowRight size={18} aria-hidden />
-        </button>
+        {/* Only needed when going back over an answer you want to keep */}
+        {answer !== undefined && (
+          <button type="button" className="btn btn-primary" onClick={advance}>
+            {last ? 'See results' : 'Next'} <ArrowRight size={18} aria-hidden />
+          </button>
+        )}
       </div>
-    </form>
+    </section>
   );
 }

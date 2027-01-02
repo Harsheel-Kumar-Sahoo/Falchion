@@ -4,7 +4,8 @@ import FactorSelect from '../components/FactorSelect';
 import OptionCard from '../components/OptionCard';
 import { PersonalFields, ScoreFields } from '../components/ProfileFields';
 import RoundPicker, { type Round } from '../components/RoundPicker';
-import { FINAL_ROUND } from '../config/prediction';
+import OptionFilters, { NO_FILTERS } from '../components/OptionFilters';
+import { BANDS, FINAL_ROUND } from '../config/prediction';
 import { chosenCounsellings } from '../data/counselling';
 import extraBranches from '../data/programme_branches_extra.json';
 import infoData from '../data/institute_info.json';
@@ -13,8 +14,8 @@ import { choiceId } from '../lib/preferences';
 import { useBranchData } from '../lib/branchData';
 import { dimensionIds, programmes, questions } from '../lib/catalog';
 import { predict, type Cutoffs, type Option, type Profile } from '../lib/predict';
-import { CRITERIA, hasData, rankOptions, type Criterion, type InstituteInfo } from '../lib/ranking';
-import { matchScores, questionsFor, scoreQuiz } from '../lib/scoring';
+import { CRITERIA, hasData, INSTITUTE_TYPES, LOCATIONS, rankOptions, typeOf, type Criterion, type InstituteInfo } from '../lib/ranking';
+import { hasFinishedQuiz, matchScores, questionsFor, scoreQuiz } from '../lib/scoring';
 import { useSaved } from '../lib/storage';
 
 const files = import.meta.glob<Cutoffs>('../data/cutoffs.json', { import: 'default' });
@@ -34,6 +35,7 @@ export default function Predict() {
   const [onlyMine, setOnlyMine] = useState(saved.ranking[0] === 'interest');
   const [limit, setLimit] = useState(PAGE);
   const [only, setOnly] = useState<Criterion | ''>('');
+  const [filters, setFilters] = useState(NO_FILTERS);
   const [when, setWhen] = useState<Round | null>(null); // null = latest ranks
   const [picking, setPicking] = useState(false);
   const profile = saved.profile;
@@ -77,7 +79,26 @@ export default function Predict() {
     submitted && data ? predict(when ? { ...data, rows: data.rows.filter(inRound) } : data, profile, STATES_BY_INSTITUTE) : null;
   const branch = (o: Option) => branchOf.get(o.programme) ?? '';
   const order = only ? [only] : saved.ranking;
-  const eligible = result?.options.filter((o) => !onlyMine || !mine.length || mine.includes(branch(o)));
+  const all = result?.options ?? [];
+  const eligible = result?.options.filter(
+    (o) =>
+      (!onlyMine || !mine.length || mine.includes(branch(o))) &&
+      (!filters.branch || branch(o) === filters.branch) &&
+      (!filters.state || LOCATIONS[o.institute] === filters.state) &&
+      (!filters.type || typeOf(o.institute) === filters.type) &&
+      (!filters.band || o.band === filters.band),
+  );
+  const choicesOf = (values: string[], shown: (v: string) => string = (v) => v) =>
+    [...new Set(values.filter(Boolean))].map((v): [string, string] => [v, shown(v)]).sort((a, b) => a[1].localeCompare(b[1]));
+  const filterOptions = {
+    branch: choicesOf(all.map(branch), name),
+    state: choicesOf(all.map((o) => LOCATIONS[o.institute] ?? '')),
+    type: INSTITUTE_TYPES.filter((t) => all.some((o) => typeOf(o.institute) === t)).map((t): [string, string] => [t, t]),
+    band: BANDS.map((b): [string, string] => [b.id, b.id]),
+  };
+  const filtering = onlyMine || Object.values(filters).some(Boolean);
+  const clearFilters = () => { setFilters(NO_FILTERS); setOnlyMine(false); setLimit(PAGE); };
+  const quizDone = hasFinishedQuiz(questions, saved.quiz.answers);
   const shown = eligible && rankOptions(eligible.map((o) => ({ ...o, branchId: branch(o) })), order, mine, INFO, saved);
   const used = order.filter((c) => hasData(c, INFO, mine, saved));
   const unused = order.filter((c) => !hasData(c, INFO, mine, saved));
@@ -177,7 +198,11 @@ export default function Predict() {
             )}
             <div className="flex flex-wrap gap-3">
               <Link to="/priorities" className="btn btn-secondary">Change priorities</Link>
-              {!mine.length && <Link to="/quiz" className="btn btn-secondary">Take the quiz</Link>}
+              {!mine.length && (
+                <Link to={quizDone ? '/results' : '/quiz'} className="btn btn-secondary">
+                  {quizDone ? 'See my quiz result' : 'Take the quiz'}
+                </Link>
+              )}
               <button
                 type="button"
                 aria-expanded={picking}
@@ -203,6 +228,9 @@ export default function Predict() {
               often move in later rounds, so some colleges may be missing or look harder to get than they were.
             </p>
           )}
+          {all.length > 0 && (
+            <OptionFilters value={filters} options={filterOptions} onChange={(f) => { setFilters(f); setLimit(PAGE); }} />
+          )}
           {mine.length > 0 && (
             <label className="flex min-h-11 items-center gap-3">
               <input type="checkbox" className="size-4" checked={onlyMine} onChange={(e) => setOnlyMine(e.target.checked)} />
@@ -212,7 +240,20 @@ export default function Predict() {
           {result.unknownState > 0 && (
             <p>{result.unknownState} institutes have home-state seats that are not shown, because their home state is not filled in.</p>
           )}
-          {shown?.length === 0 && <p>No options to show. Check that your JEE rank is filled in above, or untick the quiz-branch filter.</p>}
+          {all.length > 0 && (
+            <p role="status" className="flex flex-wrap items-center gap-3 text-sm text-muted">
+              Showing {eligible?.length} of {all.length} options
+              {filtering && <button type="button" className="btn btn-secondary" onClick={clearFilters}>Clear filters</button>}
+            </p>
+          )}
+          {all.length === 0 && (
+            <p>
+              {profile.main.common || profile.main.category || profile.advanced.common || profile.advanced.category
+                ? 'No seats are within reach of these ranks in the data shown.'
+                : 'Enter your JEE rank above to see colleges.'}
+            </p>
+          )}
+          {all.length > 0 && eligible?.length === 0 && <p>No options match these filters. Clear one to see more.</p>}
           {(when ? when.counselling === 'JoSAA' : has('josaa')) && listFor('JoSAA')}
           {(when ? when.counselling === 'CSAB' : has('csab')) && listFor('CSAB')}
         </>
