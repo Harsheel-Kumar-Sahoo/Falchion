@@ -3,7 +3,7 @@ import { Comparison, SaveButton } from '../components/ui';
 import { useBranchData } from '../lib/branchData';
 import { dimensionIds, dimensionLabel, questions } from '../lib/catalog';
 import { pairsFor } from '../lib/pairs';
-import { questionsFor, scoreQuiz, type Ranked } from '../lib/scoring';
+import { savedResult, type Ranked } from '../lib/scoring';
 import { useSaved } from '../lib/storage';
 
 const MESSAGES = {
@@ -28,7 +28,7 @@ export default function Results() {
 
   if (loading) return <p role="status">Loading branch data…</p>;
 
-  const result = scoreQuiz(questionsFor(questions, mode), answers, dimensionIds, scores);
+  const result = savedResult(questions, mode, answers, dimensionIds, scores);
   const blocked = result.status === 'incomplete' || result.status === 'uniform';
   const labels = (ids: string[]) => ids.map((d) => dimensionLabel(d).toLowerCase()).join('; ');
 
@@ -49,6 +49,12 @@ export default function Results() {
       {MESSAGES[result.status] && (
         <p role="status" className="border-l-2 border-gold pl-4">
           {MESSAGES[result.status]}
+        </p>
+      )}
+
+      {result.fromQuick && (
+        <p className="card">
+          These are your quick quiz results. Rate more of the detailed questions to update them.
         </p>
       )}
 

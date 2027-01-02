@@ -15,7 +15,7 @@ import { useBranchData } from '../lib/branchData';
 import { dimensionIds, programmes, questions } from '../lib/catalog';
 import { predict, type Cutoffs, type Option, type Profile } from '../lib/predict';
 import { CRITERIA, hasData, INSTITUTE_TYPES, LOCATIONS, rankOptions, typeOf, type Criterion, type InstituteInfo } from '../lib/ranking';
-import { hasFinishedQuiz, matchScores, questionsFor, scoreQuiz } from '../lib/scoring';
+import { hasFinishedQuiz, matchScores, noMatchReason, savedResult } from '../lib/scoring';
 import { useSaved } from '../lib/storage';
 
 const files = import.meta.glob<Cutoffs>('../data/cutoffs.json', { import: 'default' });
@@ -64,7 +64,7 @@ export default function Predict() {
     );
   }
 
-  const quiz = scoreQuiz(questionsFor(questions, saved.quiz.mode), saved.quiz.answers, dimensionIds, scores);
+  const quiz = savedResult(questions, saved.quiz.mode, saved.quiz.answers, dimensionIds, scores);
   const mine = quiz.top.map((r) => r.branchId);
   const matches = matchScores(quiz, scores);
 
@@ -135,6 +135,7 @@ export default function Predict() {
               option={o}
               info={INFO[o.institute]}
               match={matches[branch(o)]}
+              noMatch={noMatchReason(quiz.status)}
               branchName={branch(o) ? name(branch(o)) : ''}
               inList={inList.has(choiceId(o))}
               onToggle={() => toggle(o)}

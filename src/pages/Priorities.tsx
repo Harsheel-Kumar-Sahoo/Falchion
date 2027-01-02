@@ -5,7 +5,7 @@ import infoData from '../data/institute_info.json';
 import { useBranchData } from '../lib/branchData';
 import { dimensionIds, questions } from '../lib/catalog';
 import { CRITERIA, hasData, rankOptions, type InstituteInfo } from '../lib/ranking';
-import { questionsFor, scoreQuiz } from '../lib/scoring';
+import { savedResult } from '../lib/scoring';
 import { useSaved } from '../lib/storage';
 import { useMyList } from '../lib/useMyList';
 
@@ -16,7 +16,7 @@ export default function Priorities() {
   const forList = params.get('from') === 'list' && saved.choices.length > 0;
   const { scores } = useBranchData();
   const navigate = useNavigate();
-  const quiz = scoreQuiz(questionsFor(questions, saved.quiz.mode), saved.quiz.answers, dimensionIds, scores);
+  const quiz = savedResult(questions, saved.quiz.mode, saved.quiz.answers, dimensionIds, scores);
   const quizBranches = quiz.top.map((r) => r.branchId);
 
   return (

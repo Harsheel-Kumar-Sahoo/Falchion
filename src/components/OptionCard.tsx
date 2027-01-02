@@ -34,12 +34,13 @@ interface Props {
   option: Option;
   info?: InstituteInfo;
   match?: number;
+  noMatch: string;
   branchName: string;
   inList: boolean;
   onToggle: () => void;
 }
 
-export default function OptionCard({ option: o, info, match, branchName, inList, onToggle }: Props) {
+export default function OptionCard({ option: o, info, match, noMatch, branchName, inList, onToggle }: Props) {
   const { title, duration, degree } = splitProgramme(o.programme);
   const chance = CHANCE[o.band];
   const latest = o.years[o.years.length - 1];
@@ -93,7 +94,7 @@ export default function OptionCard({ option: o, info, match, branchName, inList,
         <div>
           <p className="flex justify-between gap-2 text-sm font-semibold">
             <span>Interest match{branchName && `: ${branchName}`}</span>
-            <span>{match === undefined ? 'Not available' : `${match}%`}</span>
+            <span>{match === undefined ? noMatch : `${match}%`}</span>
           </p>
           <div className="mt-1 h-3 overflow-hidden rounded-full bg-beige" aria-hidden>
             <div className="h-full rounded-full bg-gold" style={{ width: `${match ?? 0}%` }} />

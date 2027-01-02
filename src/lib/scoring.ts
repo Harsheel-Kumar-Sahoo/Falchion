@@ -122,3 +122,22 @@ export function matchScores(result: Result, branches: BranchScore[] | null): Rec
       }),
   );
 }
+
+/**
+ * The result to show for the saved answers. A detailed quiz that is only partly done
+ * must not wipe out the matches the quick quiz already gave.
+ */
+export function savedResult(all: Question[], mode: Mode, answers: Answers, dimensionIds: string[], branches: BranchScore[] | null) {
+  const result = scoreQuiz(questionsFor(all, mode), answers, dimensionIds, branches);
+  if (mode === 'detailed' && result.status === 'incomplete') {
+    const quick = scoreQuiz(questionsFor(all, 'quick'), answers, dimensionIds, branches);
+    if (quick.top.length) return { ...quick, fromQuick: true };
+  }
+  return { ...result, fromQuick: false };
+}
+
+/** Why a card has no interest match, in words a student can act on. */
+export const noMatchReason = (status: Result['status']) =>
+  status === 'incomplete' ? 'Finish the quiz to see this'
+  : status === 'uniform' ? 'Quiz answers are too similar'
+  : 'Not available';

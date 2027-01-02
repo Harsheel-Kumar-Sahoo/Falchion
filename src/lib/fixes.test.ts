@@ -6,7 +6,7 @@ import { branchIds, dimensionIds, programmes, questions } from './catalog';
 import { matchesInstitute } from './instituteSearch';
 import { searchProgrammes } from './programmeSearch';
 import { isValidRank } from './rankLimits';
-import { questionsFor, scoreQuiz, type Answer } from './scoring';
+import { questionsFor, savedResult, scoreQuiz, type Answer } from './scoring';
 
 const scores = scoreData as unknown as BranchScore[];
 const items = programmes.map((p) => ({
@@ -41,5 +41,15 @@ describe('reported bugs', () => {
     expect(count('CSE')).toBe(count('computer science'));
     expect(count('zzzzqq')).toBe(0);
     expect(matchesInstitute('Indian Institute of Technology Bombay', 'bombai')).toBe(true);
+  });
+});
+
+describe('partly done detailed quiz', () => {
+  it('keeps the quick quiz matches', () => {
+    const quick = questionsFor(questions, 'quick');
+    const answers = Object.fromEntries(quick.map((q, i) => [q.id, ((i % 5) + 1) as Answer]));
+    const result = savedResult(questions, 'detailed', answers, dimensionIds, scores);
+    expect(result.fromQuick).toBe(true);
+    expect(result.top).toHaveLength(5);
   });
 });

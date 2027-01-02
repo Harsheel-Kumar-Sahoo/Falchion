@@ -5,7 +5,7 @@ import { useBranchData } from './branchData';
 import { dimensionIds, questions } from './catalog';
 import { predict } from './predict';
 import { withCurrentBands } from './preferences';
-import { questionsFor, scoreQuiz } from './scoring';
+import { savedResult } from './scoring';
 import { useSaved } from './storage';
 import { useCutoffs } from './useCutoffs';
 
@@ -17,6 +17,6 @@ export function useMyList() {
     () => (data ? predict(data, saved.profile, stateData as Record<string, string[]>).options : []),
     [data, saved.profile],
   );
-  const quiz = scoreQuiz(questionsFor(questions, saved.quiz.mode), saved.quiz.answers, dimensionIds, scores);
+  const quiz = savedResult(questions, saved.quiz.mode, saved.quiz.answers, dimensionIds, scores);
   return { data, choices: withCurrentBands(saved.choices, options), quizBranches: quiz.top.map((r) => r.branchId) };
 }
