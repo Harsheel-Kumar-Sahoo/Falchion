@@ -1,15 +1,19 @@
 import { ArrowRight } from 'lucide-react';
-import { useNavigate } from 'react-router';
+import { Link, useNavigate, useSearchParams } from 'react-router';
 import SortableList from '../components/SortableList';
 import infoData from '../data/institute_info.json';
 import { useBranchData } from '../lib/branchData';
 import { dimensionIds, questions } from '../lib/catalog';
-import { CRITERIA, hasData, type InstituteInfo } from '../lib/ranking';
+import { CRITERIA, hasData, rankOptions, type InstituteInfo } from '../lib/ranking';
 import { questionsFor, scoreQuiz } from '../lib/scoring';
 import { useSaved } from '../lib/storage';
+import { useMyList } from '../lib/useMyList';
 
 export default function Priorities() {
-  const { saved, setRanking, setOnboarded } = useSaved();
+  const { saved, setRanking, setOnboarded, setChoices } = useSaved();
+  const list = useMyList();
+  const [params] = useSearchParams();
+  const forList = params.get('from') === 'list' && saved.choices.length > 0;
   const { scores } = useBranchData();
   const navigate = useNavigate();
   const quiz = scoreQuiz(questionsFor(questions, saved.quiz.mode), saved.quiz.answers, dimensionIds, scores);
@@ -17,7 +21,7 @@ export default function Priorities() {
 
   return (
     <section className="max-w-2xl space-y-5">
-      <p className="eyebrow">Step 3 of 3</p>
+      {!forList && <p className="eyebrow">Step 3 of 3</p>}
       <h1>What do you want most?</h1>
       <p>
         Put the most important at the top. The first one sorts your list; the next ones separate ties. Drag an item, or use
@@ -46,16 +50,28 @@ export default function Priorities() {
           </>
         )}
       />
+      {forList && <p className="card">Sorting replaces the current order of your list. You can still move anything afterwards.</p>}
       <button
         type="button"
         className="btn btn-primary"
+        disabled={forList && list.data === undefined}
         onClick={() => {
+          if (forList) {
+            setChoices(
+              (['JoSAA', 'CSAB'] as const).flatMap((c) =>
+                rankOptions(list.choices.filter((x) => x.counselling === c), saved.ranking, list.quizBranches, infoData as Record<string, InstituteInfo>, saved),
+              ),
+            );
+            navigate('/preferences', { state: { sorted: true } });
+            return;
+          }
           setOnboarded(true);
           navigate('/predict');
         }}
       >
-        Show my institutes and branches <ArrowRight size={18} aria-hidden />
+        {forList ? 'Sort my list' : 'Show my institutes and branches'} <ArrowRight size={18} aria-hidden />
       </button>
+      {forList && <Link to="/preferences" className="btn btn-secondary ml-3">Keep my order</Link>}
     </section>
   );
 }

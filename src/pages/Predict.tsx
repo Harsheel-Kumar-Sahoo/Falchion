@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react';
 import { Link } from 'react-router';
+import FactorSelect from '../components/FactorSelect';
 import OptionCard from '../components/OptionCard';
 import { PersonalFields, ScoreFields } from '../components/ProfileFields';
 import RoundPicker, { type Round } from '../components/RoundPicker';
@@ -12,7 +13,7 @@ import { choiceId } from '../lib/preferences';
 import { useBranchData } from '../lib/branchData';
 import { dimensionIds, programmes, questions } from '../lib/catalog';
 import { predict, type Cutoffs, type Option, type Profile } from '../lib/predict';
-import { CRITERIA, hasData, rankOptions, type InstituteInfo } from '../lib/ranking';
+import { CRITERIA, hasData, rankOptions, type Criterion, type InstituteInfo } from '../lib/ranking';
 import { matchScores, questionsFor, scoreQuiz } from '../lib/scoring';
 import { useSaved } from '../lib/storage';
 
@@ -32,6 +33,7 @@ export default function Predict() {
   const [submitted, setSubmitted] = useState(() => Boolean(saved.profile.homeState && saved.profile.main.common));
   const [onlyMine, setOnlyMine] = useState(saved.ranking[0] === 'interest');
   const [limit, setLimit] = useState(PAGE);
+  const [only, setOnly] = useState<Criterion | ''>('');
   const [when, setWhen] = useState<Round | null>(null); // null = latest ranks
   const [picking, setPicking] = useState(false);
   const profile = saved.profile;
@@ -74,10 +76,11 @@ export default function Predict() {
   const result =
     submitted && data ? predict(when ? { ...data, rows: data.rows.filter(inRound) } : data, profile, STATES_BY_INSTITUTE) : null;
   const branch = (o: Option) => branchOf.get(o.programme) ?? '';
+  const order = only ? [only] : saved.ranking;
   const eligible = result?.options.filter((o) => !onlyMine || !mine.length || mine.includes(branch(o)));
-  const shown = eligible && rankOptions(eligible.map((o) => ({ ...o, branchId: branch(o) })), saved.ranking, mine, INFO, saved);
-  const used = saved.ranking.filter((c) => hasData(c, INFO, mine, saved));
-  const unused = saved.ranking.filter((c) => !hasData(c, INFO, mine, saved));
+  const shown = eligible && rankOptions(eligible.map((o) => ({ ...o, branchId: branch(o) })), order, mine, INFO, saved);
+  const used = order.filter((c) => hasData(c, INFO, mine, saved));
+  const unused = order.filter((c) => !hasData(c, INFO, mine, saved));
 
   // Latest year and round in the data, to warn if later rounds are missing
   const latestYear = Math.max(...(data?.rows.map((r) => r[6]) ?? [0]));
@@ -163,6 +166,7 @@ export default function Predict() {
       {result && (
         <>
           <div className="space-y-2">
+            <FactorSelect value={only} quizBranches={mine} all="All my priorities, in order" onChange={(v) => { setOnly(v); setLimit(PAGE); }} />
             <p>
               <strong>Ordered by:</strong> {used.map((c) => CRITERIA[c].title).join(', then ')}.
             </p>

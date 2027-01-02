@@ -52,7 +52,7 @@ export interface InstituteInfo {
 }
 
 const salaryOf = (i?: InstituteInfo) => i?.placement?.medianSalaryInr;
-const CHANCE = { Safe: 2, Moderate: 1, Ambitious: 0 };
+const CHANCE = { Safe: 2, Moderate: 1, Ambitious: 0, 'Out of range': -1 };
 
 /** A published figure counts only when at least this many institutes have it. */
 export const MIN_FIGURES = 15;
@@ -67,7 +67,7 @@ export interface Rankable {
   institute: string;
   branchId: string;
   median: number; // closing rank
-  band: BandId;
+  band: BandId | 'Out of range';
 }
 
 /** A criterion can only be used if we know enough to apply it. */

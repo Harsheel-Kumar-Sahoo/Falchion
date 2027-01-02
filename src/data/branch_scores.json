@@ -1,0 +1,2797 @@
+[
+ {
+  "branchId": "civil",
+  "scores": {
+   "abstract-math-and-proofs": {
+    "score": 2,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "physical-laws-and-modeling": {
+    "score": 3,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "molecules-chemistry-and-materials": {
+    "score": 2,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "living-systems-and-healthcare": {
+    "score": 0,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "software-logic-and-algorithms": {
+    "score": 1,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "data-evidence-and-prediction": {
+    "score": 2,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "circuits-chips-and-signals": {
+    "score": 0,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "machines-structures-and-moving-things": {
+    "score": 5,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "visual-design-form-and-spatial-creativity": {
+    "score": 3,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "systems-business-and-organizing": {
+    "score": 3,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "civic-climate-and-societal-impact": {
+    "score": 5,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "hands-on-lab-workshop-and-making": {
+    "score": 4,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   }
+  }
+ },
+ {
+  "branchId": "cse",
+  "scores": {
+   "abstract-math-and-proofs": {
+    "score": 4,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "physical-laws-and-modeling": {
+    "score": 1,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "molecules-chemistry-and-materials": {
+    "score": 0,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "living-systems-and-healthcare": {
+    "score": 0,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "software-logic-and-algorithms": {
+    "score": 5,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "data-evidence-and-prediction": {
+    "score": 4,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "circuits-chips-and-signals": {
+    "score": 1,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "machines-structures-and-moving-things": {
+    "score": 0,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "visual-design-form-and-spatial-creativity": {
+    "score": 1,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "systems-business-and-organizing": {
+    "score": 2,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "civic-climate-and-societal-impact": {
+    "score": 1,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "hands-on-lab-workshop-and-making": {
+    "score": 1,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   }
+  }
+ },
+ {
+  "branchId": "ee",
+  "scores": {
+   "abstract-math-and-proofs": {
+    "score": 3,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "physical-laws-and-modeling": {
+    "score": 5,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "molecules-chemistry-and-materials": {
+    "score": 1,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "living-systems-and-healthcare": {
+    "score": 0,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "software-logic-and-algorithms": {
+    "score": 2,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "data-evidence-and-prediction": {
+    "score": 2,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "circuits-chips-and-signals": {
+    "score": 5,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "machines-structures-and-moving-things": {
+    "score": 3,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "visual-design-form-and-spatial-creativity": {
+    "score": 0,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "systems-business-and-organizing": {
+    "score": 1,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "civic-climate-and-societal-impact": {
+    "score": 3,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "hands-on-lab-workshop-and-making": {
+    "score": 4,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   }
+  }
+ },
+ {
+  "branchId": "ece",
+  "scores": {
+   "abstract-math-and-proofs": {
+    "score": 3,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "physical-laws-and-modeling": {
+    "score": 4,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "molecules-chemistry-and-materials": {
+    "score": 1,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "living-systems-and-healthcare": {
+    "score": 1,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "software-logic-and-algorithms": {
+    "score": 3,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "data-evidence-and-prediction": {
+    "score": 2,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "circuits-chips-and-signals": {
+    "score": 5,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "machines-structures-and-moving-things": {
+    "score": 2,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "visual-design-form-and-spatial-creativity": {
+    "score": 0,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "systems-business-and-organizing": {
+    "score": 1,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "civic-climate-and-societal-impact": {
+    "score": 1,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "hands-on-lab-workshop-and-making": {
+    "score": 4,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   }
+  }
+ },
+ {
+  "branchId": "engineering-physics",
+  "scores": {
+   "abstract-math-and-proofs": {
+    "score": 4,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "physical-laws-and-modeling": {
+    "score": 5,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "molecules-chemistry-and-materials": {
+    "score": 3,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "living-systems-and-healthcare": {
+    "score": 1,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "software-logic-and-algorithms": {
+    "score": 2,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "data-evidence-and-prediction": {
+    "score": 3,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "circuits-chips-and-signals": {
+    "score": 3,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "machines-structures-and-moving-things": {
+    "score": 2,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "visual-design-form-and-spatial-creativity": {
+    "score": 0,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "systems-business-and-organizing": {
+    "score": 0,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "civic-climate-and-societal-impact": {
+    "score": 1,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "hands-on-lab-workshop-and-making": {
+    "score": 3,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   }
+  }
+ },
+ {
+  "branchId": "math-computing",
+  "scores": {
+   "abstract-math-and-proofs": {
+    "score": 5,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "physical-laws-and-modeling": {
+    "score": 2,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "molecules-chemistry-and-materials": {
+    "score": 0,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "living-systems-and-healthcare": {
+    "score": 0,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "software-logic-and-algorithms": {
+    "score": 4,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "data-evidence-and-prediction": {
+    "score": 5,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "circuits-chips-and-signals": {
+    "score": 0,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "machines-structures-and-moving-things": {
+    "score": 0,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "visual-design-form-and-spatial-creativity": {
+    "score": 0,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "systems-business-and-organizing": {
+    "score": 2,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "civic-climate-and-societal-impact": {
+    "score": 0,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "hands-on-lab-workshop-and-making": {
+    "score": 0,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   }
+  }
+ },
+ {
+  "branchId": "mechanical",
+  "scores": {
+   "abstract-math-and-proofs": {
+    "score": 3,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "physical-laws-and-modeling": {
+    "score": 5,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "molecules-chemistry-and-materials": {
+    "score": 2,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "living-systems-and-healthcare": {
+    "score": 0,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "software-logic-and-algorithms": {
+    "score": 1,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "data-evidence-and-prediction": {
+    "score": 2,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "circuits-chips-and-signals": {
+    "score": 1,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "machines-structures-and-moving-things": {
+    "score": 5,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "visual-design-form-and-spatial-creativity": {
+    "score": 3,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "systems-business-and-organizing": {
+    "score": 2,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "civic-climate-and-societal-impact": {
+    "score": 2,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "hands-on-lab-workshop-and-making": {
+    "score": 5,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   }
+  }
+ },
+ {
+  "branchId": "metallurgy-materials",
+  "scores": {
+   "abstract-math-and-proofs": {
+    "score": 2,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "physical-laws-and-modeling": {
+    "score": 3,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "molecules-chemistry-and-materials": {
+    "score": 5,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "living-systems-and-healthcare": {
+    "score": 1,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "software-logic-and-algorithms": {
+    "score": 1,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "data-evidence-and-prediction": {
+    "score": 2,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "circuits-chips-and-signals": {
+    "score": 1,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "machines-structures-and-moving-things": {
+    "score": 3,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "visual-design-form-and-spatial-creativity": {
+    "score": 0,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "systems-business-and-organizing": {
+    "score": 1,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "civic-climate-and-societal-impact": {
+    "score": 2,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "hands-on-lab-workshop-and-making": {
+    "score": 4,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   }
+  }
+ },
+ {
+  "branchId": "aerospace",
+  "scores": {
+   "abstract-math-and-proofs": {
+    "score": 4,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "physical-laws-and-modeling": {
+    "score": 5,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "molecules-chemistry-and-materials": {
+    "score": 2,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "living-systems-and-healthcare": {
+    "score": 0,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "software-logic-and-algorithms": {
+    "score": 2,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "data-evidence-and-prediction": {
+    "score": 3,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "circuits-chips-and-signals": {
+    "score": 2,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "machines-structures-and-moving-things": {
+    "score": 5,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "visual-design-form-and-spatial-creativity": {
+    "score": 2,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "systems-business-and-organizing": {
+    "score": 1,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "civic-climate-and-societal-impact": {
+    "score": 1,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "hands-on-lab-workshop-and-making": {
+    "score": 3,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   }
+  }
+ },
+ {
+  "branchId": "chemical",
+  "scores": {
+   "abstract-math-and-proofs": {
+    "score": 3,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "physical-laws-and-modeling": {
+    "score": 3,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "molecules-chemistry-and-materials": {
+    "score": 5,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "living-systems-and-healthcare": {
+    "score": 2,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "software-logic-and-algorithms": {
+    "score": 1,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "data-evidence-and-prediction": {
+    "score": 2,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "circuits-chips-and-signals": {
+    "score": 0,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "machines-structures-and-moving-things": {
+    "score": 3,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "visual-design-form-and-spatial-creativity": {
+    "score": 0,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "systems-business-and-organizing": {
+    "score": 2,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "civic-climate-and-societal-impact": {
+    "score": 3,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "hands-on-lab-workshop-and-making": {
+    "score": 4,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   }
+  }
+ },
+ {
+  "branchId": "environmental-engg",
+  "scores": {
+   "abstract-math-and-proofs": {
+    "score": 2,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "physical-laws-and-modeling": {
+    "score": 2,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "molecules-chemistry-and-materials": {
+    "score": 4,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "living-systems-and-healthcare": {
+    "score": 3,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "software-logic-and-algorithms": {
+    "score": 1,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "data-evidence-and-prediction": {
+    "score": 3,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "circuits-chips-and-signals": {
+    "score": 0,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "machines-structures-and-moving-things": {
+    "score": 2,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "visual-design-form-and-spatial-creativity": {
+    "score": 1,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "systems-business-and-organizing": {
+    "score": 2,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "civic-climate-and-societal-impact": {
+    "score": 5,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "hands-on-lab-workshop-and-making": {
+    "score": 4,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   }
+  }
+ },
+ {
+  "branchId": "production-industrial",
+  "scores": {
+   "abstract-math-and-proofs": {
+    "score": 2,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "physical-laws-and-modeling": {
+    "score": 2,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "molecules-chemistry-and-materials": {
+    "score": 1,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "living-systems-and-healthcare": {
+    "score": 0,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "software-logic-and-algorithms": {
+    "score": 2,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "data-evidence-and-prediction": {
+    "score": 4,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "circuits-chips-and-signals": {
+    "score": 0,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "machines-structures-and-moving-things": {
+    "score": 4,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "visual-design-form-and-spatial-creativity": {
+    "score": 2,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "systems-business-and-organizing": {
+    "score": 5,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "civic-climate-and-societal-impact": {
+    "score": 2,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "hands-on-lab-workshop-and-making": {
+    "score": 3,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   }
+  }
+ },
+ {
+  "branchId": "energy-sustainability",
+  "scores": {
+   "abstract-math-and-proofs": {
+    "score": 2,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "physical-laws-and-modeling": {
+    "score": 4,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "molecules-chemistry-and-materials": {
+    "score": 3,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "living-systems-and-healthcare": {
+    "score": 1,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "software-logic-and-algorithms": {
+    "score": 1,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "data-evidence-and-prediction": {
+    "score": 2,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "circuits-chips-and-signals": {
+    "score": 3,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "machines-structures-and-moving-things": {
+    "score": 3,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "visual-design-form-and-spatial-creativity": {
+    "score": 1,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "systems-business-and-organizing": {
+    "score": 2,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "civic-climate-and-societal-impact": {
+    "score": 5,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "hands-on-lab-workshop-and-making": {
+    "score": 3,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   }
+  }
+ },
+ {
+  "branchId": "pure-sciences-non-engg",
+  "scores": {
+   "abstract-math-and-proofs": {
+    "score": 4,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "physical-laws-and-modeling": {
+    "score": 4,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "molecules-chemistry-and-materials": {
+    "score": 4,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "living-systems-and-healthcare": {
+    "score": 2,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "software-logic-and-algorithms": {
+    "score": 1,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "data-evidence-and-prediction": {
+    "score": 3,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "circuits-chips-and-signals": {
+    "score": 0,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "machines-structures-and-moving-things": {
+    "score": 0,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "visual-design-form-and-spatial-creativity": {
+    "score": 0,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "systems-business-and-organizing": {
+    "score": 0,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "civic-climate-and-societal-impact": {
+    "score": 1,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "hands-on-lab-workshop-and-making": {
+    "score": 3,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   }
+  }
+ },
+ {
+  "branchId": "economics-non-engg",
+  "scores": {
+   "abstract-math-and-proofs": {
+    "score": 4,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "physical-laws-and-modeling": {
+    "score": 0,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "molecules-chemistry-and-materials": {
+    "score": 0,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "living-systems-and-healthcare": {
+    "score": 0,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "software-logic-and-algorithms": {
+    "score": 2,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "data-evidence-and-prediction": {
+    "score": 5,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "circuits-chips-and-signals": {
+    "score": 0,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "machines-structures-and-moving-things": {
+    "score": 0,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "visual-design-form-and-spatial-creativity": {
+    "score": 0,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "systems-business-and-organizing": {
+    "score": 5,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "civic-climate-and-societal-impact": {
+    "score": 3,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "hands-on-lab-workshop-and-making": {
+    "score": 0,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   }
+  }
+ },
+ {
+  "branchId": "earth-sciences-non-engg",
+  "scores": {
+   "abstract-math-and-proofs": {
+    "score": 2,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "physical-laws-and-modeling": {
+    "score": 4,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "molecules-chemistry-and-materials": {
+    "score": 3,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "living-systems-and-healthcare": {
+    "score": 1,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "software-logic-and-algorithms": {
+    "score": 1,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "data-evidence-and-prediction": {
+    "score": 3,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "circuits-chips-and-signals": {
+    "score": 0,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "machines-structures-and-moving-things": {
+    "score": 1,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "visual-design-form-and-spatial-creativity": {
+    "score": 1,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "systems-business-and-organizing": {
+    "score": 0,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "civic-climate-and-societal-impact": {
+    "score": 4,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "hands-on-lab-workshop-and-making": {
+    "score": 3,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   }
+  }
+ },
+ {
+  "branchId": "general-engg-science",
+  "scores": {
+   "abstract-math-and-proofs": {
+    "score": 3,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "physical-laws-and-modeling": {
+    "score": 3,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "molecules-chemistry-and-materials": {
+    "score": 2,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "living-systems-and-healthcare": {
+    "score": 1,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "software-logic-and-algorithms": {
+    "score": 3,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "data-evidence-and-prediction": {
+    "score": 3,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "circuits-chips-and-signals": {
+    "score": 2,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "machines-structures-and-moving-things": {
+    "score": 3,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "visual-design-form-and-spatial-creativity": {
+    "score": 2,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "systems-business-and-organizing": {
+    "score": 2,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "civic-climate-and-societal-impact": {
+    "score": 2,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "hands-on-lab-workshop-and-making": {
+    "score": 3,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   }
+  }
+ },
+ {
+  "branchId": "vlsi-microelectronics",
+  "scores": {
+   "abstract-math-and-proofs": {
+    "score": 3,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "physical-laws-and-modeling": {
+    "score": 4,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "molecules-chemistry-and-materials": {
+    "score": 2,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "living-systems-and-healthcare": {
+    "score": 0,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "software-logic-and-algorithms": {
+    "score": 3,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "data-evidence-and-prediction": {
+    "score": 1,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "circuits-chips-and-signals": {
+    "score": 5,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "machines-structures-and-moving-things": {
+    "score": 1,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "visual-design-form-and-spatial-creativity": {
+    "score": 1,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "systems-business-and-organizing": {
+    "score": 0,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "civic-climate-and-societal-impact": {
+    "score": 0,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "hands-on-lab-workshop-and-making": {
+    "score": 3,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   }
+  }
+ },
+ {
+  "branchId": "biotech-bioengg",
+  "scores": {
+   "abstract-math-and-proofs": {
+    "score": 2,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "physical-laws-and-modeling": {
+    "score": 1,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "molecules-chemistry-and-materials": {
+    "score": 4,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "living-systems-and-healthcare": {
+    "score": 5,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "software-logic-and-algorithms": {
+    "score": 1,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "data-evidence-and-prediction": {
+    "score": 3,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "circuits-chips-and-signals": {
+    "score": 0,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "machines-structures-and-moving-things": {
+    "score": 0,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "visual-design-form-and-spatial-creativity": {
+    "score": 0,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "systems-business-and-organizing": {
+    "score": 1,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "civic-climate-and-societal-impact": {
+    "score": 3,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "hands-on-lab-workshop-and-making": {
+    "score": 4,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   }
+  }
+ },
+ {
+  "branchId": "quantum-computing",
+  "scores": {
+   "abstract-math-and-proofs": {
+    "score": 5,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "physical-laws-and-modeling": {
+    "score": 5,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "molecules-chemistry-and-materials": {
+    "score": 2,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "living-systems-and-healthcare": {
+    "score": 0,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "software-logic-and-algorithms": {
+    "score": 4,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "data-evidence-and-prediction": {
+    "score": 2,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "circuits-chips-and-signals": {
+    "score": 3,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "machines-structures-and-moving-things": {
+    "score": 0,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "visual-design-form-and-spatial-creativity": {
+    "score": 0,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "systems-business-and-organizing": {
+    "score": 0,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "civic-climate-and-societal-impact": {
+    "score": 0,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "hands-on-lab-workshop-and-making": {
+    "score": 2,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   }
+  }
+ },
+ {
+  "branchId": "agricultural-food-dairy",
+  "scores": {
+   "abstract-math-and-proofs": {
+    "score": 1,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "physical-laws-and-modeling": {
+    "score": 2,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "molecules-chemistry-and-materials": {
+    "score": 3,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "living-systems-and-healthcare": {
+    "score": 4,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "software-logic-and-algorithms": {
+    "score": 0,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "data-evidence-and-prediction": {
+    "score": 2,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "circuits-chips-and-signals": {
+    "score": 0,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "machines-structures-and-moving-things": {
+    "score": 3,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "visual-design-form-and-spatial-creativity": {
+    "score": 1,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "systems-business-and-organizing": {
+    "score": 2,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "civic-climate-and-societal-impact": {
+    "score": 5,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "hands-on-lab-workshop-and-making": {
+    "score": 4,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   }
+  }
+ },
+ {
+  "branchId": "ai-ds",
+  "scores": {
+   "abstract-math-and-proofs": {
+    "score": 4,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "physical-laws-and-modeling": {
+    "score": 1,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "molecules-chemistry-and-materials": {
+    "score": 0,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "living-systems-and-healthcare": {
+    "score": 1,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "software-logic-and-algorithms": {
+    "score": 4,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "data-evidence-and-prediction": {
+    "score": 5,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "circuits-chips-and-signals": {
+    "score": 0,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "machines-structures-and-moving-things": {
+    "score": 0,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "visual-design-form-and-spatial-creativity": {
+    "score": 1,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "systems-business-and-organizing": {
+    "score": 2,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "civic-climate-and-societal-impact": {
+    "score": 2,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "hands-on-lab-workshop-and-making": {
+    "score": 1,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   }
+  }
+ },
+ {
+  "branchId": "design",
+  "scores": {
+   "abstract-math-and-proofs": {
+    "score": 0,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "physical-laws-and-modeling": {
+    "score": 1,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "molecules-chemistry-and-materials": {
+    "score": 1,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "living-systems-and-healthcare": {
+    "score": 1,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "software-logic-and-algorithms": {
+    "score": 2,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "data-evidence-and-prediction": {
+    "score": 1,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "circuits-chips-and-signals": {
+    "score": 0,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "machines-structures-and-moving-things": {
+    "score": 2,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "visual-design-form-and-spatial-creativity": {
+    "score": 5,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "systems-business-and-organizing": {
+    "score": 2,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "civic-climate-and-societal-impact": {
+    "score": 2,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "hands-on-lab-workshop-and-making": {
+    "score": 4,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   }
+  }
+ },
+ {
+  "branchId": "textile-fashion-printing",
+  "scores": {
+   "abstract-math-and-proofs": {
+    "score": 1,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "physical-laws-and-modeling": {
+    "score": 1,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "molecules-chemistry-and-materials": {
+    "score": 4,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "living-systems-and-healthcare": {
+    "score": 0,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "software-logic-and-algorithms": {
+    "score": 0,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "data-evidence-and-prediction": {
+    "score": 1,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "circuits-chips-and-signals": {
+    "score": 0,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "machines-structures-and-moving-things": {
+    "score": 3,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "visual-design-form-and-spatial-creativity": {
+    "score": 4,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "systems-business-and-organizing": {
+    "score": 2,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "civic-climate-and-societal-impact": {
+    "score": 1,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "hands-on-lab-workshop-and-making": {
+    "score": 4,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   }
+  }
+ },
+ {
+  "branchId": "computational-engg",
+  "scores": {
+   "abstract-math-and-proofs": {
+    "score": 5,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "physical-laws-and-modeling": {
+    "score": 4,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "molecules-chemistry-and-materials": {
+    "score": 1,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "living-systems-and-healthcare": {
+    "score": 0,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "software-logic-and-algorithms": {
+    "score": 4,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "data-evidence-and-prediction": {
+    "score": 4,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "circuits-chips-and-signals": {
+    "score": 1,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "machines-structures-and-moving-things": {
+    "score": 2,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "visual-design-form-and-spatial-creativity": {
+    "score": 1,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "systems-business-and-organizing": {
+    "score": 0,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "civic-climate-and-societal-impact": {
+    "score": 1,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "hands-on-lab-workshop-and-making": {
+    "score": 1,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   }
+  }
+ },
+ {
+  "branchId": "biomedical",
+  "scores": {
+   "abstract-math-and-proofs": {
+    "score": 2,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "physical-laws-and-modeling": {
+    "score": 3,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "molecules-chemistry-and-materials": {
+    "score": 3,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "living-systems-and-healthcare": {
+    "score": 5,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "software-logic-and-algorithms": {
+    "score": 2,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "data-evidence-and-prediction": {
+    "score": 3,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "circuits-chips-and-signals": {
+    "score": 3,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "machines-structures-and-moving-things": {
+    "score": 2,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "visual-design-form-and-spatial-creativity": {
+    "score": 2,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "systems-business-and-organizing": {
+    "score": 1,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "civic-climate-and-societal-impact": {
+    "score": 4,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "hands-on-lab-workshop-and-making": {
+    "score": 4,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   }
+  }
+ },
+ {
+  "branchId": "instrumentation",
+  "scores": {
+   "abstract-math-and-proofs": {
+    "score": 3,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "physical-laws-and-modeling": {
+    "score": 4,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "molecules-chemistry-and-materials": {
+    "score": 1,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "living-systems-and-healthcare": {
+    "score": 2,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "software-logic-and-algorithms": {
+    "score": 2,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "data-evidence-and-prediction": {
+    "score": 3,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "circuits-chips-and-signals": {
+    "score": 5,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "machines-structures-and-moving-things": {
+    "score": 3,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "visual-design-form-and-spatial-creativity": {
+    "score": 0,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "systems-business-and-organizing": {
+    "score": 1,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "civic-climate-and-societal-impact": {
+    "score": 1,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "hands-on-lab-workshop-and-making": {
+    "score": 4,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   }
+  }
+ },
+ {
+  "branchId": "mining",
+  "scores": {
+   "abstract-math-and-proofs": {
+    "score": 1,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "physical-laws-and-modeling": {
+    "score": 3,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "molecules-chemistry-and-materials": {
+    "score": 3,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "living-systems-and-healthcare": {
+    "score": 0,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "software-logic-and-algorithms": {
+    "score": 0,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "data-evidence-and-prediction": {
+    "score": 2,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "circuits-chips-and-signals": {
+    "score": 0,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "machines-structures-and-moving-things": {
+    "score": 5,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "visual-design-form-and-spatial-creativity": {
+    "score": 0,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "systems-business-and-organizing": {
+    "score": 3,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "civic-climate-and-societal-impact": {
+    "score": 2,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "hands-on-lab-workshop-and-making": {
+    "score": 4,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   }
+  }
+ },
+ {
+  "branchId": "ocean-maritime",
+  "scores": {
+   "abstract-math-and-proofs": {
+    "score": 3,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "physical-laws-and-modeling": {
+    "score": 4,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "molecules-chemistry-and-materials": {
+    "score": 1,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "living-systems-and-healthcare": {
+    "score": 1,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "software-logic-and-algorithms": {
+    "score": 1,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "data-evidence-and-prediction": {
+    "score": 2,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "circuits-chips-and-signals": {
+    "score": 1,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "machines-structures-and-moving-things": {
+    "score": 5,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "visual-design-form-and-spatial-creativity": {
+    "score": 2,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "systems-business-and-organizing": {
+    "score": 2,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "civic-climate-and-societal-impact": {
+    "score": 3,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "hands-on-lab-workshop-and-making": {
+    "score": 3,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   }
+  }
+ },
+ {
+  "branchId": "ai",
+  "scores": {
+   "abstract-math-and-proofs": {
+    "score": 5,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "physical-laws-and-modeling": {
+    "score": 1,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "molecules-chemistry-and-materials": {
+    "score": 0,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "living-systems-and-healthcare": {
+    "score": 1,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "software-logic-and-algorithms": {
+    "score": 5,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "data-evidence-and-prediction": {
+    "score": 5,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "circuits-chips-and-signals": {
+    "score": 1,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "machines-structures-and-moving-things": {
+    "score": 1,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "visual-design-form-and-spatial-creativity": {
+    "score": 1,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "systems-business-and-organizing": {
+    "score": 1,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "civic-climate-and-societal-impact": {
+    "score": 2,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "hands-on-lab-workshop-and-making": {
+    "score": 1,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   }
+  }
+ },
+ {
+  "branchId": "arch-non-engg",
+  "scores": {
+   "abstract-math-and-proofs": {
+    "score": 1,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "physical-laws-and-modeling": {
+    "score": 2,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "molecules-chemistry-and-materials": {
+    "score": 1,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "living-systems-and-healthcare": {
+    "score": 0,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "software-logic-and-algorithms": {
+    "score": 1,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "data-evidence-and-prediction": {
+    "score": 1,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "circuits-chips-and-signals": {
+    "score": 0,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "machines-structures-and-moving-things": {
+    "score": 3,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "visual-design-form-and-spatial-creativity": {
+    "score": 5,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "systems-business-and-organizing": {
+    "score": 2,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "civic-climate-and-societal-impact": {
+    "score": 4,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "hands-on-lab-workshop-and-making": {
+    "score": 3,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   }
+  }
+ },
+ {
+  "branchId": "chemical-science-tech",
+  "scores": {
+   "abstract-math-and-proofs": {
+    "score": 2,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "physical-laws-and-modeling": {
+    "score": 3,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "molecules-chemistry-and-materials": {
+    "score": 5,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "living-systems-and-healthcare": {
+    "score": 3,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "software-logic-and-algorithms": {
+    "score": 1,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "data-evidence-and-prediction": {
+    "score": 2,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "circuits-chips-and-signals": {
+    "score": 0,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "machines-structures-and-moving-things": {
+    "score": 1,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "visual-design-form-and-spatial-creativity": {
+    "score": 0,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "systems-business-and-organizing": {
+    "score": 1,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "civic-climate-and-societal-impact": {
+    "score": 3,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "hands-on-lab-workshop-and-making": {
+    "score": 4,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   }
+  }
+ },
+ {
+  "branchId": "data-science",
+  "scores": {
+   "abstract-math-and-proofs": {
+    "score": 4,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "physical-laws-and-modeling": {
+    "score": 0,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "molecules-chemistry-and-materials": {
+    "score": 0,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "living-systems-and-healthcare": {
+    "score": 1,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "software-logic-and-algorithms": {
+    "score": 4,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "data-evidence-and-prediction": {
+    "score": 5,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "circuits-chips-and-signals": {
+    "score": 0,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "machines-structures-and-moving-things": {
+    "score": 0,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "visual-design-form-and-spatial-creativity": {
+    "score": 1,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "systems-business-and-organizing": {
+    "score": 3,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "civic-climate-and-societal-impact": {
+    "score": 2,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "hands-on-lab-workshop-and-making": {
+    "score": 0,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   }
+  }
+ },
+ {
+  "branchId": "eee",
+  "scores": {
+   "abstract-math-and-proofs": {
+    "score": 3,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "physical-laws-and-modeling": {
+    "score": 4,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "molecules-chemistry-and-materials": {
+    "score": 1,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "living-systems-and-healthcare": {
+    "score": 0,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "software-logic-and-algorithms": {
+    "score": 2,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "data-evidence-and-prediction": {
+    "score": 2,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "circuits-chips-and-signals": {
+    "score": 5,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "machines-structures-and-moving-things": {
+    "score": 3,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "visual-design-form-and-spatial-creativity": {
+    "score": 0,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "systems-business-and-organizing": {
+    "score": 1,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "civic-climate-and-societal-impact": {
+    "score": 3,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "hands-on-lab-workshop-and-making": {
+    "score": 4,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   }
+  }
+ },
+ {
+  "branchId": "cyber-security",
+  "scores": {
+   "abstract-math-and-proofs": {
+    "score": 3,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "physical-laws-and-modeling": {
+    "score": 1,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "molecules-chemistry-and-materials": {
+    "score": 0,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "living-systems-and-healthcare": {
+    "score": 0,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "software-logic-and-algorithms": {
+    "score": 5,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "data-evidence-and-prediction": {
+    "score": 3,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "circuits-chips-and-signals": {
+    "score": 2,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "machines-structures-and-moving-things": {
+    "score": 0,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "visual-design-form-and-spatial-creativity": {
+    "score": 0,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "systems-business-and-organizing": {
+    "score": 2,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "civic-climate-and-societal-impact": {
+    "score": 3,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "hands-on-lab-workshop-and-making": {
+    "score": 2,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   }
+  }
+ },
+ {
+  "branchId": "ai-ml",
+  "scores": {
+   "abstract-math-and-proofs": {
+    "score": 5,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "physical-laws-and-modeling": {
+    "score": 1,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "molecules-chemistry-and-materials": {
+    "score": 0,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "living-systems-and-healthcare": {
+    "score": 1,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "software-logic-and-algorithms": {
+    "score": 5,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "data-evidence-and-prediction": {
+    "score": 5,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "circuits-chips-and-signals": {
+    "score": 1,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "machines-structures-and-moving-things": {
+    "score": 1,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "visual-design-form-and-spatial-creativity": {
+    "score": 1,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "systems-business-and-organizing": {
+    "score": 1,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "civic-climate-and-societal-impact": {
+    "score": 1,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "hands-on-lab-workshop-and-making": {
+    "score": 1,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   }
+  }
+ },
+ {
+  "branchId": "iot-cps",
+  "scores": {
+   "abstract-math-and-proofs": {
+    "score": 2,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "physical-laws-and-modeling": {
+    "score": 3,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "molecules-chemistry-and-materials": {
+    "score": 0,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "living-systems-and-healthcare": {
+    "score": 1,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "software-logic-and-algorithms": {
+    "score": 4,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "data-evidence-and-prediction": {
+    "score": 3,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "circuits-chips-and-signals": {
+    "score": 4,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "machines-structures-and-moving-things": {
+    "score": 2,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "visual-design-form-and-spatial-creativity": {
+    "score": 1,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "systems-business-and-organizing": {
+    "score": 1,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "civic-climate-and-societal-impact": {
+    "score": 2,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "hands-on-lab-workshop-and-making": {
+    "score": 4,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   }
+  }
+ },
+ {
+  "branchId": "robotics-automation",
+  "scores": {
+   "abstract-math-and-proofs": {
+    "score": 3,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "physical-laws-and-modeling": {
+    "score": 4,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "molecules-chemistry-and-materials": {
+    "score": 0,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "living-systems-and-healthcare": {
+    "score": 1,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "software-logic-and-algorithms": {
+    "score": 4,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "data-evidence-and-prediction": {
+    "score": 3,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "circuits-chips-and-signals": {
+    "score": 4,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "machines-structures-and-moving-things": {
+    "score": 5,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "visual-design-form-and-spatial-creativity": {
+    "score": 2,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "systems-business-and-organizing": {
+    "score": 1,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "civic-climate-and-societal-impact": {
+    "score": 1,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "hands-on-lab-workshop-and-making": {
+    "score": 5,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   }
+  }
+ },
+ {
+  "branchId": "it-business-info",
+  "scores": {
+   "abstract-math-and-proofs": {
+    "score": 2,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "physical-laws-and-modeling": {
+    "score": 0,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "molecules-chemistry-and-materials": {
+    "score": 0,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "living-systems-and-healthcare": {
+    "score": 0,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "software-logic-and-algorithms": {
+    "score": 4,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "data-evidence-and-prediction": {
+    "score": 3,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "circuits-chips-and-signals": {
+    "score": 0,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "machines-structures-and-moving-things": {
+    "score": 0,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "visual-design-form-and-spatial-creativity": {
+    "score": 2,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "systems-business-and-organizing": {
+    "score": 4,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "civic-climate-and-societal-impact": {
+    "score": 1,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "hands-on-lab-workshop-and-making": {
+    "score": 0,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   }
+  }
+ },
+ {
+  "branchId": "dual-engg-mba",
+  "scores": {
+   "abstract-math-and-proofs": {
+    "score": 2,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "physical-laws-and-modeling": {
+    "score": 2,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "molecules-chemistry-and-materials": {
+    "score": 1,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "living-systems-and-healthcare": {
+    "score": 0,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "software-logic-and-algorithms": {
+    "score": 2,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "data-evidence-and-prediction": {
+    "score": 3,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "circuits-chips-and-signals": {
+    "score": 1,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "machines-structures-and-moving-things": {
+    "score": 2,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "visual-design-form-and-spatial-creativity": {
+    "score": 1,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "systems-business-and-organizing": {
+    "score": 5,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "civic-climate-and-societal-impact": {
+    "score": 2,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "hands-on-lab-workshop-and-making": {
+    "score": 1,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   }
+  }
+ },
+ {
+  "branchId": "cs-business",
+  "scores": {
+   "abstract-math-and-proofs": {
+    "score": 3,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "physical-laws-and-modeling": {
+    "score": 0,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "molecules-chemistry-and-materials": {
+    "score": 0,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "living-systems-and-healthcare": {
+    "score": 0,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "software-logic-and-algorithms": {
+    "score": 4,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "data-evidence-and-prediction": {
+    "score": 4,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "circuits-chips-and-signals": {
+    "score": 0,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "machines-structures-and-moving-things": {
+    "score": 0,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "visual-design-form-and-spatial-creativity": {
+    "score": 1,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "systems-business-and-organizing": {
+    "score": 5,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "civic-climate-and-societal-impact": {
+    "score": 1,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "hands-on-lab-workshop-and-making": {
+    "score": 0,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   }
+  }
+ },
+ {
+  "branchId": "hci-gaming",
+  "scores": {
+   "abstract-math-and-proofs": {
+    "score": 2,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "physical-laws-and-modeling": {
+    "score": 1,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "molecules-chemistry-and-materials": {
+    "score": 0,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "living-systems-and-healthcare": {
+    "score": 1,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "software-logic-and-algorithms": {
+    "score": 4,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "data-evidence-and-prediction": {
+    "score": 2,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "circuits-chips-and-signals": {
+    "score": 1,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "machines-structures-and-moving-things": {
+    "score": 0,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "visual-design-form-and-spatial-creativity": {
+    "score": 5,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "systems-business-and-organizing": {
+    "score": 2,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "civic-climate-and-societal-impact": {
+    "score": 1,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "hands-on-lab-workshop-and-making": {
+    "score": 2,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   }
+  }
+ },
+ {
+  "branchId": "planning-non-engg",
+  "scores": {
+   "abstract-math-and-proofs": {
+    "score": 1,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "physical-laws-and-modeling": {
+    "score": 1,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "molecules-chemistry-and-materials": {
+    "score": 0,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "living-systems-and-healthcare": {
+    "score": 1,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "software-logic-and-algorithms": {
+    "score": 1,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "data-evidence-and-prediction": {
+    "score": 3,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "circuits-chips-and-signals": {
+    "score": 0,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "machines-structures-and-moving-things": {
+    "score": 1,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "visual-design-form-and-spatial-creativity": {
+    "score": 4,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "systems-business-and-organizing": {
+    "score": 4,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "civic-climate-and-societal-impact": {
+    "score": 5,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   },
+   "hands-on-lab-workshop-and-making": {
+    "score": 1,
+    "reason": "Draft estimate, needs review",
+    "basis": "judgement"
+   }
+  }
+ }
+]

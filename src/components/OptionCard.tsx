@@ -7,9 +7,9 @@ import type { Option } from '../lib/predict';
 import { LOCATIONS, typeOf, type InstituteInfo } from '../lib/ranking';
 
 const CHANCE: Record<BandId, { label: string; filled: number; colour: string }> = {
-  Safe: { label: 'Strong', filled: 3, colour: 'bg-lime' },
-  Moderate: { label: 'Fair', filled: 2, colour: 'bg-sky' },
-  Ambitious: { label: 'Long shot', filled: 1, colour: 'bg-coral' },
+  Safe: { label: 'Safe', filled: 3, colour: 'bg-lime' },
+  Moderate: { label: 'Moderate', filled: 2, colour: 'bg-sky' },
+  Ambitious: { label: 'Ambitious', filled: 1, colour: 'bg-coral' },
 };
 
 const number = (n: number) => n.toLocaleString('en-IN');

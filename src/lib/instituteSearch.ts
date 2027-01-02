@@ -1,3 +1,5 @@
+import { editDistance, words } from './text';
+
 /** Institution search by full name or by the short form students use (IIT, NIT, BHU, …). */
 
 /** Keyed by the exact name in cutoffs.json. The first word is usually the family (iit, nit, iiit, …). */
@@ -142,10 +144,6 @@ export const ACRONYMS: Record<string, string> = {
   'Central University of Punjab, Bathinda': 'cu cup cupb',
 };
 
-/** Lower case, dots dropped (so "I.I.T." reads as "iit"), other punctuation treated as a space. */
-const words = (text: string) =>
-  text.toLowerCase().replace(/\./g, '').split(/[^a-z0-9]+/).filter(Boolean);
-
 const KNOWN = new Set(Object.values(ACRONYMS).flatMap(words));
 
 /**
@@ -162,7 +160,12 @@ export function matchesInstitute(name: string, query: string): boolean {
 
   // No short form typed: plain text search on the name, or a short form still being typed
   if (!hasShort) {
-    return full.join(' ').includes(typed.join(' ')) || typed.every((w) => short.some((s) => s.startsWith(w)));
+    return (
+      full.join(' ').includes(typed.join(' ')) ||
+      typed.every((w) => short.some((s) => s.startsWith(w))) ||
+      // one wrong letter in a longer word, as in "bombai"
+      typed.every((w) => full.some((f) => f.startsWith(w) || (w.length >= 5 && editDistance(f, w) <= 1)))
+    );
   }
   return typed.every((w) => (KNOWN.has(w) ? short.includes(w) : [...full, ...short].some((f) => f.startsWith(w))));
 }

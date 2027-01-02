@@ -1,27 +1,25 @@
 import { FileDown, Trash2 } from 'lucide-react';
 import { useState } from 'react';
-import { Link } from 'react-router';
+import { Link, useLocation } from 'react-router';
+import FactorSelect from '../components/FactorSelect';
 import RankHistory from '../components/RankHistory';
 import SortableList from '../components/SortableList';
 import infoData from '../data/institute_info.json';
-import { useBranchData } from '../lib/branchData';
-import { dimensionIds, questions } from '../lib/catalog';
 import type { Choice } from '../lib/preferences';
-import { rankOptions, type InstituteInfo } from '../lib/ranking';
-import { questionsFor, scoreQuiz } from '../lib/scoring';
+import { CRITERIA, LOCATIONS, rankOptions, typeOf, type Criterion, type InstituteInfo } from '../lib/ranking';
+import { useMyList } from '../lib/useMyList';
 import { useSaved } from '../lib/storage';
-import { useCutoffs } from '../lib/useCutoffs';
 import stateData from '../data/institute_states.json';
+
+const INFO = infoData as Record<string, InstituteInfo>;
 
 export default function Preferences() {
   const { saved, setChoices } = useSaved();
-  const { scores } = useBranchData();
-  const [message, setMessage] = useState('');
-  const data = useCutoffs();
-  const { choices, ranking } = saved;
-
-  const quiz = scoreQuiz(questionsFor(questions, saved.quiz.mode), saved.quiz.answers, dimensionIds, scores);
-  const quizBranches = quiz.top.map((r) => r.branchId);
+  const location = useLocation();
+  const [message, setMessage] = useState(location.state?.sorted ? 'Sorted by your priorities. You can still move anything.' : '');
+  const [only, setOnly] = useState<Criterion | ''>('');
+  const { data, choices, quizBranches } = useMyList();
+  const { ranking } = saved;
 
   // JoSAA and CSAB are separate counsellings, so each has its own order
   const listOf = (counselling: Choice['counselling']) => choices.filter((c) => c.counselling === counselling);
@@ -31,14 +29,19 @@ export default function Preferences() {
     setMessage('');
   };
 
-  const suggest = () => {
-    if (!window.confirm('Replace your current order with a suggested one?')) return;
-    setChoices(
-      (['JoSAA', 'CSAB'] as const).flatMap((c) =>
-                rankOptions(listOf(c), ranking, quizBranches, infoData as Record<string, InstituteInfo>, saved),
-      ),
-    );
-    setMessage('Ordered by your priorities. You can still move anything.');
+  const sortedBy = (c: Criterion, counselling: Choice['counselling']) =>
+    rankOptions(listOf(counselling), [c, ...ranking.filter((x) => x !== c)].slice(0, 1), quizBranches, INFO, saved);
+
+  /** The figure a one-factor view is based on, so the order can be checked. */
+  const reason = (x: Choice, c: Criterion) => {
+    if (c === 'placement') {
+      const salary = INFO[x.institute]?.placement?.medianSalaryInr;
+      return salary ? `Median package ₹${Number((salary / 100000).toFixed(2))} LPA` : 'Median package not available';
+    }
+    if (c === 'chance') return `Seat chance: ${x.band}`;
+    if (c === 'home') return LOCATIONS[x.institute] ?? 'State not available';
+    if (c === 'interest') return quizBranches.includes(x.branchId) ? 'One of your quiz branches' : 'Not in your quiz branches';
+    return typeOf(x.institute);
   };
 
   if (choices.length === 0) {
@@ -65,11 +68,9 @@ export default function Preferences() {
 
       <div className="no-print card space-y-3">
         <div className="flex flex-wrap gap-3">
-          <button type="button" className="btn btn-secondary" onClick={suggest}>
-            Order by my priorities
-          </button>
-          <Link to="/priorities" className="btn btn-secondary">Change priorities</Link>
+          <Link to="/priorities?from=list" className="btn btn-secondary">Sort my list by priorities</Link>
         </div>
+        <FactorSelect value={only} quizBranches={quizBranches} all="My current order" onChange={(v) => { setOnly(v); setMessage(''); }} />
         <p className="text-sm text-muted">Closing ranks from different seat types or exams are not directly comparable.</p>
       </div>
       <p role="status" className="no-print text-sm">
@@ -88,6 +89,22 @@ export default function Preferences() {
       {(['JoSAA', 'CSAB'] as const).map((counselling) => {
         const list = listOf(counselling);
         if (!list.length) return null;
+        if (only) {
+          return (
+            <div key={counselling}>
+              <h2>{counselling}: only {CRITERIA[only].title}</h2>
+              <ol>
+                {sortedBy(only, counselling).map((c, i) => (
+                  <li key={c.id} className="print-item rule py-4">
+                    <p className="eyebrow">{i + 1} · {reason(c, only)}</p>
+                    <h3>{c.institute}</h3>
+                    <p>{c.programme}</p>
+                  </li>
+                ))}
+              </ol>
+            </div>
+          );
+        }
         return (
           <div key={counselling}>
             <h2>
@@ -120,6 +137,23 @@ export default function Preferences() {
           </div>
         );
       })}
+
+      {only && (
+        <div className="no-print space-y-2">
+          <p className="text-sm text-muted">This is only a view. Your saved order has not changed. Ties go by closing rank.</p>
+          <button
+            type="button"
+            className="btn btn-secondary"
+            onClick={() => {
+              setChoices((['JoSAA', 'CSAB'] as const).flatMap((c) => sortedBy(only, c)));
+              setOnly('');
+              setMessage('Saved as your order.');
+            }}
+          >
+            Save this as my order
+          </button>
+        </div>
+      )}
 
       <p className="text-sm">
         Based on past closing ranks, which do not guarantee admission. Check every choice on the official JoSAA or CSAB

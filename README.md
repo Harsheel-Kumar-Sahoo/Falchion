@@ -25,6 +25,8 @@ Save these in src\data\ and restart `npm run dev`:
 
 A file with the wrong shape is ignored and the app says so.
 
+The current branch_scores.json is a draft estimate (basis "judgement"). Review it before relying on the quiz results.
+
 ## Folders
 
     src\data\        your data, plus questions.json

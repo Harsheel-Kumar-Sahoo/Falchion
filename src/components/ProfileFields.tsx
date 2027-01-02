@@ -1,12 +1,42 @@
 /** Personal details, and the scores needed by the counsellings you picked. */
+import { useEffect, useRef, useState } from 'react';
 import { STATES } from '../config/prediction';
 import { COUNSELLINGS, EXAMS } from '../data/counselling';
 import type { ExamRanks, Profile } from '../lib/predict';
+import { isValidRank, MAX_RANK } from '../lib/rankLimits';
 import type { StreamId } from '../lib/streams';
 
 interface Props {
   profile: Profile;
   onChange: (p: Profile) => void;
+}
+
+/** Keeps what was typed on screen, but only saves a rank that can exist. */
+function RankInput({ exam, label, value, save }: { exam: keyof typeof MAX_RANK; label: string; value?: number; save: (v?: number) => void }) {
+  const [draft, setDraft] = useState(value?.toString() ?? '');
+  const ref = useRef<HTMLInputElement>(null);
+  const error = draft && !isValidRank(exam, Number(draft)) ? `Enter a whole number from 1 to ${MAX_RANK[exam].toLocaleString('en-IN')}.` : '';
+  useEffect(() => {
+    if (value !== undefined) setDraft(String(value));
+  }, [value]);
+  useEffect(() => {
+    ref.current?.setCustomValidity(error); // stops the form from being submitted
+  }, [error]);
+  return (
+    <label className="block text-sm font-semibold">
+      {label}
+      <input
+        ref={ref} type="number" min={1} max={MAX_RANK[exam]} step={1} inputMode="numeric" className="font-normal"
+        aria-invalid={Boolean(error)} value={draft}
+        onChange={(e) => {
+          setDraft(e.target.value);
+          const n = Number(e.target.value);
+          save(isValidRank(exam, n) ? n : undefined);
+        }}
+      />
+      {error && <span role="alert" className="block font-normal text-error">{error}</span>}
+    </label>
+  );
 }
 
 export function PersonalFields({ profile, onChange }: Props) {
@@ -59,7 +89,7 @@ export function ScoreFields({ stream, picked, profile, onChange }: Props & { str
 
   const jee = (exam: 'main' | 'advanced', key: string, title: string) => {
     const rank = (field: keyof ExamRanks, label: string) =>
-      box(label, profile[exam][field], (v) => onChange({ ...profile, [exam]: { ...profile[exam], [field]: v } }));
+      <RankInput key={`${exam}-${field}`} exam={exam} label={label} value={profile[exam][field]} save={(v) => onChange({ ...profile, [exam]: { ...profile[exam], [field]: v } })} />;
     return (
       <fieldset className="rule space-y-2 pt-3">
         <legend className="pr-3 font-semibold">{title}</legend>

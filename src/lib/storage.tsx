@@ -5,6 +5,7 @@ import type { Choice } from './preferences';
 import { completeOrder, DEFAULT_ORDER, type Criterion } from './ranking';
 import type { Answers, Mode } from './scoring';
 import type { StreamId } from './streams';
+import { isValidRank } from './rankLimits';
 
 export interface Saved {
   name: string;          // local profile name
@@ -27,13 +28,18 @@ const KEY = 'falchion.v1';
 const OLD_KEY = 'qunivo.mvp.v1'; // data saved before the rename is carried over
 const EMPTY: Saved = { name: '', stream: '', counsellings: [], signedOut: false, quiz: { mode: 'quick', index: 0, answers: {} }, branches: [], programmes: [], profile: EMPTY_PROFILE, choices: [], ranking: DEFAULT_ORDER, onboarded: false, sample: {}, colleges: [], liked: [] };
 
+/** Drops impossible ranks saved by earlier versions. */
+const clean = (exam: 'main' | 'advanced', ranks: object = {}) =>
+  Object.fromEntries(Object.entries(ranks).filter(([, v]) => isValidRank(exam, v)));
+
 function read(): Saved {
   try {
     const { counselling, ...rest } = JSON.parse(localStorage.getItem(KEY) ?? localStorage.getItem(OLD_KEY) ?? '{}');
     const stored: Saved = { ...EMPTY, ...rest };
     // Profiles saved when only one counselling could be picked
     if (!stored.counsellings.length && counselling) stored.counsellings = [counselling];
-    return { ...stored, profile: { ...EMPTY_PROFILE, ...stored.profile }, ranking: completeOrder(stored.ranking) };
+    const profile = { ...EMPTY_PROFILE, ...stored.profile };
+    return { ...stored, profile: { ...profile, main: clean('main', profile.main), advanced: clean('advanced', profile.advanced) }, ranking: completeOrder(stored.ranking) };
   } catch {
     return EMPTY;
   }

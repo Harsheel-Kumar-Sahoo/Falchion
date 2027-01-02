@@ -1,10 +1,12 @@
-import { useState } from 'react';
+import { useMemo, useState } from 'react';
 import { Link, useSearchParams } from 'react-router';
 import InstitutionList from '../components/InstitutionList';
 import { SaveButton } from '../components/ui';
 import { useBranchData } from '../lib/branchData';
 import Compare from './Compare';
 import { branchIds, NAME_FLAGS, programmes } from '../lib/catalog';
+import { searchProgrammes } from '../lib/programmeSearch';
+import { useCutoffs } from '../lib/useCutoffs';
 
 const unique = (values: string[]) => [...new Set(values)].sort();
 const DEGREES = unique(programmes.map((p) => p.degree));
@@ -19,10 +21,21 @@ export default function Explore() {
   const set = (key: keyof typeof filters) => (e: { target: { value: string } }) =>
     setFilters({ ...filters, [key]: e.target.value });
 
-  const text = filters.text.trim().toLowerCase();
-  const found = programmes.filter(
+  const data = useCutoffs();
+  const offeredAt = useMemo(() => {
+    const map = new Map<string, Set<string>>();
+    for (const row of data?.rows ?? []) {
+      const key = data!.programmes[row[1]].replace(/\s+/g, ' ');
+      map.set(key, (map.get(key) ?? new Set()).add(data!.institutes[row[0]]));
+    }
+    return map;
+  }, [data]);
+  const searched = searchProgrammes(
+    programmes.map((p) => ({ p, text: `${p.officialName} ${name(p.branchId)}`, institutes: [...(offeredAt.get(p.officialName) ?? [])] })),
+    filters.text,
+  ).map((x) => x.p);
+  const found = searched.filter(
     (p) =>
-      (!text || `${p.officialName} ${name(p.branchId)}`.toLowerCase().includes(text)) &&
       (!filters.degree || p.degree === filters.degree) &&
       (!filters.years || p.durationYears === Number(filters.years)) &&
       (!filters.branch || p.branchId === filters.branch) &&
